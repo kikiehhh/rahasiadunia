@@ -25,7 +25,6 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_KIDS_REFRESH_TOKEN: ${{ secrets.YT_KIDS_REFRESH_TOKEN }}
           YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
         run: python3 yt_stats.py --out /tmp/stats.json
       - name: Simpan ke branch loki-stats

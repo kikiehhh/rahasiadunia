@@ -4,7 +4,7 @@
 
 Hanya MEMBACA (channels.list, playlistItems.list, videos.list, dan YouTube Analytics kalau izin ada).
 Jam tonton: pakai Analytics (asli) kalau token punya izin yt-analytics; kalau tidak, PERKIRAAN kasar dari views x durasi x 45%.
-Token tidak pernah dicetak. Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN / YT_KIDS_REFRESH_TOKEN / YT_HORROR_REFRESH_TOKEN.
+Token tidak pernah dicetak. Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN / YT_HORROR_REFRESH_TOKEN.
 """
 from __future__ import annotations
 

@@ -25,3 +25,5 @@ Secrets sudah disalin dari fb-auto-poster (24). Belum ada: `LOKI_GDRIVE_CLIENT_I
 
 Repo lain: `kikiehhh/bayu-projek` (Bayu Vlog), `kikiehhh/nicolas-projek` (Komplek Diamond / Nicol),
 `kikiehhh/drama-shared` (cast bersama). Lihat README drama-shared untuk peta lengkap.
+
+Kids Family dihapus pemilik (t870u): tidak ada workflow, kode, maupun secret Kids di repo ini.

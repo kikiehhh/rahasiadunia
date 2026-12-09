@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       channel:
-        description: "rosa | kids | pararel"
+        description: "rosa | pararel"
         type: choice
-        options: [pararel, kids, rosa]
+        options: [pararel, rosa]
         default: pararel
       video_id:
         description: "ID video (11 karakter, mis. dQw4w9WgXcQ)"
@@ -39,7 +39,6 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_KIDS_REFRESH_TOKEN: ${{ secrets.YT_KIDS_REFRESH_TOKEN }}
           YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
           CH: ${{ inputs.channel }}
           VID: ${{ inputs.video_id }}

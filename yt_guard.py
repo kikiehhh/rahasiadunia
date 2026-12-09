@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """yt_guard: anti "mass-produced / inauthentic / reused content" safeguards for every YouTube upload.
 
-One shared module (stdlib only), imported by the uploaders of Rosa, Kids Family and Pararel Story.
+One shared module (stdlib only), imported by the uploaders of Rosa and Pararel Story.
 It NEVER prints secrets and fails OPEN on infrastructure problems (no network, no ffmpeg, no token)
 so autonomy is kept; it fails CLOSED only on a firm finding (exact/near duplicate video, daily cap hit).
 
@@ -42,12 +42,11 @@ KEEP_PER_CHANNEL = 80
 KEEP_FP = 40              # fingerprints are kept for the last N uploads per channel
 
 # Per WITA day, per channel: max long-form, max Shorts, max total. Existing schedules are
-# Rosa 1 long + 2 Shorts, Pararel 2 episodes + 1 Short, Kids 2 long (ID+EN) + 1 Short, so these never cut output;
+# Rosa 1 long + 2 Shorts, Pararel 2 episodes + 1 Short, so these never cut output;
 # they only stop a runaway loop / duplicate catch-ups from flooding a channel.
 CAPS = {
     "rosa":    {"long": 2, "short": 2, "total": 3},
     "pararel": {"long": 2, "short": 2, "total": 3},
-    "kids":    {"long": 2, "short": 2, "total": 3},
 }
 JITTER_MAX_S = int(os.environ.get("YT_GUARD_JITTER_MAX", "150"))
 

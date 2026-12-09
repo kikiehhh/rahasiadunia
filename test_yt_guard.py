@@ -33,8 +33,8 @@ class T(unittest.TestCase):
         self.assertEqual(pre.title, "Isi Bumi yang Jarang Dilihat Manusia")
 
     def test_title_without_variant_is_differentiated(self):
-        self.rec("kids", "long", "a1", "Nyanyi Bareng Loki: Pagi Ceria", "z")
-        pre = G.preflight("kids", "long", None, "Nyanyi Bareng Loki: Pagi Ceria", "z", summary="Lagu tentang matahari terbit",
+        self.rec("rosa", "long", "a1", "Nyanyi Bareng Loki: Pagi Ceria", "z")
+        pre = G.preflight("rosa", "long", None, "Nyanyi Bareng Loki: Pagi Ceria", "z", summary="Lagu tentang matahari terbit",
                           check_video=False)
         self.assertNotEqual(G.norm_title(pre.title), G.norm_title("Nyanyi Bareng Loki: Pagi Ceria"))
         self.assertLessEqual(len(pre.title), 100)
@@ -55,7 +55,7 @@ class T(unittest.TestCase):
 
     def test_tags_rotate_when_identical(self):
         tags = [f"t{i}" for i in range(20)]
-        self.rec("kids", "long", "a", "Judul satu", "d" * 150, tags)
+        self.rec("rosa", "long", "a", "Judul satu", "d" * 150, tags)
         out = G.vary_tags(tags, [tags], "seed")
         self.assertNotEqual(out, tags)
         self.assertEqual(out[:6], tags[:6])
@@ -69,7 +69,7 @@ class T(unittest.TestCase):
         a, b, re_ = d / "a.mp4", d / "b.mp4", d / "a_re.mp4"
         mkvideo(a, 440, "red"); mkvideo(b, 880, "blue")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(a), "-b:v", "200k", "-b:a", "64k", str(re_)], check=True)
-        p1 = G.preflight("kids", "long", a, "Satu", "d" * 150)
+        p1 = G.preflight("rosa", "long", a, "Satu", "d" * 150)
         self.assertTrue(p1.ok); G.record(p1, "k1")
         # same video again on another channel -> blocked (exact sha)
         p2 = G.preflight("rosa", "long", a, "Dua beda", "e" * 150)
@@ -78,7 +78,7 @@ class T(unittest.TestCase):
         p3 = G.preflight("pararel", "long", re_, "Tiga beda", "f" * 150)
         self.assertFalse(p3.ok, p3.reasons)
         # genuinely different video passes
-        p4 = G.preflight("kids", "long", b, "Empat beda", "g" * 150)
+        p4 = G.preflight("rosa", "long", b, "Empat beda", "g" * 150)
         self.assertTrue(p4.ok, p4.reasons)
 
 

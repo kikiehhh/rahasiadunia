@@ -22,7 +22,6 @@ import urllib.request
 
 CHANNELS = {
     "rosa": ("UCKw7gffrMga3jMh8Z4GVZvg", "YT_REFRESH_TOKEN"),
-    "kids": ("UCOkrfk3zUp8NVTrSWPxXfjg", "YT_KIDS_REFRESH_TOKEN"),
     "pararel": ("UCsYXONkxl1DxkmvkLUdhmnA", "YT_HORROR_REFRESH_TOKEN"),
 }
 ACTIONS = ("info", "delete", "private", "unlisted", "public")

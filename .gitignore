@@ -2,7 +2,6 @@ secrets/
 config.json
 *.mp4
 !assets/human_outro.mp4
-!kids_assets/human_outro.mp4
 *.m4a
 *.ass
 *.log
@@ -20,9 +19,6 @@ test_upgrade.mp4
 test_outro*.mp3
 test_outro*.wav
 
-# kids channel
-kids_cache/
-kids_out/
 
 platform_failures.txt
 

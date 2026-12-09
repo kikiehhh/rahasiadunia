@@ -20,7 +20,6 @@ FADE = 0.20  # seconds, join + outro edges; keeps the cut from sounding abrupt
 # Asset locations per pipeline. The binary is identical in each dir.
 ASSET_RELATIVE = (
     Path("assets") / "human_outro.mp4",
-    Path("kids_assets") / "human_outro.mp4",
     Path("drama_assets") / "human_outro.mp4",
 )
 
