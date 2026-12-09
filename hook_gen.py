@@ -527,7 +527,8 @@ def _env_key(*names: str) -> str:
 
 
 def _gemini_complete(prompt: str) -> str:
-    key = _env_key("GEMINI_API_KEY", *[f"GEMINI_API_KEY_{i}" for i in range(2, 13)])
+    key = _env_key(*[k.strip() for k in os.environ.get("KEY_POOL", "").split(",") if k.strip()],
+                   "GEMINI_API_KEY", *[f"GEMINI_API_KEY_{i}" for i in range(2, 13)])
     if not key:
         raise RuntimeError("no gemini key")
     models = [

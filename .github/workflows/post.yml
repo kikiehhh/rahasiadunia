@@ -27,6 +27,9 @@ concurrency:
   group: fb-auto-poster
   cancel-in-progress: false
 
+env:
+  KEY_POOL: GEMINI_API_KEY,GEMINI_API_KEY_9,GEMINI_API_KEY_12,GEMINI_API_KEY_1   # pool utama Rosa; kunci lain = cadangan
+
 jobs:
   plan:
     name: "1 · Plan (tugas & parameter)"

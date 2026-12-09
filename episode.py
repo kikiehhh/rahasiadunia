@@ -1462,6 +1462,9 @@ def _gemini_api_keys() -> list[str]:
     import re as _re
     names = sorted((n for n in os.environ if _re.fullmatch(r"GEMINI_API_KEY(_\d+)?", n)),
                    key=lambda n: int(n.rsplit("_", 1)[1]) if n[-1].isdigit() else 0)
+    # Repo primary pool first (env KEY_POOL, e.g. "GEMINI_API_KEY,GEMINI_API_KEY_9"), the rest = overflow.
+    pool = [k.strip() for k in os.environ.get("KEY_POOL", "").split(",") if k.strip()]
+    names = [n for n in pool if n in names] + [n for n in names if n not in pool]
     for name in names:
         val = (os.environ.get(name) or "").strip()
         if val and val not in keys:
