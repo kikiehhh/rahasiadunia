@@ -2041,6 +2041,22 @@ def _youtube_only(video: Path, fact_id: str | None) -> int:
     return 0 if yt.get("ok") or yt.get("skipped") else 1
 
 
+def _review_copy(dest, meta=None):
+    """t863u: keep a copy of the finished video for the Drive review job (never affects posting)."""
+    out = os.environ.get("REVIEW_COPY_DIR", "").strip()
+    if not out:
+        return
+    try:
+        import shutil
+        o = Path(out)
+        o.mkdir(parents=True, exist_ok=True)
+        stamp = (datetime.utcnow() + timedelta(hours=8)).strftime("%Y%m%d-%H%M")
+        fid = str((meta or {}).get("fact_id") or "short")[:40].replace("/", "_")
+        shutil.copy2(dest, o / f"rosa-short-{stamp}-{fid}.mp4")
+    except Exception as exc:  # noqa
+        print(f"::warning::review copy skipped: {type(exc).__name__}", flush=True)
+
+
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     if getattr(args, "voice_candidate", None):
@@ -2122,6 +2138,7 @@ def main(argv: list[str] | None = None) -> int:
             dest = sub / "episode.mp4"
             try:
                 meta = make_episode(theme, api_key, sub, records, dest, forced_fact=getattr(args, "fact", None), theme_locked=bool(args.theme))
+                _review_copy(dest, meta)
             except PostError as exc:
                 last_error = str(exc)
                 log("ERROR", f"Attempt {idx} failed before upload: {exc}")

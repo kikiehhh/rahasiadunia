@@ -21,6 +21,7 @@ concurrency:
 
 jobs:
   report:
+    if: vars.REPO_ACTIVE == '1' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

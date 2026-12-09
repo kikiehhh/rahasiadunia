@@ -31,7 +31,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  plan:
+    name: "1 · Plan (tugas & parameter)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "### Rosa video panjang: event=${{ github.event_name }} dry_run=${{ inputs.dry_run }} schedule='${{ github.event.schedule }}'" >> "$GITHUB_STEP_SUMMARY"
+          echo "Naskah, suara, render dan unggah Rosa video panjang dikerjakan atomik di job berikutnya (gerbang slot + anti dobel posting di skrip)."
+
   yt-long:
+    name: "2-4 · Naskah & Suara → Render → Publikasi (Rosa video panjang)"
+    needs: plan
+    if: vars.REPO_ACTIVE == '1' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -59,6 +71,7 @@ jobs:
 
       - name: Render and upload long-form
         env:
+          REVIEW_COPY_DIR: review_out
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -112,7 +125,7 @@ jobs:
         run: |
           python daily_report.py --alert \
             --title "Workflow YouTube panjang gagal" \
-            --details "Workflow Daily YouTube long-form di kikiehhh/fb-auto-poster gagal. Jadwal Shorts/Facebook/TikTok/Instagram tidak ikut dibatalkan. Periksa tab Actions."
+            --details "Workflow Daily YouTube long-form di kikiehhh/rahasiadunia gagal. Jadwal Shorts/Facebook/TikTok/Instagram tidak ikut dibatalkan. Periksa tab Actions."
 
       - name: Save Gemini TTS take cache
         if: always()
@@ -139,3 +152,40 @@ jobs:
           git pull --rebase origin main
           git push origin main
           git stash pop || true
+
+      - name: Simpan salinan untuk Drive review (tidak memblokir)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-long-${{ github.run_id }}
+          path: review_out/
+          if-no-files-found: ignore
+          retention-days: 3
+
+  drive:
+    name: "Salin ke Drive review (tidak memblokir)"
+    needs: yt-long
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: review-long-${{ github.run_id }}
+          path: review_out
+      - name: Copy to riplexyz45 Drive / Loki Review / Rahasia Dunia
+        continue-on-error: true
+        env:
+          LOKI_GDRIVE_CLIENT_ID: ${{ secrets.LOKI_GDRIVE_CLIENT_ID }}
+          LOKI_GDRIVE_CLIENT_SECRET: ${{ secrets.LOKI_GDRIVE_CLIENT_SECRET }}
+          LOKI_GDRIVE_REFRESH_TOKEN: ${{ secrets.LOKI_GDRIVE_REFRESH_TOKEN }}
+        run: |
+          python -m pip install -q requests || true
+          shopt -s nullglob
+          python tools/drive_review_copy.py --folder 1TIjWgI0MHtz3rGnpCJJHmVZJ9ko25QYL review_out/*.mp4 || true

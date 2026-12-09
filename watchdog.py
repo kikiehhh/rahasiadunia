@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 WITA = timezone(timedelta(hours=8))
-REPO = os.environ.get("GITHUB_REPOSITORY", "kikiehhh/fb-auto-poster")
+REPO = os.environ.get("GITHUB_REPOSITORY", "kikiehhh/rahasiadunia")
 DRY = os.environ.get("WATCHDOG_DRY", "") == "1"
 LABEL = "watchdog"
 
@@ -29,11 +29,9 @@ CHANNELS = [
         ("post.yml", {"dry_run": "false"}),
         ("yt_long.yml", {"dry_run": "false"}),
     ]),
-    ("Pararel Story (Bayu Vlog)", "UCsYXONkxl1DxkmvkLUdhmnA", 2, [
-        ("drama_yt.yml", {"task": "publish", "mode": "full", "gated": "true"}),
-    ]),
+    # Pararel Story (Bayu Vlog / Nicol) is guarded by satpam.yml in kikiehhh/bayu-projek and kikiehhh/nicolas-projek.
 ]
-WATCH_WORKFLOWS = ["post.yml", "yt_long.yml", "drama_yt.yml"]
+WATCH_WORKFLOWS = ["post.yml", "yt_long.yml"]
 
 
 def gh(*a: str, inp: str | None = None) -> tuple[int, str, str]:

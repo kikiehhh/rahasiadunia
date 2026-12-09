@@ -62,7 +62,7 @@ def today_wita() -> str:
 
 # ----------------------------------------------------------------------------- state backend
 def _repo() -> str:
-    return os.environ.get("GITHUB_REPOSITORY", "") or "kikiehhh/fb-auto-poster"
+    return os.environ.get("GITHUB_REPOSITORY", "") or "kikiehhh/rahasiadunia"
 
 
 def _gh_token() -> str:

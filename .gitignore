@@ -29,3 +29,6 @@ platform_failures.txt
 # reused Gemini TTS takes (retry after quota)
 .tts_cache/
 guard_state.local.json
+
+review_out/
+__pycache__/

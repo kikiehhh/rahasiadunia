@@ -1686,6 +1686,7 @@ def main(argv: list[str] | None = None) -> int:
             raise post_one.PostError(f"Refusing to upload {duration:.1f}s video (too short of the 14-minute target).")
 
         description, tags = build_description(topic)
+        post_one._review_copy(dest, {"fact_id": f"long-{topic.get('id')}"})   # t863u Drive review copy (non-blocking)
         print(f"YT_TITLE={title}", flush=True)
         print(f"TOPIC_ID={topic.get('id')}", flush=True)
         thumb_path = dest.with_name(dest.stem + "_thumb.jpg")
