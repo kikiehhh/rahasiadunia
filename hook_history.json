@@ -1,14 +1,6 @@
 {
   "hooks": [
     {
-      "id": "space-cincin-saturnus",
-      "style": "number",
-      "spoken": "Cincin Saturnus yang lebarnya ratusan ribu kilometer ternyata tebalnya hanya puluhan meter saja.",
-      "screen": "CINCIN SATURNUS\nSANGAT TIPIS",
-      "source": "llm",
-      "at": "2026-11-28T21:42:08+00:00"
-    },
-    {
       "id": "sains-petir-matahari",
       "style": "question",
       "spoken": "Tahu nggak kalau suhu sambaran petir ternyata jauh lebih panas dari permukaan Matahari?",
@@ -191,6 +183,14 @@
       "screen": "JUMLAH SEL MIKROBA\nSEBANDING DENGAN SEL MANUSIA",
       "source": "llm",
       "at": "2026-12-09T12:48:34+00:00"
+    },
+    {
+      "id": "nature-aurora",
+      "style": "ilmuwan",
+      "spoken": "Ilmuwan meneliti bagaimana partikel Matahari yang menabrak atmosfer bumi bisa memicu cahaya kutub yang indah.",
+      "screen": "PARTIKEL MATAHARI\nMENABRAK ATMOSFER",
+      "source": "llm",
+      "at": "2026-12-09T14:43:07+00:00"
     }
   ]
 }
