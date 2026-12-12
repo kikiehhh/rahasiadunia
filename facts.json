@@ -2910,6 +2910,62 @@
       "sources": [
         "https://spaceplace.nasa.gov/light-year/en/"
       ]
+    },
+    {
+      "id": "rosa-solar",
+      "hook": "Kenapa panel surya di atap tak perlu cermin raksasa?",
+      "script": "Kalau kamu melihat foto pembangkit surya, coba cari satu benda yang jadi pusat perhatian. Di sebagian pembangkit, deretan cermin mengarahkan cahaya ke penerima yang sama. Panas yang terkumpul bisa dipakai untuk menghasilkan listrik. Di atap rumah, kamu lebih sering melihat panel berisi sel fotovoltaik. Bahan di dalam sel menyerap energi cahaya dan menghasilkan aliran listrik ketika terhubung ke rangkaian. [[Petunjuknya ada pada arah pantulan.]] Kalau banyak cermin menghadap satu menara, kamu mungkin sedang melihat pembangkit surya termal.",
+      "queries": [
+        "solar power tower",
+        "solar mirrors",
+        "rooftop solar panels",
+        "photovoltaic cells"
+      ],
+      "segments": [
+        [
+          "solar power tower"
+        ],
+        [
+          "solar mirrors"
+        ],
+        [
+          "rooftop solar panels"
+        ],
+        [
+          "photovoltaic cells"
+        ]
+      ],
+      "sources": [
+        "https://www.energy.gov/eere/solar/how-does-solar-work"
+      ]
+    },
+    {
+      "id": "rosa-mercury",
+      "hook": "Di Merkurius, dua tahun bisa lewat sebelum Matahari terbit lagi.",
+      "script": "Bayangkan kamu punya dua kalender di Merkurius. Kalender pertama berganti tahun setiap planet ini selesai mengitari Matahari. Satu putaran orbit memakan waktu sekitar delapan puluh delapan hari Bumi. Kalender kedua menunggu Matahari kembali ke posisi yang sama di langit dalam satu siklus penuh. Itu memakan waktu sekitar seratus tujuh puluh enam hari Bumi. [[Satu hari Matahari di sana sepanjang dua tahun Merkurius.]] Kalau menemukan angka lima puluh sembilan hari Bumi, cek keterangannya. Itu kira-kira waktu rotasi terhadap bintang jauh.",
+      "queries": [
+        "mercury planet",
+        "mercury orbit",
+        "solar system animation",
+        "mercury rotation"
+      ],
+      "segments": [
+        [
+          "mercury planet"
+        ],
+        [
+          "mercury orbit"
+        ],
+        [
+          "solar system animation"
+        ],
+        [
+          "mercury rotation"
+        ]
+      ],
+      "sources": [
+        "https://science.nasa.gov/mercury/facts/"
+      ]
     }
   ]
 }
