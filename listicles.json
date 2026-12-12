@@ -1994,6 +1994,102 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-wind",
+      "title": "Dari Bilah ke Kabel, Bagaimana Turbin Angin Menghasilkan Listrik?",
+      "music": "sains",
+      "intro": "Kalau angin bertiup dari samping, siapa yang memutar kepala turbin sebesar rumah itu? Di jalan menuju kawasan pembangkit, kamu mungkin pernah melihat deretan baling-baling raksasa yang menghadap ke arah yang sama. Dari jauh semuanya tampak sederhana. Begitu kamera mendekat, ada beberapa gerakan berbeda yang terjadi di sana. Mari ikuti perjalanan energi dari udara yang lewat sampai ke kabel yang membawa listrik keluar. Sebelum selesai, kamu bisa membaca rekaman sebuah kebun angin dan menemukan petunjuk tentang desain mesinnya hanya dari bagian yang terlihat. Kita mulai dari pertanyaan yang biasa muncul saat melihat menara pertama dari jendela kendaraan. Kenapa membawanya jauh ke atas bukit?",
+      "items": [
+        {
+          "id": "rosa-wind-1",
+          "title": "Mengapa menaranya berdiri di sana",
+          "script": "Bayangkan kamu mendapat dua potongan video dari hari yang sama. Di video pertama, rerumputan di punggung bukit rebah serempak. Di video kedua, sehelai kain yang tergantung di balik deretan rumah nyaris diam. Padahal kedua lokasi hanya berjarak beberapa menit berjalan kaki. Apakah salah satu videonya diperlambat? Belum tentu. Bentuk permukaan tanah dan penghalang yang dilalui udara ikut menentukan geraknya di tempat kita berdiri. Sumber perbedaan itu bisa ditelusuri lebih jauh lagi. Matahari memanaskan permukaan Bumi secara tidak merata. Darat dan perairan memberikan respons berbeda terhadap pemanasan. Perbedaan suhu dan tekanan membantu menggerakkan udara. Rotasi Bumi juga memengaruhi pola angin pada skala besar. Kembali ke bukit tadi. Untuk memilih tempat turbin, satu rekaman pada sore yang berangin tentu kurang. Kita perlu mengetahui seberapa sering angin datang dari tiap arah, bagaimana kecepatannya berubah sepanjang waktu, dan seperti apa kondisinya pada ketinggian rotor. Angin yang kamu rasakan di halaman mungkin berbeda dari angin yang melewati ujung bilah jauh di atas kepala. Kalau melihat peta potensi energi angin, cari keterangan ketinggian pengukuran di dekat legenda. Dua peta dengan warna berbeda bisa sama-sama benar karena menggambarkan lapisan udara yang berbeda. Setelah tahu alasan lokasi itu dipilih, mari lihat bagaimana udara yang terus lewat bisa menarik bilah mengelilingi porosnya.",
+          "queries": [
+            "wind farm hills",
+            "windy grass landscape",
+            "coastal wind turbines",
+            "wind farm aerial"
+          ]
+        },
+        {
+          "id": "rosa-wind-2",
+          "title": "Bilah panjang yang bekerja seperti sayap",
+          "script": "Kincir mainan dari kertas memberi kesan bahwa cara terbaik menangkap angin adalah menyediakan bidang lebar untuk didorong. Lalu kenapa bilah turbin modern malah panjang dan ramping? Perhatikan sebuah bilah yang sedang diangkut sebelum dipasang. Dari samping, kamu bisa melihat bagian tebal dekat pangkal dan bentuk yang berubah menuju ujung. Kalau kita bisa melihat irisan melintangnya, bentuk itu akan mengingatkan kita pada sayap pesawat. Saat udara mengalir melewati profil bilah, distribusi tekanan di kedua sisinya berbeda. Timbul gaya aerodinamis yang bisa diuraikan menjadi gaya angkat dan gaya hambat. Istilah angkat sering membuat kita membayangkan gerakan lurus ke atas. Di sini arahnya mengikuti aliran udara relatif yang dialami bilah. Sebagian gaya itu menarik bilah sepanjang lintasan melingkar. Bayangkan tanganmu mendorong tepi pintu putar. Dorongan mengikuti arah gerak pintu membuatnya berputar, sementara dorongan tepat menuju pusat memberi efek berbeda. Analogi pintu membantu menjelaskan arah gaya, meskipun udara sebenarnya bekerja di banyak titik sepanjang bilah sekaligus. Sekarang bayangkan satu titik berwarna di dekat ujung bilah. Setiap kali titik itu kembali ke posisi semula, rotor menyelesaikan satu putaran. Di tengah lingkaran ada sambungan besar yang menerima hasil kerja semua bilah. Dari titik itulah kita bisa mengikuti gerak menuju bagian mesin yang terlindung penutup.",
+          "queries": [
+            "wind turbine blade close up",
+            "wind turbine rotor",
+            "airplane wing flight",
+            "windmill blades"
+          ]
+        },
+        {
+          "id": "rosa-wind-3",
+          "title": "Dua putaran yang mudah tertukar",
+          "script": "Coba perhatikan posisi hidung turbin terhadap sebuah bukit di latar belakang. Kalau bilahnya berputar dan hidungnya tetap menunjuk ke bukit, kamu sedang melihat rotor berputar pada poros utama. Sekarang percepat rekaman beberapa jam dari kamera yang diam. Ada kemungkinan hidung tadi perlahan menghadap ke tempat lain. Seluruh rumah mesin di puncak menara ikut berbelok. Ini gerakan kedua yang tadi kita cari. Pada banyak turbin berporos mendatar, rotor bekerja di sisi tempat angin datang sebelum udara melewati menara. Saat arah angin berubah, sistem pengarah bisa memutar rumah mesin terhadap menara agar rotor kembali menghadap aliran. Dalam gambar teknik, gerakan mengubah arah hadap ini sering diberi nama yaw. Supaya mudah membayangkannya, pikirkan kipas meja yang kepalanya bisa menoleh ke kiri dan kanan. Baling-baling dapat terus berputar saat arah hadap kipas berubah. Pada turbin, tujuannya menangkap energi dari udara yang bergerak. Ada cara sederhana untuk membedakan perubahan arah turbin dari gerak kamera. Perhatikan apakah tepi menara bergeser terhadap bangunan jauh di belakangnya. Jika semua benda ikut bergeser, kameranya mungkin sedang bergerak. Gunakan rekaman dari satu titik tetap agar perbandingannya lebih jelas. Sekarang kita sudah tahu arah poros utama. Ternyata ada rancangan yang justru memasang poros tersebut tegak seperti tiang.",
+          "queries": [
+            "turbine nacelle",
+            "rotating wind turbine",
+            "wind farm sunset",
+            "wind turbine tower"
+          ]
+        },
+        {
+          "id": "rosa-wind-4",
+          "title": "Ketika poros berdiri tegak",
+          "script": "Pernah melihat alat berputar di atap dengan beberapa bilah melengkung yang tampak seperti pengocok telur raksasa? Salah satu desain turbin berporos tegak memang punya bentuk seperti itu. Bayangkan menarik garis dari pusat bagian atasnya menuju pusat bagian bawah. Garis tadi menjadi sumbu putaran. Bilah-bilahnya mengelilingi garis itu seperti orang berjalan mengitari tiang. Pada turbin berporos mendatar yang kita lihat di bukit, garis sumbunya justru menunjuk kurang lebih ke horizon. Coba gambar kedua lintasan ujung bilah di atas kertas. Dari depan, lintasan rotor di bukit tampak seperti lingkaran jam dinding. Pada desain berporos tegak, lihat dari atas untuk mendapatkan pandangan lingkaran yang sebanding. Perbedaan orientasi ini membawa konsekuensi menarik. Banyak turbin berporos tegak dapat menerima angin dari berbagai arah mendatar tanpa memutar seluruh kepala mesin untuk menghadapinya. Namun kemampuan menerima berbagai arah saja belum menjawab berapa banyak listrik yang dihasilkan. Untuk membandingkan dua desain, kita masih perlu luas yang disapu bilah, kondisi angin, serta pengukuran keluaran pada kondisi serupa. Kalau melihat video promosi turbin mungil yang berputar sangat cepat, cari informasi tersebut sebelum terpukau oleh kecepatannya. Ada benda lain di dalam turbin yang juga berputar. Kecepatannya bahkan bisa jauh berbeda dari putaran bilah yang terlihat di luar.",
+          "queries": [
+            "vertical axis wind turbine",
+            "vertical wind generator",
+            "wind turbine city",
+            "wind energy technology"
+          ]
+        },
+        {
+          "id": "rosa-wind-5",
+          "title": "Dua jalan dari rotor ke generator",
+          "script": "Mari masuk lewat gambar potongan rumah mesin. Cari pusat tempat pangkal semua bilah bertemu. Bagian itu disebut hub. Bersama bilah, hub membentuk rotor. Dari pusat rotor, ikuti garis poros ke belakang sampai bertemu perangkat yang mengubah gerak mekanis menjadi energi listrik. Pada sebagian desain, sepanjang jalur itu kamu akan menemukan sekumpulan roda gigi. Tugasnya menyesuaikan putaran yang diterima generator. Ingat sepeda dengan rantai dan dua roda bergigi. Satu putaran penuh roda bergigi besar di depan dapat membuat roda bergigi kecil di belakang berputar beberapa kali. Perubahan perbandingan jumlah gigi memungkinkan kecepatan putar yang berbeda pada kedua ujung sistem. Ada pertukaran antara kecepatan putaran dan besarnya momen putar. Roda gigi juga mengalami rugi energi, misalnya lewat gesekan. Kini buka gambar desain kedua. Rotor terhubung langsung ke generator yang dirancang bekerja pada putaran rotor. Dalam keterangan gambar kamu mungkin menemukan istilah penggerak langsung atau direct drive. Kalau mencari kotak roda gigi di diagram ini, kamu bisa menghabiskan waktu sampai besok pagi. Desainnya memang melewatkan tahap tersebut. Untuk membaca diagram mesin apa pun, ikuti sambungan fisiknya dari masukan hingga keluaran. Posisi komponen dalam gambar bisa berbeda, tetapi pertanyaan yang sama selalu berguna. Bagian mana menerima putaran, dan bagian mana mengeluarkan energi listrik?",
+          "queries": [
+            "wind turbine gearbox",
+            "industrial gears rotating",
+            "electric generator rotor",
+            "wind power generator"
+          ]
+        },
+        {
+          "id": "rosa-wind-6",
+          "title": "Mengapa jumlah putaran bisa mengecoh",
+          "script": "Dua turbin berputar dengan jumlah putaran per menit yang sama. Apakah energi yang mereka hasilkan dalam satu sore pasti sama? Coba pakai contoh angka sederhana. Bayangkan sebuah pembangkit kecil menghasilkan daya rata-rata dua kilowatt selama tiga jam. Energi yang dihasilkan selama waktu itu enam kilowatt jam. Pembangkit kedua menghasilkan tiga kilowatt selama satu jam, kemudian berhenti selama dua jam berikutnya. Dalam jendela waktu yang sama, totalnya tiga kilowatt jam. Pembangkit kedua sempat menghasilkan daya lebih besar, tetapi energi yang terkumpul selama satu sore justru lebih sedikit. Angka tadi sengaja dipilih untuk memudahkan hitungan, jauh dari perkiraan produksi sebuah lokasi tertentu. Saat menonton liputan energi, dengarkan apakah narator menyebut kilowatt atau kilowatt jam. Yang pertama menyatakan laju perpindahan energi. Yang kedua bisa dipakai untuk mencatat energi selama suatu periode, seperti angka yang kamu baca pada tagihan listrik. Kalau layar hanya menampilkan daya maksimum turbin, kita masih perlu mengetahui bagaimana keluarannya berubah dari waktu ke waktu. Bahkan jika durasi videonya satu jam penuh, menghitung putaran hanya memberi informasi kecepatan rotor. Kita belum tahu momen putar dan rugi energi di dalam sistem. Itulah alasan catatan pengukuran listrik menjadi pendamping penting gambar turbin yang berputar. Terakhir, kita ikuti energi itu menuju tempat pemakaiannya.",
+          "queries": [
+            "wind farm panorama",
+            "wind turbine spinning",
+            "wind power transmission",
+            "electricity meter"
+          ]
+        },
+        {
+          "id": "rosa-wind-7",
+          "title": "Ke mana listriknya pergi",
+          "script": "Di dekat sebuah peternakan, satu turbin bisa menjadi bagian dari sistem yang memasok kebutuhan listrik setempat. Di laut, barisan turbin besar terhubung melalui jaringan kabel yang membawa energi menuju daratan. Kedua pemandangan itu memperlihatkan dua keputusan berbeda. Pertama, di mana sumber angin tersedia. Kedua, bagaimana listrik sampai kepada pemakai. Sebuah rumah bisa memakai energi dari turbin di lahannya sambil tetap terhubung ke jaringan. Istilah pembangkitan tersebar merujuk pada hubungan pembangkit dengan tempat energi digunakan. Ukuran mesin saja kurang untuk menentukannya. Di sisi lain, ketika banyak turbin memasok jaringan bersama, mengikuti satu kabel sampai ke sebuah rumah belum cukup untuk menyatakan seluruh energi rumah itu berasal dari turbin tertentu. Berbagai pembangkit memasok sistem yang sama. Sekarang bayangkan kita kembali ke rekaman pertama dari bukit. Kamu bisa mengajukan tiga pertanyaan yang jawabannya memang bisa dicari dari gambar. Ke arah mana sumbu rotor menunjuk? Apakah rumah mesinnya berubah arah terhadap menara? Adakah petunjuk jaringan listrik di sekeliling lokasi? Untuk mengetahui produksi hari itu, cari catatan energi dengan periode pengukuran yang jelas. Dengan begitu, ketika melihat berita tentang pembangunan kebun angin berikutnya, kamu sudah tahu kapan perlu memperhatikan bilahnya, kapan mengikuti kabelnya, dan kapan harus pindah dari gambar yang indah ke angka yang benar-benar menjawab pertanyaanmu.",
+          "queries": [
+            "wind farm power lines",
+            "offshore wind farm",
+            "small wind turbine farm",
+            "electrical substation"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Dari Bilah ke Kabel, Bagaimana Turbin Angin Menghasilkan Listrik?",
+          "thumb": "ANGIN JADI LISTRIK?",
+          "shape": "plain"
+        }
+      ],
+      "sources": [
+        "https://www.energy.gov/eere/wind/how-do-wind-turbines-work",
+        "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php"
+      ]
     }
   ]
 }
