@@ -634,6 +634,7 @@ def render_listicle_voice(topic: dict, work: Path, item_gap: float | None = None
         prefix: str,
         default_kind: str | None = None,
         speed: float | None = None,
+        visual_item: int | None = None,
     ) -> float:
         nonlocal cursor
         sub = work / prefix
@@ -662,6 +663,8 @@ def render_listicle_voice(topic: dict, work: Path, item_gap: float | None = None
             ev = dict(ev)
             ev["start"] = round(float(ev.get("start") or 0) + cursor, 3)
             ev["end"] = round(float(ev.get("end") or 0) + cursor, 3)
+            if visual_item is not None:
+                ev["visual_item"] = visual_item
             timeline.append(ev)
         for start, end, tx in episode._parse_srt_cues(srt):
             cues.append((start + cursor, end + cursor, tx))
@@ -715,7 +718,7 @@ def render_listicle_voice(topic: dict, work: Path, item_gap: float | None = None
         body = clean_script(str(it.get("script") or ""))
         if not body:
             raise post_one.PostError(f"Naskah kosong pada bagian {i+1}.")
-        _append(f"Yang {ordinal}, {title}. {body}", f"item{i}")
+        _append(f"Yang {ordinal}, {title}. {body}", f"item{i}", visual_item=i)
 
     # Deterministic end CTA, inserted in code after the listicle script
     # (never via Gemini). Spoken in the same ZxeGzTVE4Bo Charon voice
@@ -784,59 +787,67 @@ def _pixabay_search_retry(api_key: str, query: str, attempts: int = 4) -> list[d
     return []
 
 
-def gather_clips(api_key: str, facts: list[dict], want: int = WANT_CLIPS) -> list[dict]:
-    used: set[int] = set()
-    picked: list[dict] = []
-    queries: list[tuple[list[str], str]] = []
-    for fact in facts:
-        for q in fact.get("queries") or []:
-            q = str(q).strip()
-            if q:
-                queries.append(([q], q))
-        for seg in fact.get("segments") or []:
-            if isinstance(seg, str) and seg.strip():
-                queries.append(([seg.strip()], seg.strip()))
-            elif isinstance(seg, list):
-                kws = [str(x).strip() for x in seg if str(x).strip()]
-                if kws:
-                    queries.append((kws, kws[0]))
-    random.shuffle(queries)
-    # Prefer distinctive queries first.
-    for keywords, q in queries:
-        if len(picked) >= want:
-            break
-        hits = _pixabay_search_retry(api_key, q)
-        if not hits:
-            continue
-        filtered = post_one.filter_hits(
-            hits, used, post_one.MIN_PREF_SEC, post_one.MAX_PREF_SEC, keywords=keywords, min_score=2.0,
-        )
-        if not filtered:
-            filtered = post_one.filter_hits(hits, used, 5, 120, keywords=keywords, min_score=2.0)
-        for hit in filtered:
-            try:
-                hid = int(hit["id"])
-            except (KeyError, TypeError, ValueError):
-                continue
-            if hid in used:
-                continue
-            try:
-                post_one.pick_video_url(hit)
-            except Exception:
-                continue
-            used.add(hid)
-            picked.append(hit)
-            if len(picked) >= want:
+def gather_clips(api_key: str, facts: list[dict], want: int = WANT_CLIPS) -> list[list[dict]]:
+    """Reserve subject-matched footage for each chapter before rendering."""
+    per_item, extra = divmod(want, len(facts))
+    pools = []
+    for index, fact in enumerate(facts):
+        limit = max(1, per_item + (index < extra))
+        queries, segments = post_one._fact_query_lists(fact)
+        subjects = post_one.fact_visual_subjects({**fact, "hook": fact.get("title")})
+        primary = subjects[0] if subjects else None
+        # Aim for distinct footage from the same topic, then add related details.
+        plan = ([primary] if primary else []) + queries + [q for group in segments for q in group]
+        candidates = []
+        extras = []
+        seen = set()
+        for query in dict.fromkeys(plan):
+            if len(candidates) >= limit and (not primary or candidates[0][0]):
                 break
-        log("INFO", f"Clips after query={q!r}: {len(picked)}")
-    if len(picked) < MIN_CLIPS:
-        raise post_one.PostError(f"Hanya dapat {len(picked)} klip Pixabay; butuh minimal {MIN_CLIPS}.")
-    log("INFO", f"Gathered {len(picked)} Pixabay clips")
-    return picked
+            hits = _pixabay_search_retry(api_key, query)
+            query_subjects = post_one.visual_subjects(query)
+            keywords = None if query_subjects else [query]
+            hits = post_one.filter_hits(hits, seen, 5, 120, keywords=keywords, min_score=2.0)
+            matching = []
+            for hit in hits:
+                try:
+                    post_one.pick_video_url(hit)
+                except post_one.PostError:
+                    continue
+                ident = int(hit["id"])
+                if ident in seen:
+                    continue
+                tags = post_one.visual_subjects(str(hit.get("tags") or ""))
+                exact = bool(primary and primary in tags)
+                if query_subjects and not any(subject in tags for subject in query_subjects):
+                    continue
+                seen.add(ident)
+                matching.append((exact, hit))
+                if len(matching) >= limit:
+                    break
+            if matching:
+                candidates.append(matching[0])
+                extras.extend(matching[1:])
+            candidates.sort(key=lambda candidate: not candidate[0])
+        if primary and not any(exact for exact, _ in candidates):
+            candidates.extend(pair for pair in extras if pair[0])
+        if len(candidates) < limit:
+            selected = {hit["id"] for _, hit in candidates}
+            candidates.extend(pair for pair in extras if pair[1]["id"] not in selected)
+        candidates.sort(key=lambda candidate: not candidate[0])
+        if not candidates or (primary and not candidates[0][0]):
+            raise post_one.PostError(f"Tidak ada stok visual yang cocok untuk bagian {index + 1}: {fact.get('title')}.")
+        pool = [hit for _, hit in candidates[:limit]]
+        pools.append(pool)
+        log("INFO", f"Visual bagian {index + 1}: {len(pool)} klip, fokus={primary or fact.get('title')}")
+    total = len({int(hit["id"]) for pool in pools for hit in pool})
+    if total < MIN_CLIPS:
+        raise post_one.PostError(f"Hanya dapat {total} klip berbeda yang sesuai; butuh minimal {MIN_CLIPS}.")
+    return pools
 
 
-def download_clips(hits: list[dict], work: Path) -> list[Path]:
-    paths: list[Path] = []
+def download_clips(hits: list[dict], work: Path) -> dict[int, Path]:
+    paths: dict[int, Path] = {}
     for hit in hits:
         hid = int(hit["id"])
         dest = work / f"src_{hid}.mp4"
@@ -846,7 +857,7 @@ def download_clips(hits: list[dict], work: Path) -> list[Path]:
             try:
                 post_one.download(url, dest)
                 if dest.is_file() and dest.stat().st_size > 1000:
-                    paths.append(dest)
+                    paths[hid] = dest
                     last = None
                     break
             except Exception as exc:  # noqa: BLE001
@@ -916,12 +927,40 @@ def make_black(dest: Path, duration: float) -> None:
     ], timeout=60)
 
 
-def stitch_video(paths: list[Path], timeline: list[dict], work: Path) -> Path:
+def item_for_shot(shot: dict, timeline: list[dict]) -> int | None:
+    start = float(shot["start"])
+    end = start + float(shot["duration"])
+    overlap_by_item: dict[int, float] = {}
+    for event in timeline:
+        item = event.get("visual_item")
+        if item is None:
+            continue
+        overlap = min(end, float(event["end"])) - max(start, float(event["start"]))
+        if overlap > 0:
+            overlap_by_item[item] = overlap_by_item.get(item, 0.0) + overlap
+    return max(overlap_by_item, key=overlap_by_item.get) if overlap_by_item else None
+
+
+def stitch_video(paths: dict[int, Path], timeline: list[dict], work: Path,
+                 pools: list[list[dict]], facts: list[dict], topic_title: str) -> Path:
     shots = plan_shots(timeline)
     if not shots:
         raise post_one.PostError("Gagal merencana potongan visual.")
+    available = [[hit for hit in pool if int(hit["id"]) in paths] for pool in pools]
+    primary = []
+    for item, (pool, fact) in enumerate(zip(available, facts), 1):
+        subjects = post_one.fact_visual_subjects({**fact, "hook": fact.get("title")})
+        focus = subjects[0] if subjects else None
+        if not pool or (focus and not any(
+            focus in post_one.visual_subjects(str(hit.get("tags") or "")) for hit in pool
+        )):
+            raise post_one.PostError(f"Klip utama bagian {item} gagal diunduh.")
+        primary.append(focus)
+    all_hits = list({int(hit["id"]): hit for pool in available for hit in pool}.values())
+    topic_subjects = post_one.visual_subjects(topic_title)
+    topic_focus = topic_subjects[0] if topic_subjects else None
     segs: list[Path] = []
-    clip_i = 0
+    cursors: dict[int | None, int] = {}
     for i, shot in enumerate(shots):
         seg = work / f"seg_{i:04d}.mp4"
         kind = shot.get("kind")
@@ -929,10 +968,15 @@ def stitch_video(paths: list[Path], timeline: list[dict], work: Path) -> Path:
         if kind == "black":
             make_black(seg, take)
         else:
-            raw = paths[clip_i % len(paths)]
+            item = item_for_shot(shot, timeline)
+            pool = available[item] if item is not None else all_hits
+            focus = primary[item] if item is not None else topic_focus
+            cursor = cursors.get(item, 0)
+            clip_index = post_one.rosa_clip_index(pool, shot, timeline, focus, cursor)
+            raw = paths[int(pool[clip_index]["id"])]
             landscape_segment(raw, seg, take, logo=(kind == "logo"), zoom=(i == 0 and kind != "logo"))
             if kind != "logo":
-                clip_i += 1
+                cursors[item] = cursor + 1
         segs.append(seg)
         if i and i % 20 == 0:
             log("INFO", f"Rendered visual segments {i}/{len(shots)}")
@@ -1663,11 +1707,12 @@ def main(argv: list[str] | None = None) -> int:
             )
 
         api_key = post_one.load_pixabay_key()
-        hits = gather_clips(api_key, chosen)
+        pools = gather_clips(api_key, chosen)
+        hits = list({int(hit["id"]): hit for pool in pools for hit in pool}.values())
         clip_dir = work / "clips"
         clip_dir.mkdir()
         paths = download_clips(hits, clip_dir)
-        picture = stitch_video(paths, timeline, work)
+        picture = stitch_video(paths, timeline, work, pools, chosen, str(topic.get("title") or ""))
 
         music = post_one.pick_music(theme)
         log("INFO", f"Music={music.name} theme={theme}")
