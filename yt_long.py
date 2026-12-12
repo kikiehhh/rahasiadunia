@@ -1468,6 +1468,9 @@ def build_description(topic: dict) -> tuple[str, list[str]]:
         "Video: Pixabay",
         "Musik: FreePD (CC0)",
     ]
+    sources = topic.get("sources") or []
+    if sources:
+        lines += ["", "Sumber:", *sources]
     desc = "\n".join(lines)
     tag_words = [
         "fakta dunia",
@@ -1692,6 +1695,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         used = used_topic_ids(data)
         topic = pick_listicle(used, getattr(args, "topic", None))
+        if not args.dry_run and str(topic.get("id")) in used:
+            raise post_one.PostError("Topik ini sudah pernah dipakai. Pilih topik baru untuk publikasi.")
         theme = str(topic.get("music") or "mystery")
         title = build_title(topic, recent=_recent_long_titles(data), seed=f"{today_wita()}:{topic.get('id')}")
         log("INFO", f"Long-form topic={topic.get('id')} title={title} shape={topic.get('title_shape')} music={theme}")
