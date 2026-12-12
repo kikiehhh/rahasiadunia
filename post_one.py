@@ -830,9 +830,33 @@ def collect_clips_for_fact(
             if len(found) >= min_needed:
                 break
 
-    if primary and not any(primary in visual_subjects(str(h.get("tags") or "")) for h in found):
-        return [], ",".join(used_queries), False
     core = queries[:2]
+    missing_subject = primary and not any(
+        primary in visual_subjects(str(hit.get("tags") or "")) for hit in found
+    )
+    if core and not primary and not allow_generic:
+        found = [hit for hit in found if clip_relevance(hit, core) >= 2.0]
+    if missing_subject or len(found) < min_needed:
+        for term in ([primary] if primary else core):
+            try:
+                illustrations = pixabay_search(api_key, f"{term} animation")
+            except PostError:
+                continue
+            for hit in filter_hits(illustrations, used | seen, 3, 180, keywords=[term], min_score=2.0):
+                if primary and primary not in visual_subjects(str(hit.get("tags") or "")):
+                    continue
+                if missing_subject and len(found) >= want:
+                    found.pop()
+                add_clip(hit, term)
+                if missing_subject:
+                    found.insert(0, found.pop())
+                    missing_subject = False
+                if len(found) >= min_needed:
+                    break
+            if len(found) >= min_needed and not missing_subject:
+                break
+    if missing_subject:
+        return [], ",".join(used_queries), False
     if core and found and not allow_generic and not primary:
         specific = [h for h in found if clip_relevance(h, core) >= 2.0]
         if len(specific) < min_needed:
