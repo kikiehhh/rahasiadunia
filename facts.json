@@ -409,6 +409,66 @@
           "galaxy"
         ]
       ]
+    },
+    {
+      "script": "Matahari terlihat putih, tapi sebenarnya gabungan semua warna pelangi yang merambat dalam bentuk gelombang. Gelombang biru yang pendek lebih mudah tersebar oleh molekul gas di atmosfer bumi, membuat langit tampak biru. Saat matahari merendah, cahayanya harus menembus lapisan udara yang jauh lebih tebal. Akibatnya, lebih banyak cahaya biru yang terserap dan terpencar, sehingga hanya warna merah dan kuning yang lolos langsung ke mata kita. Fenomena ini juga dipengaruhi oleh debu dan polusi di udara.",
+      "queries": [
+        "orange sunset sky horizon",
+        "sunlight shining through prism",
+        "light waves ocean animation",
+        "atmosphere scattering sunlight earth",
+        "dust particles in air sunlight"
+      ],
+      "hook": "Tahukah kamu, saat senja, matahari sebenarnya mengirim warna merah dan kuning karena cahaya biru sudah habis tersebar di udara.",
+      "segments": [
+        [
+          "orange sunset sky horizon"
+        ],
+        [
+          "sunlight shining through prism"
+        ],
+        [
+          "light waves ocean animation"
+        ],
+        [
+          "atmosphere scattering sunlight earth"
+        ],
+        [
+          "dust particles in air sunlight"
+        ]
+      ],
+      "id": "rosa-skylight",
+      "sources": [
+        "https://spaceplace.nasa.gov/blue-sky/en/"
+      ]
+    },
+    {
+      "script": "Ekor komet ternyata selalu menjauhi Matahari, bukan mengikutinya dari belakang seperti dugaan banyak orang. Saat komet yang tersusun dari es dan material organik ini mendekati Matahari, panasnya mengubah es menjadi gas dan membentuk atmosfer besar bernama koma. Tekanan dari cahaya serta partikel berkecepatan tinggi dari angin surya kemudian mendorong debu dan gas dari koma tersebut menjauh dari Matahari. Inilah yang membuat komet memiliki ekor terang yang selalu membelakangi arah Matahari, bahkan saat komet itu bergerak meninggalkan pusat tata surya kita.",
+      "queries": [
+        "comet tail solar wind space",
+        "comet approaching sun astronomy",
+        "comet coma dust and gas",
+        "solar system icy comet nucleus"
+      ],
+      "hook": "Ekor komet ternyata selalu menjauhi Matahari, bukan mengikutinya dari belakang seperti dugaan banyak orang.",
+      "segments": [
+        [
+          "comet tail solar wind space"
+        ],
+        [
+          "comet approaching sun astronomy"
+        ],
+        [
+          "comet coma dust and gas"
+        ],
+        [
+          "solar system icy comet nucleus"
+        ]
+      ],
+      "id": "rosa-comet",
+      "sources": [
+        "https://science.nasa.gov/solar-system/comets/facts/"
+      ]
     }
   ],
   "mystery": [
@@ -1332,6 +1392,162 @@
           "wind bamboo"
         ]
       ]
+    },
+    {
+      "script": "Batu karang putih yang tampak mati ternyata sebenarnya masih hidup! Karang bukanlah tumbuhan melainkan hewan laut menetap yang memiliki tentakel untuk menangkap makanan. Mereka membentuk kemitraan unik dengan alga mikroskopis di dalam jaringannya. Saat stres akibat perubahan suhu atau cahaya, karang mengeluarkan alga tersebut dan berubah menjadi putih. Kondisi memutih ini bukan berarti karang sudah mati, karena mereka masih bisa bertahan hidup meski berada dalam tekanan tinggi. Rangkaian polip kecil terus membangun kerangka batu kapur yang membentuk terumbu karang.",
+      "queries": [
+        "white bleached coral underwater",
+        "coral polyps capturing food",
+        "underwater coral reef close up",
+        "marine algae inside coral tissue",
+        "diverse coral reef ecosystem"
+      ],
+      "hook": "Batu karang putih yang tampak mati ternyata sebenarnya masih hidup!",
+      "segments": [
+        [
+          "white bleached coral underwater"
+        ],
+        [
+          "coral polyps capturing food"
+        ],
+        [
+          "underwater coral reef close up"
+        ],
+        [
+          "marine algae inside coral tissue"
+        ],
+        [
+          "diverse coral reef ecosystem"
+        ]
+      ],
+      "id": "rosa-coral",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/coral.html"
+      ]
+    },
+    {
+      "script": "Pernahkah kamu melihat awan yang bentuknya mirip kapas putih lembut sementara yang lain abu-abu rata? Awan dinamai berdasarkan bentuk dan ketinggiannya dari permukaan bumi. Sebagian besar dibagi jadi kelompok tinggi, menengah, dan rendah. Uniknya, ada juga awan yang dikelompokkan bukan berdasarkan tinggi, melainkan karakteristik uniknya. Misalnya awan yang terbentuk di atas gunung atau awan yang tumbuh ke atas vertikal, bukan melebar. Kenali jenisnya supaya kamu tahu persis posisi awan tersebut di langit.",
+      "queries": [
+        "puffy cotton clouds sky",
+        "grey uniform clouds",
+        "mountain lenticular clouds",
+        "vertical growing clouds",
+        "high altitude clouds"
+      ],
+      "hook": "Awak kabur jet ternyata terbang di bawah awan khusus!",
+      "segments": [
+        [
+          "puffy cotton clouds sky"
+        ],
+        [
+          "grey uniform clouds"
+        ],
+        [
+          "mountain lenticular clouds"
+        ],
+        [
+          "vertical growing clouds"
+        ],
+        [
+          "high altitude clouds"
+        ]
+      ],
+      "id": "rosa-cloud",
+      "sources": [
+        "https://scied.ucar.edu/learning-zone/clouds/cloud-types"
+      ]
+    },
+    {
+      "script": "Bunga adalah alat bagi tumbuhan untuk membuat biji demi generasi berikutnya. Agar biji terbentuk, serbuk sari dari kepala sari jantan harus pindah ke kepala putik betina dari spesies yang sama. Karena tidak bisa bergerak sendiri, bunga memanfaatkan vektor seperti angin, air, burung, serangga, kupu-kupu, hingga kelelawar sebagai penyerbuk. Uniknya, ini terjadi tanpa sengaja saat hewan sedang makan atau mencari nektar. Serbuk sari menempel di tubuh mereka, lalu jatuh ke bunga lain saat mereka berkunjung kembali, membuat pembuahan sukses terjadi.",
+      "queries": [
+        "close up flower blooming",
+        "bee collecting pollen on flower",
+        "butterfly drinking nectar",
+        "hummingbird visiting flower",
+        "wind blowing flower pollen"
+      ],
+      "hook": "Bunga cantik ternyata punya cara unik membuat hewan tanpa sadar jadi kurir rahasia!",
+      "segments": [
+        [
+          "close up flower blooming"
+        ],
+        [
+          "bee collecting pollen on flower"
+        ],
+        [
+          "butterfly drinking nectar"
+        ],
+        [
+          "hummingbird visiting flower"
+        ],
+        [
+          "wind blowing flower pollen"
+        ]
+      ],
+      "id": "rosa-pollination",
+      "sources": [
+        "https://www.fs.usda.gov/wildflowers/pollinators/What_is_Pollination/"
+      ]
+    },
+    {
+      "script": "Pohon bukan sekadar tanaman biasa. Setiap lingkar tumbuh di dalam batangnya dapat menceritakan kondisi iklim di masa lalu. Arsip data lingkar pohon terbesar di dunia, yaitu International Tree-Ring Data Bank, menyimpan informasi penting dari lebih dari lima ribu situs di enam benua. Di sini, Anda bisa menemukan ukuran lebar cincin, kepadatan kayu, hingga pengukuran isotop yang merekonstruksi parameter iklim masa lampau. Mengakses data ilmiah ini sangat membantu peneliti memahami perubahan lingkungan secara global.",
+      "queries": [
+        "tree rings cross section macro",
+        "forest trees sunlight canopy",
+        "scientific research tree data",
+        "global climate data analysis"
+      ],
+      "hook": "Lingkar pohon ternyata menyimpan rekaman rahasia sejarah iklim bumi yang mengejutkan!",
+      "segments": [
+        [
+          "tree rings cross section macro"
+        ],
+        [
+          "forest trees sunlight canopy"
+        ],
+        [
+          "scientific research tree data"
+        ],
+        [
+          "global climate data analysis"
+        ]
+      ],
+      "id": "rosa-forest",
+      "sources": [
+        "https://www.ncei.noaa.gov/products/paleoclimatology/tree-ring"
+      ]
+    },
+    {
+      "script": "Pelangi bergerak saat Anda berjalan karena sebenarnya pelangi tidak memiliki posisi tetap. Pelangi tercipta dari cahaya matahari yang masuk dan dibiaskan oleh tetesan air di atmosfer. Sinar matahari terpecah menjadi spektrum warna lengkap saat keluar dari tetesan air tersebut, dengan warna merah di bagian atas dan violet di bagian bawah. Anda hanya dapat melihat pelangi setelah hujan ketika ada air di udara dan matahari bersinar. Karena pelangi bergantung pada sudut pandang mata Anda terhadap tetesan air, posisinya ikut bergeser saat Anda bergerak.",
+      "queries": [
+        "rainbow moving in sky",
+        "sunlight entering water droplet",
+        "raindrops refracting sunlight",
+        "person walking looking at rainbow",
+        "colorful spectrum of rainbow"
+      ],
+      "hook": "Pelangi bergerak saat Anda berjalan karena sebenarnya pelangi tidak memiliki posisi tetap.",
+      "segments": [
+        [
+          "rainbow moving in sky"
+        ],
+        [
+          "sunlight entering water droplet"
+        ],
+        [
+          "raindrops refracting sunlight"
+        ],
+        [
+          "person walking looking at rainbow"
+        ],
+        [
+          "colorful spectrum of rainbow"
+        ]
+      ],
+      "id": "rosa-rainbow",
+      "sources": [
+        "https://scied.ucar.edu/learning-zone/atmosphere/rainbows"
+      ]
     }
   ],
   "ocean": [
@@ -1797,6 +2013,134 @@
       "posted": true,
       "exclude_reason": "Already posted (Reel 4568995860005906); do not repeat.",
       "covered_in_long": "7-hewan-kemampuan-sulit-dipercaya"
+    },
+    {
+      "script": "Pasang surut air laut sangat penting untuk aktivitas maritim agar kapal tidak kandas di beting pasir. Operasi pelayaran di seluruh dunia sangat bergantung pada data akurat tentang pasang surut dan arus air. NOAA menyediakan akses data pengamatan historis serta prediksi tinggi air dan arus pesisir secara real-time. Melalui tutorial khusus, Anda dapat memahami sistem kompleks yang mengatur pergerakan air laut ini. Manfaatkan panduan sumber daya terpercaya untuk keselamatan pelayaran dan pelindung aktivitas pantai Anda setiap hari.",
+      "queries": [
+        "ship stranded on sandbar low tide",
+        "crew inspecting ship hull beach",
+        "ocean waves crashing coastal rocks",
+        "scientific water level monitoring station",
+        "cargo ship navigating calm ocean"
+      ],
+      "hook": "Kapal besar ini terdampar tiba-tiba karena air laut surut sangat cepat!",
+      "segments": [
+        [
+          "ship stranded on sandbar low tide"
+        ],
+        [
+          "crew inspecting ship hull beach"
+        ],
+        [
+          "ocean waves crashing coastal rocks"
+        ],
+        [
+          "scientific water level monitoring station"
+        ],
+        [
+          "cargo ship navigating calm ocean"
+        ]
+      ],
+      "id": "rosa-tides",
+      "sources": [
+        "https://oceanservice.noaa.gov/education/tutorial_tides/"
+      ]
+    },
+    {
+      "script": "Samudera tidak pernah diam karena energi terus melewatinya secara melingkar. Bayangkan angin meniup permukaan air, menciptakan gesekan dan puncak gelombang yang bergerak jauh melintasi cekungan samudra tanpa membawa massa airnya ke daratan. Selain angin harian, badai berat seperti hurikan, letusan gunung berapi bawah laut, hingga gaya gravitasi matahari dan bulan turut menciptakan ragam gelombang kita. Dari embusan angin hingga pasang surut, gerakan energi ini adalah kekuatan hidup samudera dunia yang sangat luar biasa.",
+      "queries": [
+        "ocean waves aerial view",
+        "wind blowing over ocean water",
+        "severe storm ocean waves",
+        "underwater volcanic eruption",
+        "moon pulling ocean tides"
+      ],
+      "hook": "Tahukah kamu, gelombang laut yang menyeramkan sebenarnya tidak memindahkan air sama sekali?",
+      "segments": [
+        [
+          "ocean waves aerial view"
+        ],
+        [
+          "wind blowing over ocean water"
+        ],
+        [
+          "severe storm ocean waves"
+        ],
+        [
+          "underwater volcanic eruption"
+        ],
+        [
+          "moon pulling ocean tides"
+        ]
+      ],
+      "id": "rosa-waves",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+      ]
+    },
+    {
+      "script": "Air laut itu asin karena garamnya berasal dari dua sumber utama yaitu dar dasar laut dan limpasan daratan. Hujan yang sedikit asam mengikis batuan daratan dan melepaskan ion mineral yang terbawa aliran sungai menuju samudra. Sementara itu di dasar laut cairan hidrotermal keluar dari celah kerak bumi akibat pemanasan magma. Letusan gunung berapi bawah laut dan kubah garam turut menyumbang mineral. Ion klorida dan natrium mendominasi hingga delapan puluh lima persen kandungan terlarut di dalam air laut kita sekarang.",
+      "queries": [
+        "ocean waves crashing coastline",
+        "river flowing through green forest",
+        "underwater hydrothermal vent deep sea",
+        "underwater volcanic eruption glowing magma",
+        "crystal clear salty ocean water"
+      ],
+      "hook": "Air laut itu asin dan sungguh bikin penasaran karena air sungai tidak begitu!",
+      "segments": [
+        [
+          "ocean waves crashing coastline"
+        ],
+        [
+          "river flowing through green forest"
+        ],
+        [
+          "underwater hydrothermal vent deep sea"
+        ],
+        [
+          "underwater volcanic eruption glowing magma"
+        ],
+        [
+          "crystal clear salty ocean water"
+        ]
+      ],
+      "id": "rosa-salt",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/whysalty.html"
+      ]
+    },
+    {
+      "script": "Lumba-lumba adalah mamalia laut cerdas dari kelompok cetacea yang punya moncong panjang, gigi berbentuk kerucut, dan tubuh yang lebih ramping dibanding porpoise yang gemuk. Mereka juga punya sirip punggung melengkung seperti sabit serta sangat cerewet karena sering bersiul lewat lubang sembur untuk saling ngobrol di dalam air. Sementara itu, porpoise tidak bisa bersiul dan punya sirip berbentuk segitiga. Meski mirip, lumba-lumba dan porpoise punya bentuk wajah dan sirip yang sangat berbeda.",
+      "queries": [
+        "dolphin swimming underwater",
+        "dolphin body shape curve fin",
+        "dolphin smiling face beak",
+        "dolphin blowing water surface",
+        "ocean marine mammals school"
+      ],
+      "hook": "Lumba-lumba punya senyuman paling ramah di laut, tapi tahukah kamu mereka sebenarnya mamalia cerdas yang punya tubuh lebih langsing dan sirip melengkung dibanding porpoise?",
+      "segments": [
+        [
+          "dolphin swimming underwater"
+        ],
+        [
+          "dolphin body shape curve fin"
+        ],
+        [
+          "dolphin smiling face beak"
+        ],
+        [
+          "dolphin blowing water surface"
+        ],
+        [
+          "ocean marine mammals school"
+        ]
+      ],
+      "id": "rosa-dolphin",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/dolphin_porpoise.html"
+      ]
     }
   ],
   "tubuh": [
@@ -2437,6 +2781,134 @@
           "old window glass",
           "old window glass"
         ]
+      ]
+    },
+    {
+      "script": "Pernahkah kamu berpikir bagaimana suara di udara bisa kita dengar? Pendengaran bergantung pada serangkaian langkah rumit yang mengubah gelombang suara di udara menjadi sinyal listrik. Proses menakjubkan ini dimulai saat gelombang suara masuk ke telinga kita. Setelah itu, saraf pendengaran kita bertugas membawa sinyal-sinyal listrik tersebut langsung ke otak. Otak kemudian mengolahnya menjadi suara yang kita kenal sehari-hari. Tanpa langkah-langkah rumit ini, kita tidak akan bisa menikmati musik atau mengobrol dengan teman.",
+      "queries": [
+        "sound waves in air animation",
+        "human ear anatomy close up",
+        "auditory nerve science graphic",
+        "brain receiving electrical signals",
+        "person listening to music happy"
+      ],
+      "hook": "Telinga dan otak mengubah suara menjadi sinyal listrik yang sangat cepat.",
+      "segments": [
+        [
+          "sound waves in air animation"
+        ],
+        [
+          "human ear anatomy close up"
+        ],
+        [
+          "auditory nerve science graphic"
+        ],
+        [
+          "brain receiving electrical signals"
+        ],
+        [
+          "person listening to music happy"
+        ]
+      ],
+      "id": "rosa-sound",
+      "sources": [
+        "https://www.nidcd.nih.gov/health/how-do-we-hear"
+      ]
+    },
+    {
+      "script": "Batang meteran NIST dulu sangat bergantung pada dua goresan fisik pada sebuah batangan platinum iridium. Sekarang standar panjang jauh lebih modern dan presisi. Meter didefinisikan secara akurat dengan memanfaatkan kecepatan cahaya di ruang hampa. Sementara itu pada tahun 1959, satuan inci resmi diseragamkan menjadi tepat dua puluh lima koma empat milimeter berdasarkan sistem metrik. Perubahan ini memastikan standar pengukuran di berbagai negara menjadi selaras dan konsisten untuk kebutuhan ilmu pengetahuan serta teknologi masa kini.",
+      "queries": [
+        "platinum iridium measurement bar NIST",
+        "speed of light physics vacuum",
+        "metric ruler calibration close up",
+        "historical science measuring tools",
+        "modern laboratory precision equipment"
+      ],
+      "hook": "Batang meteran NIST ternyata pernah ditentukan dari goresan fisik yang mengejutkan!",
+      "segments": [
+        [
+          "platinum iridium measurement bar NIST"
+        ],
+        [
+          "speed of light physics vacuum"
+        ],
+        [
+          "metric ruler calibration close up"
+        ],
+        [
+          "historical science measuring tools"
+        ],
+        [
+          "modern laboratory precision equipment"
+        ]
+      ],
+      "id": "rosa-measure",
+      "sources": [
+        "https://www.nist.gov/pml/owm/si-units-length"
+      ]
+    },
+    {
+      "script": "Pernahkah Anda melihat peta dan bertanya-tanya apa arti angka satu banding dua puluh lima ribu? Angka ini adalah proporsi yang dipilih untuk peta tertentu. Pemilihan skala yang tepat sangat bergantung pada ukuran selembar kertas dan penempatan fitur yang akurat agar semua elemen penting pas. Area tanah, sungai, danau, jalan, serta jarak antar fitur di permukaan bumi harus digambarkan secara proporsional jauh lebih kecil daripada aslinya, sehingga seluruh wilayah yang sangat luas dapat diringkas dengan sempurna dan mudah dipahami dalam satu genggaman tangan.",
+      "queries": [
+        "detailed world map paper",
+        "measuring distance on map",
+        "rivers and lakes aerial view",
+        "winding roads landscape drone",
+        "cartography tools on desk"
+      ],
+      "hook": "Sebuah peta dengan skala satu banding dua puluh lima ribu ternyata mampu menyembunyikan jarak nyata yang sangat jauh!",
+      "segments": [
+        [
+          "detailed world map paper"
+        ],
+        [
+          "measuring distance on map"
+        ],
+        [
+          "rivers and lakes aerial view"
+        ],
+        [
+          "winding roads landscape drone"
+        ],
+        [
+          "cartography tools on desk"
+        ]
+      ],
+      "id": "rosa-scale",
+      "sources": [
+        "https://www.usgs.gov/publications/map-scales"
+      ]
+    },
+    {
+      "script": "Saat membaca berita astronomi, tahun cahaya bukanlah ukuran waktu melainkan jarak yang ditempuh cahaya dalam satu tahun. Karena jaraknya yang sangat jauh, cahaya butuh waktu untuk mencapai Bumi. Artinya, ketika kita melihat Matahari, kita melihatnya seperti delapan koma tiga menit yang lalu. Bintang terdekat terlihat seperti empat koma tiga tahun yang lalu. Bahkan galaksi Andromeda terlihat seperti dua setengah juta tahun di masa lalu. Memahami konsep ini membantu kita melihat sejarah alam semesta saat cahaya dari bintang jauh akhirnya tiba.",
+      "queries": [
+        "distant galaxies space telescope",
+        "speed of light animation space",
+        "sun light shining earth space",
+        "andromeda galaxy hubble view",
+        "deep space galaxies background"
+      ],
+      "hook": "Galaksi terjauh ternyata terlihat seperti masa lalu yang berusia miliaran tahun!",
+      "segments": [
+        [
+          "distant galaxies space telescope"
+        ],
+        [
+          "speed of light animation space"
+        ],
+        [
+          "sun light shining earth space"
+        ],
+        [
+          "andromeda galaxy hubble view"
+        ],
+        [
+          "deep space galaxies background"
+        ]
+      ],
+      "id": "rosa-lightyear",
+      "sources": [
+        "https://spaceplace.nasa.gov/light-year/en/"
       ]
     }
   ]
