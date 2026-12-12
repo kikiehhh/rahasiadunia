@@ -20,7 +20,7 @@ BASE = Path(__file__).resolve().parent
 HISTORY_PATH = BASE / "hook_history.json"
 HISTORY_LIMIT = 24
 
-STYLES = ("nggak_tahu", "ilmuwan", "question", "number")
+STYLES = ("direct", "observation", "question", "number")
 
 # Only distinctive quantities — bare words like "satu" appear in normal
 # Indonesian and must not trigger a "shocking number" hook on their own.
@@ -315,22 +315,6 @@ def _core_claim(fact: dict) -> str:
     return raw
 
 
-def _number_phrase(fact: dict) -> str | None:
-    source = fact_source_text(fact)
-    # Prefer a sentence that actually contains a number.
-    sentences = re.split(r"(?<=[.!?…])\s+", source)
-    for sent in sentences:
-        if extract_numbers(sent) and 4 <= word_count(sent) <= 28:
-            words = sent.split()
-            if len(words) > 16:
-                sent = " ".join(words[:16]).rstrip(" ,;:")
-            return sent.rstrip(" .")
-    nums = extract_numbers(source)
-    if not nums:
-        return None
-    core = _core_claim(fact)
-    return f"{core} — {nums[0]}"
-
 
 def fallback_comment_prompt(fact: dict) -> str:
     editorial_prompt = normalize(str(fact.get("comment_prompt") or ""))
@@ -350,32 +334,13 @@ def fallback_hook(fact: dict, style: str | None = None) -> dict:
     """Build a curiosity hook strictly from the fact text."""
     style = style or pick_style(fact)
     core = _core_claim(fact)
-    core_l = core[0].lower() + core[1:] if core and core[0].isupper() and (len(core) < 2 or not core[1].isupper()) else core
-    number_phrase = _number_phrase(fact)
-
-    if style == "number" and not number_phrase:
+    spoken = normalize(core)
+    if style == "number" and not extract_numbers(spoken):
+        style = "direct"
+    if spoken.endswith("?"):
         style = "question"
-
-    spoken = ""
-    if style == "nggak_tahu":
-        spoken = f"Kamu pasti nggak tahu, {core_l}."
-    elif style == "ilmuwan":
-        spoken = f"Ilmuwan sampai bingung soal ini: {core_l}."
-    elif style == "question":
-        base = core.rstrip(" .?!")
-        if base.endswith("?"):
-            spoken = base if base[0].isupper() else base[0].upper() + base[1:]
-            if not spoken.endswith("?"):
-                spoken += "?"
-        else:
-            spoken = f"Tahukah kamu, {core_l.rstrip(' .?!')}?"
-    elif style == "number":
-        spoken = f"Angkanya bikin merinding: {number_phrase}."
-    else:
-        spoken = f"Kamu pasti nggak tahu, {core_l}."
-        style = "nggak_tahu"
-
-    spoken = normalize(spoken)
+    elif not spoken.endswith((".", "!", "…")):
+        spoken += "."
     if word_count(spoken) > 22:
         words = spoken.split()
         spoken = " ".join(words[:22]).rstrip(" ,;:") + ("?" if style == "question" else ".")
@@ -392,26 +357,7 @@ def fallback_hook(fact: dict, style: str | None = None) -> dict:
 def _screen_from_spoken(spoken: str, style: str, fact: dict) -> str:
     """Shorter complete on-screen hook; the full line stays spoken."""
     spoken_n = normalize(spoken).rstrip(" .")
-    core = compact_phrase(_core_claim(fact))
-    prefix = ""
-    body = spoken_n
-    if style == "nggak_tahu":
-        prefix = "Kamu pasti nggak tahu"
-        body = compact_phrase(re.sub(r"(?i)^kamu pasti nggak tahu,?\s*", "", spoken_n)) or core
-    elif style == "ilmuwan":
-        prefix = "Ilmuwan sampai bingung"
-        body = compact_phrase(re.sub(r"(?i)^ilmuwan sampai bingung( soal ini)?:?\s*", "", spoken_n)) or core
-    elif style == "question":
-        body = compact_phrase(spoken_n)
-    elif style == "number":
-        body = compact_phrase(_number_phrase(fact) or spoken_n)
-    else:
-        body = compact_phrase(spoken_n)
-    if prefix:
-        rest = wrap_screen(body, max_lines=2, max_chars=24)
-        lines = [_clean_screen_line(prefix)] + [_clean_screen_line(ln) for ln in rest.splitlines() if ln.strip()]
-        return "\n".join(ln for ln in lines[:3] if ln)
-    return wrap_screen(body, max_lines=3, max_chars=24)
+    return wrap_screen(compact_phrase(spoken_n), max_lines=3, max_chars=24)
 
 
 def hook_is_faithful(hook: dict, fact: dict) -> bool:
@@ -493,10 +439,9 @@ def _llm_prompt(fact: dict, style: str, recent: list[str]) -> str:
         "- Jika mengajak komentar, tanyakan satu pengamatan konkret dari topik ini.\n"
         "- Jawaban HANYA JSON: "
         '{"style":"","spoken":"","screen":"","comment_prompt":""}\n\n'
-        f"Gaya referensi: nggak_tahu = 'Kamu pasti nggak tahu...'; "
-        "ilmuwan = 'Ilmuwan sampai bingung...'; "
-        "question = pertanyaan; number = menonjolkan angka yang memang ada di fakta. "
-        "Tidak ada gaya jangan-skip.\n\n"
+        "Sebut subjek di awal dalam tiga detik pertama. Hindari pembuka klise dan klaim ilmuwan bingung. "
+        "direct = fakta konkret, observation = detail visual, question = pertanyaan spesifik, "
+        "number = angka yang didukung naskah.\n\n"
         f"FAKTA:\n{source[:1200]}"
     )
 
