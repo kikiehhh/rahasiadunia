@@ -694,6 +694,74 @@ def _first_unused_clip(api_key: str, keywords: list[str], used: set[int], loose:
     return None, ""
 
 
+# Narration uses Indonesian; stock tags usually use English.
+_VISUAL_SUBJECTS = {
+    "cat": ("kucing", "cat", "cats", "kitten", "kittens"),
+    "dog": ("anjing", "dog", "dogs", "puppy", "puppies"),
+    "rabbit": ("kelinci", "rabbit", "rabbits", "bunny"),
+    "tiger": ("harimau", "tiger", "tigers"),
+    "elephant": ("gajah", "elephant", "elephants"),
+    "dolphin": ("lumba lumba", "dolphin", "dolphins"),
+    "shark": ("hiu", "shark", "sharks"),
+    "octopus": ("gurita", "octopus", "octopuses"),
+    "turtle": ("kura kura", "penyu", "turtle", "turtles", "tortoise"),
+    "owl": ("burung hantu", "owl", "owls"),
+    "eagle": ("elang", "eagle", "eagles"),
+    "butterfly": ("kupu kupu", "butterfly", "butterflies"),
+    "bee": ("lebah", "bee", "bees", "honeybee"),
+    "whale": ("paus", "whale", "whales"),
+    "moai": ("moai",),
+    "volcano": ("gunung api", "gunung berapi", "volcano", "volcanoes"),
+    "moon": ("bulan purnama", "permukaan bulan", "moon", "lunar"),
+    "pyramid": ("piramida", "pyramid", "pyramids"),
+}
+
+
+def visual_subjects(text: str) -> list[str]:
+    words = " ".join(re.findall(r"\w+", text.lower()))
+    words = re.sub(r"\bhot dogs?\b", "", words)
+    words = re.sub(r"\bwhale sharks?\b|\bhiu paus\b", "shark", words)
+    matches = []
+    for subject, aliases in _VISUAL_SUBJECTS.items():
+        positions = [m.start() for term in aliases
+                     for m in re.finditer(rf"(?<!\w){re.escape(term)}(?!\w)", words)]
+        if positions:
+            matches.append((min(positions), subject))
+    return [subject for _, subject in sorted(matches)]
+
+
+def fact_visual_subjects(fact: dict) -> list[str]:
+    queries, _ = _fact_query_lists(fact)
+    evidence = [*queries[:1], str(fact.get("hook") or ""), *queries[1:2]]
+    return list(dict.fromkeys(subject for text in evidence for subject in visual_subjects(text)))
+
+
+def rosa_clip_index(picks: list[dict], shot: dict, timeline: list[dict],
+                    primary: str | None, cursor: int) -> int:
+    """Match the phrase being spoken, then prefer the main subject over background shots."""
+    start = float(shot.get("start") or 0)
+    end = start + float(shot.get("duration") or 0)
+    phrases = sorted(
+        (event for event in timeline
+         if float(event.get("end") or 0) > start and float(event.get("start") or 0) < end),
+        key=lambda event: min(end, float(event["end"])) - max(start, float(event["start"])),
+        reverse=True,
+    )
+    requested = list(dict.fromkeys(
+        subject for phrase in phrases for subject in visual_subjects(str(phrase.get("text") or ""))
+    ))
+    if cursor == 0 and primary:
+        requested.insert(0, primary)
+    elif primary and primary not in requested:
+        requested.append(primary)
+    for subject in requested:
+        candidates = [i for i, hit in enumerate(picks)
+                      if subject in visual_subjects(str(hit.get("tags") or ""))]
+        if candidates:
+            return candidates[cursor % len(candidates)]
+    return cursor % len(picks)
+
+
 def collect_clips_for_fact(
     api_key: str,
     fact: dict,
@@ -715,6 +783,20 @@ def collect_clips_for_fact(
         seen.add(hid)
         found.append(hit)
         used_queries.append(query)
+
+    subjects = fact_visual_subjects(fact)
+    primary = subjects[0] if subjects else None
+    if primary:
+        try:
+            stock = pixabay_search(api_key, primary)
+        except PostError:
+            stock = []
+        matching = filter_hits(stock, used, 3, 180, keywords=[primary], min_score=2.0)
+        for hit in matching:
+            if primary in visual_subjects(str(hit.get("tags") or "")):
+                add_clip(hit, primary)
+                break
+        queries = list(dict.fromkeys([*queries, *subjects]))
 
     # 1) One clip per narration segment, searching that segment's keywords then the fact list.
     for seg_kws in segments:
@@ -748,8 +830,10 @@ def collect_clips_for_fact(
             if len(found) >= min_needed:
                 break
 
-    core = queries[:2] if len(queries) >= 2 else list(queries)
-    if core and found and not allow_generic:
+    if primary and not any(primary in visual_subjects(str(h.get("tags") or "")) for h in found):
+        return [], ",".join(used_queries), False
+    core = queries[:2]
+    if core and found and not allow_generic and not primary:
         specific = [h for h in found if clip_relevance(h, core) >= 2.0]
         if len(specific) < min_needed:
             log("INFO", f"Fact {fact.get('id')} has only {len(specific)} core-matching clip(s); skipping")
@@ -981,7 +1065,14 @@ def assemble_episode(
     n = len(hits)
     if n < episode.MIN_CLIPS:
         raise PostError(f"Need at least {episode.MIN_CLIPS} matching clips, got {n}")
-    picks = sort_hits_striking_first(hits)[:episode.MAX_CLIPS]
+    subjects = fact_visual_subjects(fact)
+    primary_subject = subjects[0] if subjects else None
+    ranked = sort_hits_striking_first(hits)
+    if primary_subject:
+        ranked.sort(key=lambda hit: primary_subject not in visual_subjects(str(hit.get("tags") or "")))
+        if primary_subject not in visual_subjects(str(ranked[0].get("tags") or "")):
+            raise PostError(f"No footage with the main subject: {primary_subject}")
+    picks = ranked[:episode.MAX_CLIPS]
     paths: list[Path] = []
     durs: list[float] = []
     for hit in picks:
@@ -1024,8 +1115,9 @@ def assemble_episode(
                     episode.make_black_segment(seg, take)
                     segs.append(seg)
                 else:
-                    raw = paths[clip_i % len(paths)]
-                    hit = picks[clip_i % len(picks)]
+                    clip_index = rosa_clip_index(picks, shot, timeline, primary_subject, clip_i)
+                    raw = paths[clip_index]
+                    hit = picks[clip_index]
                     episode.vertical_segment(
                         raw, seg, take, logo=(kind == "logo"),
                         zoom=(i == 0 and kind == "clip"),
@@ -1489,15 +1581,7 @@ def make_episode(
             break
         log("INFO", f"Skip fact={fact.get('id')}: only {len(hits)} relevant clip(s), need {episode.MIN_CLIPS}")
     if chosen is None:
-        # Last resort: original fact pick + theme-generic clips.
-        fact = episode.pick_fact(facts, theme, used_facts)
-        hits, query, _ = collect_clips_for_fact(
-            api_key, fact, theme, used_clips, want=episode.MAX_CLIPS, allow_generic=True,
-        )
-        if len(hits) < episode.MIN_CLIPS:
-            hits, query = collect_clips_for_theme(api_key, theme, used_clips, want=episode.MAX_CLIPS)
-        chosen = (theme, fact, hits, query)
-        log("WARN", f"No fact-specific footage; using fallback fact={fact.get('id')} query={query}")
+        raise PostError("Tidak ada stok visual yang sesuai dengan fakta yang dipilih.")
     theme, fact, hits, query = chosen
     log("INFO", f"Episode theme={theme} query={query} clips={len(hits)} fact={fact.get('id')}")
     meta = assemble_episode(theme, hits, fact, workdir, dest)
