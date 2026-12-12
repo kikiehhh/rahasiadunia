@@ -27,3 +27,11 @@ Repo lain: `kikiehhh/bayu-projek` (Bayu Vlog), `kikiehhh/nicolas-projek` (Komple
 `kikiehhh/drama-shared` (cast bersama). Lihat README drama-shared untuk peta lengkap.
 
 Kids Family dihapus pemilik (t870u): tidak ada workflow, kode, maupun secret Kids di repo ini.
+
+## Standar naskah Rosa
+
+- Buka dengan objek atau kejadian yang jelas dan pertanyaan yang akan dijawab. Setiap naskah memberi satu cara untuk mengamati, membandingkan, atau memakai penjelasannya.
+- Sebelum menambah naskah, cek premis utamanya di `facts.json`, `posted.json`, `listicles.json`, dan `yt_long_posted.json`. Judul baru untuk premis yang sama tetap dihitung sebagai pengulangan. Gunakan `covered_in_long` pada Short lama yang premisnya sudah dijelaskan dalam episode panjang.
+- Untuk video panjang, setiap bab menjawab pertanyaan berbeda dan menambah langkah atau bukti. Isi durasi dengan penjelasan yang dibutuhkan, contoh yang berbeda, dan batas pengamatan.
+- Pada setiap bagian, pakai kata kunci visual yang menyebut subjeknya. Prioritaskan subjek yang sedang dijelaskan pada gambar utama. Sertakan sumber yang bisa dibuka pada naskah baru.
+- Jika stok topik baru atau visual yang cocok habis, proses berhenti dengan pesan yang bisa ditindaklanjuti. Isi bank sebelum jadwal berikutnya.
