@@ -333,6 +333,9 @@ def _number_phrase(fact: dict) -> str | None:
 
 
 def fallback_comment_prompt(fact: dict) -> str:
+    editorial_prompt = normalize(str(fact.get("comment_prompt") or ""))
+    if editorial_prompt:
+        return editorial_prompt
     source = fact_source_text(fact).lower()
     if any(w in source for w in ("percaya", "mitos", "dikira", "ternyata")):
         return "Kamu percaya nggak? Tulis di komentar!"
@@ -480,14 +483,14 @@ def _llm_prompt(fact: dict, style: str, recent: list[str]) -> str:
         f"{style}.\n"
         "Aturan:\n"
         "- 1 kalimat lisan (8-16 kata) yang bikin penasaran, tanpa berbohong.\n"
+        "- Sebutkan objek atau kejadian yang dibahas dan apa yang akan penonton pahami.\n"
         "- Hook HARUS sesuai fakta di bawah. Jangan menambah angka, nama, atau klaim baru.\n"
         "- JANGAN pernah memakai frasa 'jangan skip', 'don't skip', 'jangan dilewati', "
         "atau ajakan supaya penonton tidak melewati videonya.\n"
         "- Teks layar maksimal 2 baris, pendek, huruf bisa kapital, tanpa emoji.\n"
         "- Jangan mengulang template yang baru dipakai: "
         f"{', '.join(recent) or '(belum ada)'}.\n"
-        "- Tambahkan pertanyaan ajakan komentar yang relevan (contoh: "
-        "'Kamu percaya nggak? Tulis di komentar!').\n"
+        "- Jika mengajak komentar, tanyakan satu pengamatan konkret dari topik ini.\n"
         "- Jawaban HANYA JSON: "
         '{"style":"","spoken":"","screen":"","comment_prompt":""}\n\n'
         f"Gaya referensi: nggak_tahu = 'Kamu pasti nggak tahu...'; "
