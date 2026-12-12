@@ -801,10 +801,15 @@ def gather_clips(api_key: str, facts: list[dict], want: int = WANT_CLIPS) -> lis
         candidates = []
         extras = []
         seen = set()
-        for query in dict.fromkeys(plan):
+        searches = [(term, term) for term in dict.fromkeys(plan)]
+        for term in ([primary] if primary else queries[:2]):
+            searches.append((term, f"{term} animation"))
+        for query, search_term in searches:
+            if search_term != query and candidates and (not primary or candidates[0][0]):
+                break
             if len(candidates) >= limit and (not primary or candidates[0][0]):
                 break
-            hits = _pixabay_search_retry(api_key, query)
+            hits = _pixabay_search_retry(api_key, search_term)
             query_subjects = post_one.visual_subjects(query)
             keywords = None if query_subjects else [query]
             hits = post_one.filter_hits(hits, seen, 5, 120, keywords=keywords, min_score=2.0)
