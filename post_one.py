@@ -867,7 +867,7 @@ def iter_fact_candidates(
     forced_fact: str | None = None,
     theme_locked: bool = False,
 ):
-    """Unused facts with this theme first, then other themes, then already-used facts."""
+    """Yield fresh facts in the preferred theme, followed by other themes."""
     def find_forced():
         for t, items in facts.items():
             for fact in items:
@@ -889,7 +889,9 @@ def iter_fact_candidates(
     def unused(items):
         return [
             f for f in items
-            if f.get("id") not in used_facts and not episode.fact_is_excluded(f)
+            if f.get("id") not in used_facts
+            and not f.get("covered_in_long")
+            and not episode.fact_is_excluded(f)
         ]
 
     pool = unused(facts.get(theme) or [])
@@ -906,14 +908,6 @@ def iter_fact_candidates(
         random.shuffle(others)
         for t, fact in others:
             yield t, fact
-    # rare repeats rather than failing
-    used_pool = [
-        f for f in (facts.get(theme) or [])
-        if f.get("id") in used_facts and not episode.fact_is_excluded(f)
-    ]
-    random.shuffle(used_pool)
-    for fact in used_pool:
-        yield theme, fact
 
 
 def collect_clips_for_theme(api_key: str, theme: str, used: set[int], want: int = 8) -> tuple[list[dict], str]:
@@ -1563,15 +1557,24 @@ def make_episode(
     dest: Path,
     forced_fact: str | None = None,
     theme_locked: bool = False,
+    allow_review_reuse: bool = False,
 ) -> dict:
     facts = episode.load_facts(BASE)
     used_facts = episode.used_fact_ids(records)
+    if forced_fact and not allow_review_reuse:
+        if forced_fact in used_facts or any(
+            fact.get("id") == forced_fact and fact.get("covered_in_long")
+            for items in facts.values() for fact in items
+        ):
+            raise PostError(f"Naskah {forced_fact} sudah dibahas. Pilih naskah baru untuk publikasi.")
     used_clips = posted_ids(records)
     chosen: tuple[str, dict, list[dict], str] | None = None
     # Prefer a fact that actually has matching Pixabay footage.
+    has_fresh_candidate = False
     for cand_theme, fact in iter_fact_candidates(
         facts, theme, used_facts, forced_fact=forced_fact, theme_locked=theme_locked,
     ):
+        has_fresh_candidate = True
         hits, query, generic = collect_clips_for_fact(
             api_key, fact, cand_theme, used_clips, want=episode.MAX_CLIPS, allow_generic=False,
         )
@@ -1581,7 +1584,9 @@ def make_episode(
             break
         log("INFO", f"Skip fact={fact.get('id')}: only {len(hits)} relevant clip(s), need {episode.MIN_CLIPS}")
     if chosen is None:
-        raise PostError("Tidak ada stok visual yang sesuai dengan fakta yang dipilih.")
+        if not has_fresh_candidate:
+            raise PostError("Stok naskah Short baru habis untuk pilihan ini. Tambahkan topik baru di facts.json.")
+        raise PostError("Tidak ada stok visual yang sesuai dengan naskah Short baru.")
     theme, fact, hits, query = chosen
     log("INFO", f"Episode theme={theme} query={query} clips={len(hits)} fact={fact.get('id')}")
     meta = assemble_episode(theme, hits, fact, workdir, dest)
@@ -1597,6 +1602,9 @@ def make_episode(
         comment_prompt=str(meta.get("comment_prompt") or ""),
         platform="youtube",
     )
+    sources = fact.get("sources") or []
+    if sources:
+        meta["caption_yt"] += "\n\nSumber:\n" + "\n".join(sources)
     return meta
 
 
@@ -1743,7 +1751,10 @@ def run_dry_run(theme: str | None = None, output: Path | None = None, fact_id: s
                 tmp = dest if keep_output and idx == 1 else sub / "episode.mp4"
                 if keep_output:
                     tmp = dest
-                meta = make_episode(theme_name, api_key, sub, records, tmp, forced_fact=fact_id, theme_locked=bool(theme))
+                meta = make_episode(
+                    theme_name, api_key, sub, records, tmp, forced_fact=fact_id,
+                    theme_locked=bool(theme), allow_review_reuse=True,
+                )
                 if keep_output and tmp != dest:
                     dest.write_bytes(tmp.read_bytes())
                 yt_video = Path(meta.get("video_yt") or tmp)
