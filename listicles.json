@@ -2673,6 +2673,103 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-charts",
+      "title": "Grafik Naik Tajam, Padahal Selisihnya Cuma Dua?",
+      "music": "sains",
+      "sources": [
+        "https://service-manual.ons.gov.uk/data-visualisation/chart-types/bar-charts",
+        "https://service-manual.ons.gov.uk/data-visualisation/guidance",
+        "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines"
+      ],
+      "intro": "Dua warung menjual sembilan puluh delapan dan seratus gelas es teh. Di sebuah grafik, batang warung kedua terlihat tiga kali lebih tinggi. Angkanya benar, judulnya rapi, bahkan warnanya cocok dengan warna tehnya. Kok bisa? Hari ini kita akan menggambar ulang laporan penjualan warung rekaan itu dari beberapa sudut. Sediakan kertas kotak atau buka aplikasi lembar kerja. Setiap angka yang kita gunakan adalah contoh untuk latihan, jadi kamu bisa mengubahnya sendiri dan melihat kapan kesan pertama dari sebuah grafik mulai berbeda dari isi tabelnya.",
+      "items": [
+        {
+          "id": "rosa-charts-1",
+          "title": "Cari titik awal batang",
+          "script": "Gambar dua garis tegak yang berdampingan dan beri angka sembilan puluh tujuh di dasar keduanya. Setiap kotak ke atas mewakili satu gelas. Batang pertama berhenti pada sembilan puluh delapan, sehingga tingginya satu kotak. Batang kedua berhenti pada seratus, jadi tingginya tiga kotak. Di layar ponsel, mata kita menangkap perbandingan satu lawan tiga hampir seketika. Padahal yang kita ukur lewat panjang batang tadi hanyalah jumlah gelas yang melampaui sembilan puluh tujuh. Kalau judulnya total penjualan, ada masalah dengan cara kita menggambarnya. Sekarang buat ulang dengan dasar nol. Agar muat di satu halaman, pakai satu kotak untuk sepuluh gelas. Kedua batang terlihat hampir sama tinggi dan ada sedikit ruang di antara kedua ujungnya. Selisih dua gelas tetap bisa dibuat jelas dengan menuliskan nilai persis di ujung setiap batang. Pedoman visualisasi dari kantor statistik Inggris menganjurkan sumbu angka pada grafik batang dimulai dari nol karena panjang batang digunakan untuk membandingkan besaran. Jika tujuanmu justru memperlihatkan jarak terhadap target sembilan puluh tujuh, beri judul yang menyebut kelebihan terhadap target dan tampilkan nilai satu serta tiga. Sekarang bentuk gambar dan pertanyaan yang dijawabnya cocok. Kita masih bisa menunjukkan bahwa dua gelas itu penting untuk lomba penjualan tanpa membuat salah satu warung terlihat menjual tiga kali lebih banyak.",
+          "queries": [
+            "bar chart animation",
+            "iced tea stand",
+            "graph paper pencil",
+            "spreadsheet chart"
+          ]
+        },
+        {
+          "id": "rosa-charts-2",
+          "title": "Periksa arti satu gelas",
+          "script": "Pemilik warung pertama mengangkat tangan. Katanya, gelas di tempatnya lebih besar. Nah, ini pertanyaan yang tidak akan selesai hanya dengan memperbaiki sumbu. Misalkan setiap gelas warung pertama berisi tiga ratus mililiter minuman, sedangkan warung kedua memakai ukuran dua ratus lima puluh mililiter. Untuk memudahkan hitungan, anggap semua gelas terisi sesuai ukuran dan abaikan es yang mencair. Kalikan sembilan puluh delapan dengan tiga ratus. Hasilnya dua puluh sembilan ribu empat ratus mililiter, atau dua puluh sembilan koma empat liter. Warung kedua menjual seratus kali dua ratus lima puluh mililiter, yaitu dua puluh lima liter. Sekarang urutannya terbalik ketika yang dihitung volume minuman. Kalau pertanyaannya berapa banyak gelas kosong yang harus disiapkan besok, hitungan awal tetap berguna. Kalau pertanyaannya berapa liter teh yang perlu dibuat, grafik volume lebih cocok. Kamu bisa mencoba hal serupa saat melihat perbandingan jumlah paket, jumlah perjalanan, atau jumlah tayangan. Cari satuan yang dihitung dan periksa apakah ukuran setiap unit cukup sebanding untuk keputusan yang mau diambil. Dalam contoh warung, kita membuat dua grafik berdampingan dengan satuan tertulis jelas di atas masing-masing. Satu grafik diberi judul jumlah gelas terjual, satu lagi volume teh terjual dalam liter. Barulah kedua pemilik warung bisa sama-sama tersenyum karena masing-masing unggul pada pertanyaan berbeda.",
+          "queries": [
+            "drink cups different sizes",
+            "tea pouring glass",
+            "market drinks stall",
+            "measuring jug"
+          ]
+        },
+        {
+          "id": "rosa-charts-3",
+          "title": "Waktu buka mengubah perbandingan",
+          "script": "Tiba-tiba ada kabar bahwa warung pertama hanya buka tujuh jam, sedangkan warung kedua buka sepuluh jam. Kita kembali memakai jumlah gelas karena sekarang ingin mengatur jadwal penjaga kasir. Berapa gelas rata-rata yang dilayani tiap jam? Bagikan sembilan puluh delapan dengan tujuh. Hasilnya empat belas gelas per jam. Di tempat kedua, seratus dibagi sepuluh menghasilkan sepuluh gelas per jam. Kalau hanya melihat total harian, beban rata-rata per jam tadi mudah terlewat. Tetapi hati-hati saat memakai rata-rata untuk menyusun jadwal. Mungkin selama satu jam setelah sekolah bubar, pembeli datang bersamaan. Bisa juga sebagian besar gelas terjual melalui satu pesanan besar sebelum makan siang. Untuk melihat perbedaan itu kita perlu catatan yang lebih rinci. Buat kolom per jam dan tandai jam ketika toko tutup dengan keterangan tutup. Angka nol pada jam toko buka memberi informasi berbeda. Toko siap melayani, tetapi tidak ada gelas terjual selama waktu itu. Kalau keduanya dicampur, kita bisa keliru menebak kapan pelanggan sepi. Coba baca judul laporan lain yang memakai kata paling ramai. Apakah ukurannya total pembeli, transaksi per jam, atau antrean terpanjang pada satu waktu? Dengan menyebut pembaginya, kita bisa menilai apakah data yang tersedia memang cukup untuk menentukan kapan perlu tambahan orang di kasir. Kalau kamu punya data transaksi, kelompokkan dahulu berdasarkan waktu pembayaran. Satu struk berisi sepuluh gelas berarti satu transaksi dan sepuluh unit minuman yang perlu dibuat.",
+          "queries": [
+            "shop open sign",
+            "cafe clock",
+            "busy tea shop",
+            "hourly sales chart"
+          ]
+        },
+        {
+          "id": "rosa-charts-4",
+          "title": "Persentase yang punya dua cerita",
+          "script": "Di papan promosi tertulis pesanan teh tanpa gula naik seratus persen. Angka itu terdengar seperti seluruh pelanggan mendadak sepakat meninggalkan gula di rumah. Buka catatannya. Kemarin ada dua pesanan tanpa gula, hari ini ada empat. Kenaikannya dua pesanan. Dibagi jumlah awal dua, kenaikan relatifnya memang seratus persen. Sekarang anggap total pesanan setiap hari selalu seratus. Porsi tanpa gula berubah dari dua persen menjadi empat persen. Selisih antara kedua persentase itu adalah dua poin persentase. Sebuah perubahan yang sama bisa dijelaskan sebagai tambahan dua pesanan, pertumbuhan seratus persen, atau kenaikan dua poin persentase dalam pangsa pesanan. Pilihan kalimat tergantung pertanyaan pembaca. Untuk menyiapkan persediaan bahan, pemilik warung mungkin lebih membutuhkan jumlah gelas tambahan. Untuk membandingkan pilihan rasa di antara dua kedai dengan jumlah pelanggan berbeda, bagian dari seluruh pesanan bisa membantu. Ada satu pertanyaan tambahan yang sering menyelamatkan kita dari kebingungan. Berapa angka awalnya? Kalau hari sebelumnya sama sekali belum ada pesanan, rumus perubahan relatif tadi meminta kita membagi dengan nol. Dalam kasus itu lebih jelas mengatakan ada empat pesanan pertama hari ini. Saat melihat panah pertumbuhan yang sangat besar di layar, cari nilai awal dan akhir. Jika keduanya tersedia, coba hitung selisih dalam satuan asli sebelum menarik kesimpulan.",
+          "queries": [
+            "percentage chart",
+            "calculator closeup",
+            "paper receipts",
+            "cafe customers"
+          ]
+        },
+        {
+          "id": "rosa-charts-5",
+          "title": "Hari kosong di tengah garis",
+          "script": "Kita sekarang punya laporan tujuh hari. Senin terjual delapan puluh gelas, Selasa sembilan puluh, lalu data Rabu hilang karena buku catatan tertinggal. Kamis tercatat seratus sepuluh. Kalau titik Selasa dan Kamis disambung dengan garis lurus, mata kita mudah menempatkan Rabu tepat di tengah pada seratus gelas. Padahal tidak ada orang yang tahu angka hari itu. Mungkin hujan deras membuat pelanggan sepi, mungkin ada rombongan besar yang datang. Pertahankan posisi Rabu di sumbu waktu dan beri celah pada garis atau catatan jelas tentang data yang hilang. Jika kamu membuat perkiraan untuk kebutuhan perencanaan, gunakan penanda yang membedakannya dari pengamatan nyata dan jelaskan caranya. Sekarang coba hilangkan seluruh hari Rabu dari grafik lalu rapatkan posisi Selasa dan Kamis. Jarak dua hari kini terlihat sama dengan jarak satu hari dari Senin ke Selasa. Kemiringan garis pun bisa memberi kesan laju perubahan yang keliru. Untuk membaca grafik waktu, pilih tiga label yang berurutan dan cek selang waktunya. Perhatikan juga apakah lingkup laporan berubah di tengah jalan. Jika mulai Kamis pesanan lewat aplikasi baru ikut dihitung, kenaikan bisa dipengaruhi oleh cara pencatatan. Sebelum bertanya promosi apa yang berhasil, pastikan dulu peristiwa yang dihitung pada awal dan akhir minggu masih sebanding.",
+          "queries": [
+            "line graph screen",
+            "calendar dates",
+            "sales ledger",
+            "closing cafe door"
+          ]
+        },
+        {
+          "id": "rosa-charts-6",
+          "title": "Saat gambar gelas ikut membesar",
+          "script": "Seorang teman menawarkan membuat grafik yang lebih lucu. Setiap angka penjualan akan diganti gambar gelas berisi teh. Untuk penjualan dua kali lipat, dia membuat gelas dua kali lebih tinggi dan dua kali lebih lebar. Coba gambar persegi sederhana sebagai pengganti gelas. Persegi pertama punya sisi dua kotak sehingga luasnya empat kotak. Persegi kedua bersisi empat kotak sehingga luasnya enam belas kotak. Tingginya naik dua kali, tetapi luas bidang yang memenuhi layar naik empat kali. Kalau orang membaca besarnya gambar dari ruang yang ditempati, kesannya bisa berlebihan. Ada pilihan sederhana agar gelas tetap ikut tampil. Gunakan ikon dengan ukuran yang sama dan sepakati satu ikon mewakili sepuluh gelas. Empat puluh gelas mendapat empat ikon, delapan puluh gelas mendapat delapan ikon. Tambahkan legenda agar pembaca tahu berapa nilai satu gambar. Jika jumlahnya sembilan puluh delapan, memotong ikon menjadi delapan persepuluh mungkin membuat pembaca bekerja terlalu keras. Pada keadaan itu batang biasa dengan label angka dan satu ikon kecil di judul bisa lebih mudah dibaca. Tes hasil desain dengan menampilkan gambar selama beberapa detik kepada teman. Tanyakan berapa kira-kira perbandingan dua nilai yang dia lihat. Kalau jawabannya jauh melenceng padahal datanya benar, ubah cara menampilkan ukurannya lalu coba sekali lagi.",
+          "queries": [
+            "infographic icons",
+            "square grid drawing",
+            "drink glass illustration",
+            "graphic design laptop"
+          ]
+        },
+        {
+          "id": "rosa-charts-7",
+          "title": "Satu keputusan dari satu grafik",
+          "script": "Besok kedua warung akan memesan gelas kosong. Grafik mana yang perlu dikirim ke pemasok? Kita sudah punya data volume teh, rata-rata per jam, perubahan pesanan tanpa gula, dan jumlah gelas harian. Untuk keputusan ini, mulai dari jumlah gelas per ukuran yang terpakai. Tulis tanggal pengamatan di bagian atas. Pisahkan ukuran tiga ratus mililiter dari ukuran dua ratus lima puluh mililiter supaya pesanan barangnya tepat. Kalau ada data yang belum masuk, tandai hari tersebut dan hindari menyebut jumlah mingguan sebagai total lengkap. Sekarang cek gambar di layar kecil. Apakah label satuannya masih terbaca? Apakah kedua batang dimulai dari titik yang sama? Bisakah orang melihat nilai persisnya tanpa harus menaksir jarak antargaris? Sebagai tes terakhir, tulis satu kalimat yang ingin kamu sampaikan tanpa memakai kata meningkat tajam atau sangat besar. Misalnya, pada hari yang dicatat, warung kedua memakai dua gelas lebih banyak dengan ukuran lebih kecil. Lalu minta teman membaca grafik tanpa melihat kalimatmu. Jika dia sampai pada kesimpulan yang sejalan, gambar itu sudah menjalankan tugasnya. Di awal tadi selisih dua gelas sempat tampak seperti kemenangan telak. Sekarang kita tahu ke mana harus melihat saat angka di judul terasa terlalu hebat. Mulai dari dasar batang, satuan, pembagi, dan rentang waktunya. Baru setelah itu putuskan apakah perlu memesan satu dus gelas tambahan.",
+          "queries": [
+            "cafe business owner",
+            "notebook chart",
+            "small shop inventory",
+            "tea preparation"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Grafik Naik Tajam, Padahal Selisihnya Cuma Dua?",
+          "thumb": "GRAFIKNYA MENIPU MATA",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
