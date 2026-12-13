@@ -2187,6 +2187,103 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-seasons",
+      "title": "Desember di Sydney dan Tokyo, Mengapa Musimnya Terbalik?",
+      "music": "space",
+      "sources": [
+        "https://spaceplace.nasa.gov/seasons/en/",
+        "https://www.weather.gov/cle/seasons",
+        "https://science.nasa.gov/earth/facts/"
+      ],
+      "intro": "Dua teman mengirim foto liburan pada hari yang sama di bulan Desember. Yang satu memakai mantel di Tokyo, yang lain membawa papan selancar ke pantai Sydney. Keduanya sedang berdiri di planet yang sama, pada jarak yang hampir sama dari Matahari. Jadi apa yang membuat kalender musim mereka berlawanan? Kita akan memakai sebuah bola, satu lampu, dan dua tanda kecil untuk mencari jawabannya. Siapkan juga selembar kertas. Ada satu gambar orbit yang sering membuat kita salah menebak sejak awal.",
+      "items": [
+        {
+          "id": "rosa-seasons-1",
+          "title": "Uji dugaan jarak",
+          "script": "Coba gambar lintasan Bumi mengelilingi Matahari seperti yang kamu ingat dari buku sekolah. Banyak orang menggambar bentuk lonjong yang sangat panjang. Di satu ujungnya Bumi tampak hampir menyentuh Matahari, di ujung lain seperti sudah pindah kecamatan. Dari gambar seperti itu, dugaan bahwa musim panas terjadi saat Bumi dekat Matahari terdengar sangat masuk akal. Sekarang kita uji dugaan itu dengan pertanyaan sederhana. Kalau jarak menjadi penyebab utama, apa yang seharusnya dialami dua kota di belahan Bumi berbeda pada tanggal yang sama? Keduanya ikut mendekat dan menjauh bersama. Padahal ketika sebagian besar belahan utara menjalani musim dingin, bagian selatan justru mengalami musim panas. Ada petunjuk tambahan dari pengukuran orbit. Bumi biasanya mencapai posisi paling dekat dengan Matahari pada awal Januari. Pada awal Juli jaraknya justru berada di sekitar nilai terbesar. Jarak memang memengaruhi banyaknya energi yang sampai ke Bumi, tetapi pola itu sendirian gagal menjelaskan musim yang berlawanan. Saat melihat ilustrasi orbit, periksa apakah gambar dibuat sesuai skala. Lingkaran yang dilihat miring pun bisa terlihat lonjong di layar. Kita membutuhkan satu informasi yang belum masuk ke gambar tadi. Ke arah mana kutub Bumi menunjuk sepanjang perjalanan itu? Jawabannya bisa diperagakan di meja tanpa menunggu datangnya bulan Januari.",
+          "queries": [
+            "earth orbit animation",
+            "earth from space",
+            "tokyo winter street",
+            "sydney summer beach"
+          ]
+        },
+        {
+          "id": "rosa-seasons-2",
+          "title": "Kesalahan saat memindahkan bola",
+          "script": "Letakkan lampu di tengah meja dan pilih satu benda jauh di ruangan sebagai patokan arah, misalnya ujung atas lemari. Ambil bola dunia atau bola biasa yang sudah diberi tanda kutub utara dan selatan. Miringkan bagian atas sumbunya ke arah lemari itu. Sekarang pindahkan bola ke sisi berlawanan dari lampu. Perhatikan tanganmu. Apakah kamu tanpa sadar memutar bola supaya kutub utara selalu menghadap lampu? Kalau iya, kita baru saja membuat planet dengan aturan gerak yang berbeda dari Bumi. Selama satu perjalanan mengelilingi Matahari, arah sumbu putar Bumi terhadap bintang jauh kurang lebih tetap. Kemiringannya sekitar dua puluh tiga setengah derajat dari garis tegak lurus bidang orbit. Untuk peragaan ini, arah lemari yang tetap sudah cukup. Coba sekali lagi sambil menjaga ujung sumbu menunjuk ke arah ruangan yang sama. Pada satu sisi meja, kutub utara condong mendekati lampu. Setelah bola berpindah ke sisi berlawanan, kutub yang sama condong menjauhinya. Tandai kedua posisi itu dengan dua kertas kecil. Tulis Juni pada posisi utara condong ke lampu dan Desember di seberangnya. Putar bola pada porosnya satu kali di masing-masing posisi. Sekarang kita bisa melihat dua perubahan berbeda, yaitu sudut datang cahaya dan lamanya sebuah lokasi berada di bagian terang.",
+          "queries": [
+            "globe tilted axis",
+            "earth globe rotation",
+            "table lamp globe",
+            "earth model"
+          ]
+        },
+        {
+          "id": "rosa-seasons-3",
+          "title": "Satu berkas di dua permukaan",
+          "script": "Untuk melihat perubahan pertama, kita bisa meninggalkan bola sebentar. Ambil selembar kertas putih dan senter kecil. Arahkan cahaya tegak lurus ke tengah kertas. Tandai batas bercak terang dengan pensil di beberapa titik. Pertahankan posisi senter, lalu miringkan kertas dengan bagian tengah bercak sebagai poros. Sekarang perhatikan seberapa jauh cahaya menyebar ke samping. Bercaknya memanjang. Bagian permukaan yang menerima berkas tadi menjadi lebih luas. Bayangkan kamu punya dua belas keping kertas kuning untuk mewakili sejumlah energi. Sebarkan merata ke empat kotak. Setiap kotak mendapat tiga keping. Jika jumlah yang sama dibagikan ke enam kotak, masing-masing hanya mendapat dua. Itulah ide di balik energi yang diterima tiap satuan luas. Di tempat yang menerima sinar lebih tegak, energi dari berkas yang sama terkumpul pada bidang lebih kecil. Pada sudut rendah, energinya tersebar lebih lebar. Senter sungguhan punya berkas yang bisa melebar dengan jarak dan kecerahannya sering berbeda antara tengah dan tepi. Pakai bentuk bercaknya sebagai alat bantu memahami geometri. Untuk mengukur energi Matahari secara teliti kita membutuhkan alat ukur yang sesuai. Kembali ke bola, lihat posisi Juni. Pada lintang utara tertentu, Matahari tengah hari tampak lebih tinggi dibanding saat Desember. Masih ada pengaruh lain meskipun kita menyimpan senternya sekarang.",
+          "queries": [
+            "flashlight beam paper",
+            "light angle experiment",
+            "sunshine on wall",
+            "sunlight through window"
+          ]
+        },
+        {
+          "id": "rosa-seasons-4",
+          "title": "Hitung berapa lama kota mendapat cahaya",
+          "script": "Tempelkan dua titik kecil pada bola, satu di utara dan satu di selatan dengan jarak yang sama dari khatulistiwa. Anggap keduanya dua kota percobaan. Pilih posisi Juni lalu putar bola perlahan. Saat titik utara melewati batas dari gelap ke terang, mulai hitung. Berhenti saat titik itu kembali masuk ke sisi gelap. Ulangi dengan titik selatan. Kalau kecepatan putaran tangan berubah, menghitung detik menjadi kurang adil. Ada trik yang lebih rapi. Bagi lingkaran di sekitar sumbu menjadi delapan langkah putaran yang kira-kira sama. Pada setiap langkah, catat apakah masing-masing titik terkena cahaya. Hasilnya memberikan perkiraan kasar bagian hari yang terang. Sekarang tukar posisi Juni dengan Desember sambil mempertahankan arah sumbu. Kota yang tadi mendapat lebih banyak langkah terang akan kehilangan sebagian gilirannya. Pergantian ini memberi gambaran panjang siang. Ketika suatu daerah mengalami musim panas, ia bisa menerima sinar dengan sudut lebih tegak sekaligus menikmati waktu penyinaran lebih panjang. Kedua pengaruh itu bekerja bersama. Dalam pengamatan asli, kita bisa mengambil jam terbit dan terbenam Matahari dari tabel kota yang sama pada dua tanggal berbeda. Kurangi jam terbenam dengan jam terbit pada masing-masing tanggal. Hasil selisih itulah yang bisa dibandingkan langsung, meskipun angka pada jam dinding berbeda antarnegara. Misalnya, dalam contoh rekaan, kota pertama mendapat cahaya dari pukul enam pagi sampai pukul enam sore. Kota kedua dari pukul lima pagi sampai pukul tujuh malam. Kota pertama memiliki dua belas jam siang, sedangkan kota kedua mendapat empat belas jam. Dengan cara ini, angka waktu yang tampak berbeda di kedua ujung hari berubah menjadi satu ukuran yang mudah dibandingkan.",
+          "queries": [
+            "earth day night animation",
+            "globe spinning",
+            "sunrise timelapse",
+            "sunset city"
+          ]
+        },
+        {
+          "id": "rosa-seasons-5",
+          "title": "Apa yang istimewa pada empat tanggal",
+          "script": "Dua kertas bertuliskan Juni dan Desember sudah ada di meja. Tambahkan dua lagi di tengah perjalanan masing-masing setengah putaran. Tuliskan Maret dan September. Empat posisi ini membantu membaca istilah yang muncul pada berita astronomi. Di sekitar titik balik Juni, bagian utara memperoleh rentang siang terpanjang dalam setahun di banyak lokasi, sementara bagian selatan mendapat yang terpendek. Pada titik balik Desember urutannya berbalik. Untuk mengetahui titik balik mana yang dimaksud sebuah artikel, lihat bulannya dan belahan Bumi yang sedang dibahas. Sebutan titik balik musim panas saja dapat membingungkan pembaca lintas negara. Sekarang pindahkan bola ke posisi Maret. Arah kutub masih menunjuk ke lemari, tetapi kedua kutub tidak lagi condong secara khusus menuju atau menjauhi lampu. Batas terang dan gelap lewat dekat kedua kutub. Kondisi serupa muncul pada posisi September. Di sekitar kedua ekuinoks, panjang siang dan malam mendekati seimbang di banyak tempat. Bila tabel kota menunjukkan selisih beberapa menit, jangan buru-buru menyimpulkan tabelnya rusak. Model bola membagi terang dan gelap dengan batas sederhana. Cara kita menentukan terbit dan terbenam dari tepi piringan Matahari serta pembiasan cahaya di atmosfer ikut memengaruhi panjang siang yang tercatat. Jadi untuk perbandingan rinci, gunakan tabel yang menjelaskan metode perhitungannya.",
+          "queries": [
+            "season calendar",
+            "earth equinox animation",
+            "summer solstice",
+            "autumn landscape"
+          ]
+        },
+        {
+          "id": "rosa-seasons-6",
+          "title": "Mengapa dekat khatulistiwa terasa berbeda",
+          "script": "Geser salah satu titik percobaan ke garis khatulistiwa. Taruh titik lain jauh ke utara, dekat kutub. Kali ini amati hanya bentuk lintasan kedua titik saat bola berputar. Titik di khatulistiwa menempuh lingkaran besar dan menghabiskan sekitar separuh satu putaran di sisi terang sepanjang tahun. Di dekat kutub, lintasannya berupa lingkaran kecil. Dalam salah satu posisi bola, seluruh lingkaran kecil itu bisa berada di sisi terang. Putar lagi kalau belum percaya. Titiknya tetap tersinari meskipun telah menyelesaikan satu putaran penuh. Di sisi meja yang berlawanan, lintasan kecil tadi justru bisa seluruhnya berada di bagian gelap. Inilah cara sederhana membayangkan Matahari tengah malam dan malam kutub. Untuk kota dekat khatulistiwa, perubahan panjang siang jauh lebih kecil dibandingkan kota pada lintang tinggi. Pengalaman sehari-hari di Indonesia juga sering dibicarakan lewat datangnya hujan atau berakhirnya masa kering. Bola dan lampu kita hanya menggambarkan penyinaran. Untuk menentukan kapan hujan turun di suatu wilayah, kita perlu memperhatikan pergerakan udara, keadaan laut, dan kondisi setempat. Bahkan dua kota yang lintangnya hampir sama bisa mendapat jumlah hujan berbeda. Jadi saat membandingkan musim lewat foto, pilih dulu petunjuk yang ingin dicari. Lama siang dan banyaknya hujan merupakan dua pengamatan yang perlu dicatat secara terpisah.",
+          "queries": [
+            "equator globe",
+            "tropical city Indonesia",
+            "arctic midnight sun",
+            "polar landscape"
+          ]
+        },
+        {
+          "id": "rosa-seasons-7",
+          "title": "Membaca kalender perjalanan dua kota",
+          "script": "Kembali ke dua teman di Tokyo dan Sydney. Misalkan kamu hendak menjadwalkan panggilan video saat keduanya masih bisa memperlihatkan pemandangan luar dalam cahaya siang. Mulai dengan satu tanggal yang disepakati. Cari waktu terbit dan terbenam setempat untuk kedua kota pada tanggal itu. Gambar dua garis mendatar di kertas, masing-masing mewakili satu kota. Ubah semua jam ke zona waktu yang sama sebelum mewarnai bagian dari matahari terbit sampai terbenam. Tempat kedua warna bertumpuk memberi jendela panggilan yang mungkin. Kalau perjalanan berlangsung beberapa bulan, ulangi langkah tadi untuk tanggal terakhir. Kamu mungkin perlu memindahkan jadwal agar keduanya masih mendapat cahaya. Perhatikan pula aturan perubahan jam setempat supaya perbandingan waktunya konsisten. Sekarang lihat lagi foto pantai dan mantel di awal. Kita bisa menjelaskan mengapa pola penyinaran kedua kota bergerak berlawanan sepanjang tahun. Untuk mengetahui mengapa seseorang memakai mantel tepat pada hari pemotretan, kita tetap butuh cuaca hari itu. Bisa saja dia baru keluar dari ruangan yang pendinginnya kelewat rajin. Saat menemukan berita pergantian musim berikutnya, coba tandai kotanya pada bola, cari posisi bulan yang sesuai di meja, dan ikuti satu putaran titik tersebut. Kamu sudah punya cara menguji arah perubahan panjang siang sebelum membuka tabel untuk melihat hasil sebenarnya.",
+          "queries": [
+            "world map travel",
+            "sydney harbour daylight",
+            "tokyo skyline sunset",
+            "travel planning notebook"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Desember di Sydney dan Tokyo, Mengapa Musimnya Terbalik?",
+          "thumb": "SATU BUMI DUA MUSIM",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
