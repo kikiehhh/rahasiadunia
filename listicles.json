@@ -2380,6 +2380,104 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-mars",
+      "title": "Sungainya Sudah Hilang, Mengapa Jezero Disebut Bekas Danau?",
+      "music": "space",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/mission/mars-2020-perseverance/science/",
+        "https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/",
+        "https://science.nasa.gov/resource/perseverance-view-of-the-delta-in-jezero-crater/"
+      ],
+      "intro": "Sebuah kendaraan beroda enam mencari jejak danau di tempat yang sekarang dipenuhi batu dan debu. Namanya Perseverance. Ketika mendarat di Kawah Jezero di Mars, kendaraan ini sudah punya petunjuk dari langit. Ada jalur berkelok yang berakhir pada hamparan berbentuk kipas. Apakah bentuk itu cukup untuk menyimpulkan pernah ada danau? Mari kita periksa seperti tim yang harus memilih tempat pengamatan berikutnya. Setiap kali berpindah dari peta ke batu yang lebih kecil, kita akan mencari satu bukti yang bisa membedakan cerita air dari penjelasan lain.",
+      "items": [
+        {
+          "id": "rosa-mars-1",
+          "title": "Membaca cekungan dari orbit",
+          "script": "Di foto dari atas, kawah tampak seperti lingkaran besar dengan bagian tepi yang lebih menonjol. Sebelum mencari air, coba cari dulu bagian yang berpotensi menampungnya. Pada peta ketinggian, ikuti warna dari luar kawah menuju bagian dalam sambil melihat legenda. Warna yang berbeda mewakili nilai tertentu sesuai pilihan pembuat peta. Biru di sini bisa berarti tempat rendah walaupun permukaannya kering kerontang. Sekarang ikuti jalur sempit yang memotong tepian kawah. Apakah jalurnya menyambung dari daerah yang lebih tinggi menuju dasar cekungan? Di Jezero, para ilmuwan mengenali lembah yang berkaitan dengan aliran masuk dan jalur yang menunjukkan air pernah keluar dari cekungan. Bayangkan mangkuk dengan satu lekukan pada bibirnya. Lokasi lekukan membantu membayangkan ke mana air berlebih akan mengalir saat mencapai ketinggian itu. Mangkuk masih terlalu sederhana untuk menggambarkan perubahan permukaan planet selama waktu yang sangat panjang. Namun perumpamaan tadi memberi kita pertanyaan yang bisa diperiksa pada peta. Apakah jalur yang tampak seperti saluran keluar terletak pada ketinggian yang masuk akal untuk permukaan air masa lalu? Sampai di sini kita punya cekungan dan beberapa jalur penghubung. Kita masih membutuhkan bukti bahwa ada material yang terbawa dari jalur masuk lalu tertinggal di dalam kawah. Arahkan perhatian ke ujung lembah yang melebar. Saat menelusuri bentuk itu, pakai dua salinan peta. Tandai dugaan jalur air pada satu salinan dan biarkan salinan lain bersih agar kita bisa melihat apakah garis yang kita buat justru menutupi percabangan kecil.",
+          "queries": [
+            "Mars crater aerial",
+            "Jezero crater",
+            "Mars satellite surface",
+            "Mars landscape"
+          ]
+        },
+        {
+          "id": "rosa-mars-2",
+          "title": "Kipas yang tumbuh di muara",
+          "script": "Dari udara, sebagian muara sungai di Bumi tampak seperti pohon yang rebah. Batangnya datang dari daratan, lalu bercabang menjadi beberapa jalur kecil mendekati perairan yang lebih luas. Sungai membawa butiran batuan dan lumpur. Ketika aliran memasuki lingkungan yang lebih tenang, sebagian material mengendap. Endapan yang terus bertambah dapat membuat jalur air bergeser. Dalam jangka panjang terbentuklah bagian daratan yang kita sebut delta. Untuk melihat hubungan antara bentuk dan prosesnya, bayangkan satu cabang lama perlahan terisi endapan. Aliran berikutnya bisa mencari jalur lain di sampingnya. Kalau semua jalur dari waktu berbeda kita gambar sekaligus, hasilnya bisa terlihat seperti kipas lebar. Di Jezero, bentuk di ujung lembah menjadi alasan kuat untuk memeriksa kemungkinan delta kuno. Tetapi kumpulan material yang terbawa aliran di lereng kering juga bisa membentuk kipas. Bagaimana membedakannya ketika airnya sudah lama hilang? Salah satu jalan keluarnya adalah melihat susunan lapisan dari samping. Sebagian material yang ditambahkan di tepi delta dapat membentuk lapisan miring ke arah perairan yang lebih dalam. Foto dari atas sulit memperlihatkan bagian itu. Kita perlu mencari tebing yang terbuka secara alami agar susunan di dalam kipas bisa terlihat. Di sinilah posisi kamera di permukaan Mars menjadi sangat berharga bagi peneliti.",
+          "queries": [
+            "river delta aerial",
+            "sediment river mouth",
+            "branching river channels",
+            "Mars delta"
+          ]
+        },
+        {
+          "id": "rosa-mars-3",
+          "title": "Tebing sebagai potongan melintang",
+          "script": "Bayangkan kamu melihat bolu lapis dari atas. Kita bisa mengenali hiasannya, tetapi berapa kali adonannya dituang baru terlihat ketika sepotong bolu diangkat. Di Mars, pengikisan telah membuka sebagian tepi endapan sehingga lapisan di dalamnya bisa dipelajari dari jarak tertentu. Kamera pada Perseverance memungkinkan tim memeriksa pola tersebut. Mulailah dari garis yang bisa diikuti cukup jauh di sepanjang tebing. Apakah garisnya mendatar, miring, atau berubah arah di tengah? Cari sekumpulan garis yang mengikuti kemiringan serupa. Lapisan miring yang tersusun berurutan dapat merekam pertumbuhan bagian depan delta saat material ditambahkan ke arah danau. Pada foto yang sama, periksa apakah ada lapisan lain di atasnya dengan bentuk berbeda. Perubahan susunan bisa menunjukkan perubahan cara material diangkut dan diletakkan. Tentu kita harus hati-hati dengan sudut kamera. Sebuah garis bisa terlihat miring karena seluruh foto sedikit berputar. Geometri permukaan dan informasi posisi kamera membantu tim menilai arah lapisan secara lebih tepat. Untuk latihan, putar sebuah foto tebing sampai satu garis terlihat datar. Perhatikan bahwa sudut antara dua kelompok lapisan masih bisa dibandingkan meskipun orientasi seluruh foto berubah. Setelah memahami bentuk besar susunannya, mari perbesar bagian yang seperti ditaburi batu jauh lebih besar daripada butiran di bawahnya. Apa yang berhasil mengantar batu itu sampai ke sana?",
+          "queries": [
+            "sedimentary rock layers",
+            "rock cliff strata",
+            "Mars rocky outcrop",
+            "Mars rover camera"
+          ]
+        },
+        {
+          "id": "rosa-mars-4",
+          "title": "Batu besar di tempat yang tenang",
+          "script": "Jika kamu melihat aliran sungai yang pelan membawa daun, mungkin sulit membayangkan aliran itu juga bisa memindahkan bongkah batu. Untuk menggerakkan material besar diperlukan kondisi berbeda dari yang membuat butiran sangat halus terbawa. Di bagian tertentu endapan Jezero, peneliti menemukan bongkah besar yang berkaitan dengan episode aliran berenergi tinggi. Salah satu penjelasannya adalah banjir kuat pada suatu tahap sejarah kawasan tersebut. Lalu bagaimana dengan cerita danau yang tenang tadi? Pertanyaan ini menjadi lebih mudah kalau kita mengganti satu foto dengan urutan waktu. Bayangkan lapisan pertama terbentuk saat material masuk dan mengendap secara bertahap. Jauh sesudahnya, aliran deras tiba membawa potongan batu lebih besar dan meninggalkannya di atas lapisan lama. Sebuah tebing hari ini bisa memperlihatkan kedua kejadian itu sekaligus, meski orang yang menyaksikan kejadian pertama mungkin tidak pernah melihat kejadian kedua. Dalam membaca foto, cari dulu benda yang memberi skala. Bongkah yang tampak sebesar kepalan tangan di layar bisa memiliki ukuran sebenarnya yang sangat berbeda. Lalu periksa posisi bongkah terhadap batas lapisan. Batu yang baru saja jatuh dari tebing dapat berada di kaki lereng tanpa menjadi bagian dari endapan yang sedang dinilai. Letak asli sebuah temuan sama pentingnya dengan ukurannya. Sekarang kita beralih ke petunjuk yang sulit dikenali lewat bentuk saja.",
+          "queries": [
+            "large boulders river",
+            "flood sediment",
+            "river pebbles close up",
+            "rocky Mars surface"
+          ]
+        },
+        {
+          "id": "rosa-mars-5",
+          "title": "Warna batu dan susunan kimia",
+          "script": "Dua batu yang warnanya hampir sama bisa menyimpan susunan mineral berbeda. Permukaan yang tertutup debu juga bisa membuat batu dari daerah berbeda terlihat seragam. Karena itu tim Perseverance membawa beberapa cara untuk memeriksa bahan penyusun batuan. Salah satu instrumennya bernama PIXL. Alat ini membantu memetakan unsur kimia pada area kecil permukaan batu dengan memanfaatkan sinar X. Bayangkan sebuah foto butiran batu yang di atasnya kita letakkan peta transparan untuk tiap unsur. Pada satu peta ada kelompok titik terang di sudut kiri. Pada peta lain kelompoknya mengikuti batas butiran yang berbeda. Hubungan posisi itu membantu peneliti menyelidiki bagaimana mineral tersusun. Instrumen lain bernama SHERLOC membantu mempelajari mineral dan senyawa organik. Hasil pengukuran tersebut perlu dibaca bersama tekstur batu serta lingkungan tempat ditemukannya. Beberapa mineral dapat terbentuk atau berubah saat berinteraksi dengan air. Dengan mengenali mineral dan posisinya, ilmuwan bisa meneliti apakah air memengaruhi batu ketika endapan terbentuk atau justru lewat celah setelah batu mengeras. Kalau melihat peta kimia berwarna mencolok di berita, baca dulu keterangan warnanya. Kuning terang mungkin menandai sebaran unsur tertentu yang sengaja diberi warna oleh peneliti. Permukaan batu yang dilihat mata bisa berwarna abu-abu biasa. Salah membaca legenda bisa membuat kisahnya berubah total sebelum kita sampai ke hasil penelitian.",
+          "queries": [
+            "rock mineral closeup",
+            "Mars rover robotic arm",
+            "geology mineral sample",
+            "Mars rock texture"
+          ]
+        },
+        {
+          "id": "rosa-mars-6",
+          "title": "Mengintip lapisan di bawah roda",
+          "script": "Tebing yang terbuka memberi gambaran bagian dalam batu, tetapi bagaimana dengan dataran yang tertutup debu dan tidak punya tebing? Perseverance membawa radar penembus tanah bernama RIMFAX. Alat ini mengirim gelombang ke bawah permukaan lalu merekam pantulan yang kembali saat gelombang bertemu perubahan sifat bahan. Saat kendaraan bergerak, pengukuran dari banyak posisi bisa disusun menjadi gambar penampang sepanjang lintasan. Coba bayangkan kamu berjalan di atas lantai yang menutupi beberapa lapisan berbeda. Setiap langkah memberi satu kolom informasi. Saat kolom-kolom itu disandingkan, bagian yang semula terpisah bisa membentuk garis sambung di bawah jalur berjalan. Pada pembacaan radar, salah satu ukuran penting adalah waktu perjalanan sinyal pulang pergi. Untuk mengubah waktu menjadi perkiraan kedalaman, peneliti perlu memperkirakan kecepatan rambat gelombang dalam bahan tersebut. Ada batas lain yang sering kurang terlihat dalam ilustrasi. Kendaraan hanya mengukur sepanjang jalur yang dilewatinya. Garis yang tampak jelas pada satu penampang belum tentu menerus dengan bentuk yang sama sampai ke sisi lain kawah. Ketika lintasan radar bertemu kawasan yang lapisannya juga terlihat di tebing, kedua jenis pengamatan dapat dibandingkan. Jika urutan yang teramati cocok, kita mempunyai landasan lebih baik untuk menafsirkan bagian yang tersembunyi. Sekarang saatnya menyatukan semua catatan dari orbit sampai ke bawah roda kendaraan.",
+          "queries": [
+            "Mars rover wheels",
+            "ground radar survey",
+            "desert geology layers",
+            "rover Mars terrain"
+          ]
+        },
+        {
+          "id": "rosa-mars-7",
+          "title": "Apa yang bisa dikatakan tentang kehidupan",
+          "script": "Kita punya bentuk cekungan, jalur aliran, lapisan miring, bongkah besar, dan informasi tentang susunan batu. Jika berita besok mengatakan peneliti menemukan bukti baru tentang danau purba, bagian mana yang perlu kamu periksa? Pertama, cari objek yang benar-benar diukur. Apakah itu susunan lapisan, hasil pemeriksaan mineral, atau pola pantulan radar? Kedua, lihat penjelasan yang sedang diuji dengan ukuran itu. Lingkungan yang dahulu mengandung air bisa menjadi tempat yang menarik untuk mencari tanda kehidupan mikroba masa lalu. Membuktikan bahwa tempat itu pernah dihuni membutuhkan bukti tambahan. Senyawa organik pun dapat muncul melalui proses tanpa makhluk hidup. Salah satu pekerjaan Perseverance adalah mengambil contoh batuan terpilih dan menyimpannya dalam tabung untuk kemungkinan pemeriksaan lebih jauh. Pemilihan lokasi memberi arti pada isi tabung. Potongan kecil yang berasal dari lapisan tertentu dapat dikaitkan dengan catatan kamera, peta unsur, dan posisi di delta. Kalau seluruh catatan lokasinya hilang, pertanyaan yang bisa diajukan pada contoh itu menjadi lebih sempit. Lihat lagi gambar kipas di awal. Sekarang kita bisa menyebut alasan bentuk itu menarik, menjelaskan apa yang dibawa aliran, dan menunjukkan bagian yang masih perlu diteliti. Bahkan tanpa setetes air danau terlihat di layar, lapisan batu telah memberi kita urutan peristiwa yang bisa diuji satu per satu.",
+          "queries": [
+            "Mars sample tube",
+            "Mars rock core",
+            "Perseverance rover landscape",
+            "planet Mars space"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Sungainya Sudah Hilang, Mengapa Jezero Disebut Bekas Danau?",
+          "thumb": "DANAU DI MARS?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
