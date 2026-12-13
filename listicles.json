@@ -2962,6 +2962,201 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-globe",
+      "title": "Mengapa Greenland Bisa Terlihat Sebesar Afrika di Peta?",
+      "music": "sains",
+      "sources": [
+        "https://pro.arcgis.com/en/pro-app/3.4/help/mapping/properties/mercator.htm",
+        "https://pro.arcgis.com/en/pro-app/3.5/help/mapping/properties/equal-earth.htm",
+        "https://pro.arcgis.com/en/pro-app/3.6/help/mapping/properties/azimuthal-equidistant.htm"
+      ],
+      "intro": "Coba letakkan ujung jarimu di Greenland pada peta dunia berbentuk persegi panjang. Sekarang geser ke Afrika. Pada beberapa peta, keduanya tampak seperti lawan yang seimbang dalam lomba luas daratan. Begitu kita melihat bola dunia, pertandingan itu terasa berat sebelah. Apa yang terjadi selama perjalanan dari bola ke kertas? Kita akan membongkar satu peta dunia lewat tujuh percobaan kecil. Siapkan bola, selembar kertas tipis, dan seutas benang. Di akhir perjalanan kamu bisa menentukan peta mana yang cocok untuk membandingkan luas, memeriksa arah, atau memperkirakan jarak dari satu kota.",
+      "items": [
+        {
+          "id": "rosa-globe-1",
+          "title": "Kertas yang selalu berkerut",
+          "script": "Tempelkan bagian tengah selembar kertas pada bola. Ratakan sedikit dengan telapak tangan lalu coba rapatkan bagian pinggirnya. Mula-mula kertas terlihat patuh. Begitu daerah yang ditutup makin lebar, ada bagian yang terangkat dan muncul lipatan. Sekarang bayangkan di atas kertas itu ada garis pantai yang harus tetap bersambung dan kotak-kotak kecil yang ukurannya ingin kita pertahankan. Lipatan akan menumpuk sebagian kotak, sedangkan merenggangkan bahan lentur akan mengubah panjang garis. Masalah yang dihadapi pembuat peta berjalan ke arah sebaliknya. Mereka harus membawa posisi di permukaan melengkung ke bidang datar. Untuk bola lengkap, semua sifat geometri aslinya tidak dapat dipertahankan sekaligus pada bidang tersebut. Pilihan aturan matematis untuk memindahkan posisi ini disebut proyeksi peta. Coba ulangi percobaan dengan menempelkan hanya sepotong kecil kertas seukuran perangko pada bola yang cukup besar. Kerutan kini jauh lebih sulit terlihat. Itu memberi gambaran mengapa peta satu lingkungan bisa tampak sangat wajar, sementara perbedaan bentuk pada peta seluruh dunia bisa mencolok. Wilayah yang digambar dan tujuan penggunaan menentukan perubahan mana yang perlu kita perhatikan. Untuk melihat dari mana perubahan itu muncul, cari garis khatulistiwa pada bola lalu ikuti dua garis yang berjalan dari sana menuju kutub utara. Amati ruang yang tersisa di antara keduanya sepanjang perjalanan. Lakukan sekali lagi dengan dua garis yang lebih berjauhan. Pola penyempitan yang sama akan tampak meskipun lebar awal daerah pilihanmu berbeda.",
+          "queries": [
+            "globe close up",
+            "paper wrapping ball",
+            "world map desk",
+            "globe rotating"
+          ]
+        },
+        {
+          "id": "rosa-globe-2",
+          "title": "Garis yang bertemu di kutub",
+          "script": "Dua garis bujur yang bersebelahan membatasi bagian khatulistiwa dengan lebar tertentu. Saat diikuti ke utara di atas bola dunia, keduanya semakin berdekatan sampai bertemu di kutub. Sekarang buka peta Mercator dengan khatulistiwa mendatar. Garis-garis bujur pada gambar ini berdiri lurus dan sejajar. Jarak mendatar di antara dua garis tadi tetap sama dari bawah sampai atas halaman. Bayangkan kita mengambil bagian sempit dekat kutub kemudian menarik kedua sisinya supaya memenuhi ruang selebar bagian khatulistiwa. Penarikan itu membantu kita memahami mengapa ukuran mendatar kawasan lintang tinggi tampak membesar. Pada proyeksi Mercator, jarak antargaris lintang juga berubah. Lihat rentang sepuluh derajat pertama dari khatulistiwa dan bandingkan dengan sepuluh derajat di wilayah jauh lebih utara. Jarak di kertas semakin lebar walaupun selisih angka derajatnya sama. Perubahan kedua arah itu berkaitan dengan sifat sudut yang ingin dipertahankan oleh rancangan ini. Tepat di kutub, rumus Mercator biasa tidak menghasilkan posisi berhingga. Karena itulah kamu akan melihat batas tertentu di bagian utara dan selatan peta dunia jenis ini. Kalau suatu peta tampak memiliki tepi atas yang rapi sekali, periksa angka lintang terakhir yang benar-benar ditampilkan. Bentuk persegi panjang layar bisa membuat kita mengira seluruh permukaan Bumi sudah termuat sampai kedua kutub.",
+          "queries": [
+            "globe latitude longitude",
+            "north pole globe",
+            "earth grid animation",
+            "world atlas"
+          ]
+        },
+        {
+          "id": "rosa-globe-3",
+          "title": "Mengapa memakai Mercator",
+          "script": "Untuk memahami alasan orang memilih rancangan tersebut, bayangkan kamu ingin menggambar garis perjalanan yang selalu membentuk sudut sama terhadap arah utara sejati setempat. Di atas peta Mercator biasa, jalur dengan arah tetap seperti itu muncul sebagai garis lurus. Garis bujur yang sejajar membuat sudut yang dibentuk garis perjalanan terhadap setiap garis bujur mudah dilihat. Ambil penggaris, letakkan miring di atas beberapa garis bujur, lalu perhatikan perpotongan yang terjadi. Kamu bisa mengukur sudut serupa di sepanjang garis tersebut. Dalam pembahasan navigasi, lintasan seperti ini sering disebut garis loxodrome atau jalur haluan tetap. Ini salah satu alasan proyeksi tersebut punya tempat penting dalam sejarah peta pelayaran. Mercator juga mempertahankan sudut secara lokal. Kalau dua jalan berpotongan di sudut tertentu pada permukaan, hubungan sudut di sekitar titik itu dapat digambarkan dengan baik pada proyeksi idealnya. Namun kita perlu berhati-hati menerjemahkan sifat lokal ini ke bentuk seluruh benua. Perbesaran yang berbeda sepanjang wilayah luas bisa mengubah penampilan keseluruhannya. Coba bayangkan mencetak gambar wajah dengan bagian dahi diperbesar lebih banyak daripada bagian dagu. Detail kecil di setiap bagian mungkin masih terlihat akrab, tetapi proporsi wajah secara keseluruhan berubah. Sekarang kita tahu mengapa peta yang berguna untuk urusan sudut bisa menjebak mata saat dipakai menjawab pertanyaan luas daratan.",
+          "queries": [
+            "nautical chart compass",
+            "ship navigation map",
+            "sailboat ocean aerial",
+            "compass on map"
+          ]
+        },
+        {
+          "id": "rosa-globe-4",
+          "title": "Pilih peta untuk membandingkan luas",
+          "script": "Kembali ke Greenland dan Afrika. Letakkan peta Mercator di samping peta dunia berproyeksi Equal Earth. Cari ujung selatan Greenland dan garis khatulistiwa yang melintasi Afrika untuk menyamakan orientasi. Pada peta kedua, perhatian pembuatnya ada pada perbandingan luas. Jika suatu bagian di permukaan Bumi dua kali seluas bagian lain, luas gambar keduanya pada peta setara luas juga memiliki perbandingan dua banding satu. Konsekuensinya, bentuk beberapa wilayah perlu berubah. Coba perhatikan lengkungan garis bujur di bagian luar peta dan bentuk kawasan dekat kutub. Sekarang kita bisa melihat lebih jelas mengapa hamparan Afrika jauh lebih luas dibanding Greenland meskipun perbandingan pada peta sebelumnya tampak dekat. Kalau ingin menguji cara membaca luas tanpa memakai angka resmi, letakkan kisi transparan di atas peta setara luas. Hitung kotak penuh yang masuk ke dalam satu wilayah dan perkirakan gabungan kotak yang hanya terisi sebagian di tepinya. Lakukan hal yang sama untuk wilayah kedua dengan kisi yang sama. Hasilnya kasar terutama di pantai berlekuk, tetapi cukup untuk menguji perbedaan yang mencolok. Saat melihat peta persebaran hutan, pertanian atau tutupan es global, cek proyeksi yang dipakai. Jika besarnya bidang warna menjadi dasar kesan pertama kita, rancangan yang menjaga perbandingan luas sangat membantu agar mata tidak memberikan bobot berlebih kepada kawasan tertentu.",
+          "queries": [
+            "equal area world map",
+            "Greenland ice aerial",
+            "Africa landscape aerial",
+            "world map continents"
+          ]
+        },
+        {
+          "id": "rosa-globe-5",
+          "title": "Benang dan rute yang melengkung",
+          "script": "Pilih dua kota yang letaknya jauh di belahan utara pada bola dunia. Usahakan keduanya kira-kira berada di lintang yang sama dan terpisah cukup lebar dari barat ke timur. Tahan satu ujung benang di kota pertama, lalu tarik perlahan mengikuti permukaan bola sampai kota kedua. Biarkan benang mencari jalur yang pendek sambil tetap menempel pada bola. Perhatikan apakah bagian tengahnya mengikuti garis lintang yang menghubungkan kedua kota atau melengkung ke arah kutub. Pada model bola, lintasan terpendek di permukaan antara dua titik yang tidak saling berseberangan tepat mengikuti busur pendek lingkaran besar. Bayangkan sebuah bidang yang melewati pusat bola dan kedua titik itu. Garis pertemuan bidang dengan permukaan bola membentuk lingkaran tersebut. Ketika lintasan benang dipindahkan ke peta Mercator, jalurnya bisa terlihat melengkung panjang. Sementara garis mendatar pada lintang tadi tampak lurus dan menggoda kita untuk memilihnya. Ini menjelaskan sebagian dari pengalaman melihat layar rute penerbangan. Pesawat yang sesungguhnya juga mempertimbangkan angin, aturan ruang udara, cuaca, dan berbagai kondisi operasi. Bentuk lintasan pada gambar saja belum cukup untuk menyimpulkan pilot mengambil jalan memutar. Untuk memeriksa dugaanmu, bandingkan rute yang sama pada bola dunia digital dan peta datar dengan pusat berbeda. Lihat bagaimana bentuk gambarnya berubah walaupun pasangan kotanya tetap.",
+          "queries": [
+            "flight route globe",
+            "airplane window clouds",
+            "globe string route",
+            "air travel map"
+          ]
+        },
+        {
+          "id": "rosa-globe-6",
+          "title": "Peta dengan satu kota di tengah",
+          "script": "Sekarang ubah pertanyaannya. Kamu ingin mengetahui kota mana yang lebih dekat dari tempat tinggalmu di antara beberapa tujuan yang tersebar ke segala arah. Ada jenis proyeksi yang menjaga jarak dan arah dari satu pusat pilihan, namanya azimutal berjarak sama. Bayangkan kota asal berada tepat di tengah halaman. Gambar satu lingkaran mengelilinginya untuk menandai jarak tertentu. Semua tempat di sepanjang lingkaran itu berada pada jarak permukaan yang sama dari pusat menurut model yang dipakai. Tambahkan lingkaran kedua dengan jari-jari dua kali lipat. Kamu sekarang punya cara cepat membandingkan jarak beberapa tujuan dari rumah. Tapi ada bagian penting dalam kalimat tadi, yaitu dari pusat. Jika kamu ingin mengetahui jarak antara dua kota yang sama-sama berada di tepi peta, mengukur garis lurus di antara keduanya memakai skala dari pusat bisa memberikan hasil keliru. Coba ubah pusat peta ke salah satu kota tersebut jika perangkat lunak memungkinkan. Posisi daerah lain akan ditata ulang dan hubungan jarak dari pusat baru bisa dibaca kembali. Contoh ini menjelaskan mengapa sebutan berjarak sama perlu disertai pertanyaan tambahan. Jarak mana yang dipertahankan oleh proyeksi tersebut? Untuk merencanakan waktu perjalanan di darat, kita tentu masih perlu jaringan jalan, kondisi medan dan pilihan kendaraan. Lingkaran tadi hanya memperlihatkan hubungan jarak di permukaan model Bumi.",
+          "queries": [
+            "azimuthal map",
+            "city map compass",
+            "distance rings map",
+            "world globe aerial"
+          ]
+        },
+        {
+          "id": "rosa-globe-7",
+          "title": "Tes tiga pertanyaan sebelum membagikan peta",
+          "script": "Mari bayangkan tiga pesan masuk ke grup keluarga. Pesan pertama menampilkan peta dunia dengan pertanyaan apakah negara di ujung utara benar-benar sebesar yang terlihat. Pesan kedua menunjukkan jalur pesawat melengkung dengan dugaan penumpangnya dibawa berputar. Pesan ketiga menawarkan perbandingan jarak dari satu kota menuju sejumlah tempat liburan. Untuk pesan pertama, cari nama proyeksi dan bandingkan wilayah yang sama pada peta setara luas. Untuk pesan kedua, ikuti jalurnya pada bola dunia sambil memeriksa titik keberangkatan dan tujuan yang dipakai. Untuk pesan ketiga, cari pusat peta dan pastikan jenis jarak yang sedang dibandingkan. Ada percobaan terakhir yang menyenangkan untuk dilakukan bersama teman. Minta dia memilih satu negara yang bentuknya mudah dikenali lalu cari negara itu pada tiga peta yang sudah kita bahas. Catat bagian mana yang berubah paling banyak dan bagian mana yang masih mudah dikenali. Jika bentuknya terlihat aneh, lihat letaknya terhadap tepi peta dan garis lintang. Kadang memindahkan pusat tampilan saja membuat sebuah kepulauan yang semula terpotong di dua ujung halaman kembali terlihat utuh. Dari satu lembar kertas yang berkerut tadi, kita sampai pada keterampilan membaca gambar dunia dengan tujuan yang jelas. Sebelum percaya pada kesan besar, dekat, atau lurus, cari tahu sifat mana yang sengaja dijaga oleh pembuat peta itu.",
+          "queries": [
+            "cartography workstation",
+            "atlas pages",
+            "digital globe laptop",
+            "world map classroom"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Mengapa Greenland Bisa Terlihat Sebesar Afrika di Peta?",
+          "thumb": "PETA MENGUBAH UKURAN?",
+          "shape": "plain"
+        }
+      ]
+    },
+    {
+      "id": "rosa-koran",
+      "title": "Mencari Bioskop yang Hilang lewat Iklan Koran Lama",
+      "music": "mystery",
+      "sources": [
+        "https://guides.loc.gov/chronicling-america/frequently-asked-questions",
+        "https://blogs.loc.gov/headlinesandheroes/2025/01/tips-for-searching-in-chronicling-america/?loclr=blogtea",
+        "https://loc.gov/ndnp/guidelines/docs/2026_Chronicling-America-for-Historical-Research.pdf#page=5",
+        "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/"
+      ],
+      "intro": "Kakek ingat pernah menonton film di bioskop dekat pasar. Nama jalan sudah berubah, gedungnya sudah hilang, dan satu-satunya petunjuk adalah potongan iklan yang bagian tanggalnya sobek. Bisakah kita menemukan kembali bioskop itu dari koran lama? Kita akan memakai kasus rekaan supaya kamu bisa mencoba langkahnya dengan nama tempat di kotamu sendiri. Untuk melihat bagaimana arsip koran digital bekerja, kita juga akan memakai petunjuk dari koleksi Chronicling America milik Perpustakaan Kongres Amerika Serikat. Siapkan satu halaman catatan. Penyelidikan kita dimulai dari kata yang tampaknya paling tidak penting di sudut iklan.",
+      "items": [
+        {
+          "id": "rosa-koran-1",
+          "title": "Pecah petunjuk menjadi kata yang bisa dicari",
+          "script": "Potongan iklan dalam cerita kita memuat tulisan pertunjukan malam, gambar dua pemain film, dan bagian bawah yang berbunyi dekat toko sepeda Melati. Nama bioskopnya sendiri hilang bersama bagian kertas yang sobek. Kalau kita langsung mengetik pertunjukan malam ke pencarian arsip, kemungkinan ada banyak acara lain yang ikut muncul. Toko sepeda Melati justru bisa menjadi petunjuk yang lebih khas. Buat tiga kelompok kata di catatan. Kelompok pertama memuat nama yang masih terbaca jelas. Kelompok kedua memuat jenis usaha dan tempat, seperti bioskop, pasar, toko sepeda, dan gedung pertunjukan. Kelompok ketiga khusus untuk bagian yang masih berupa dugaan, termasuk nama pemain yang mungkin dikenali kakek dari wajahnya. Mulai dengan satu nama dan satu jenis usaha. Jika hasilnya terlalu sedikit, coba nama tokonya saja dalam rentang tanggal yang masuk akal. Bila hasilnya terlalu banyak, tambahkan nama kota atau wilayah yang kamu cari lewat pilihan penyaring di arsip. Catat kata persis yang kamu masukkan pada setiap percobaan. Besok pagi kamu mungkin akan lupa apakah kemarin sudah mencoba nama pasar bersama nama toko. Ada manfaat lain dari memisahkan petunjuk. Kalau ternyata nama pemain yang ditebak keliru, kita masih bisa melanjutkan pencarian memakai tulisan yang memang terlihat pada kertas. Sekarang kita harus memastikan koran yang kita butuhkan tersedia untuk ditelusuri.",
+          "queries": [
+            "old newspaper advertisement",
+            "vintage cinema marquee",
+            "magnifying glass newspaper",
+            "handwritten research notes"
+          ]
+        },
+        {
+          "id": "rosa-koran-2",
+          "title": "Cari lubang dalam koleksi",
+          "script": "Bayangkan kamu mengetik nama toko dan memperoleh hasil dari tahun pertama serta tahun ketiga, tetapi tahun kedua kosong. Apakah tokonya sempat tutup selama setahun? Sebelum membuat cerita tentang nasib toko itu, buka daftar terbitan yang tersimpan di koleksi. Sebuah surat kabar mungkin pernah terbit setiap hari selama puluhan tahun, sementara arsip digital baru memiliki sebagian tahun atau beberapa edisi. Buat garis sederhana di kertas untuk menandai rentang waktu yang tersedia. Gunakan warna lain untuk bagian yang sudah kamu periksa. Jika arsip menampilkan kalender edisi, lihat apakah ada tanggal yang bisa dibuka pada bulan yang sedang dicari. Perhatikan pula nama koran. Ketika dua surat kabar bergabung atau sebuah penerbit mengganti nama, catatan katalog bisa terpisah menurut judul. Dalam contoh kita, pencarian akan dilanjutkan dengan koran kedua yang juga meliput daerah pasar. Koran itu mungkin punya halaman iklan lokal yang berbeda walaupun berita utamanya hampir serupa. Coba lihat juga kota terbit dan wilayah edar jika keterangannya tersedia. Sebuah koran yang dicetak di kota tetangga mungkin memuat pengumuman perdagangan dari daerah yang kamu teliti. Sekarang kita punya dua jenis kekosongan yang bisa dibedakan. Ada tanggal yang belum tersedia untuk dibaca dan ada halaman tersedia yang belum memberikan hasil pencarian. Jenis kedua mengajak kita melihat bagaimana mesin sebenarnya membaca huruf tua.",
+          "queries": [
+            "newspaper archive shelves",
+            "library microfilm",
+            "old newspaper stack",
+            "library computer screen"
+          ]
+        },
+        {
+          "id": "rosa-koran-3",
+          "title": "Saat mesin salah membaca tinta",
+          "script": "Di layar komputer ada dua versi halaman yang sama. Yang satu memperlihatkan gambar kertas dengan noda dan lipatan, sedangkan yang lain berupa deretan teks yang bisa disalin. Teks tersebut dapat dibuat dengan teknologi pengenalan karakter optis, sering disingkat OCR. Perangkat lunak mencoba mengenali bentuk huruf dari gambar. Kalau tinta melebar, dua huruf yang berdekatan bisa dianggap satu. Jika sepotong huruf hilang pada lipatan, hasil bacaan bisa menjadi kata lain. Coba lihat huruf kecil r dan n yang dicetak sangat rapat. Dalam jenis huruf tertentu keduanya bisa terlihat seperti huruf m. Sekarang bayangkan nama tempat yang hanya muncul satu kali di halaman mengalami kesalahan seperti itu. Pencarian berdasarkan ejaan sempurna bisa melewatkannya. Untuk mengetahui bagaimana kualitas bacaan pada edisi pilihanmu, cari judul besar yang mudah terlihat dengan mata lalu bandingkan dengan teks hasil pengenalan. Setelah itu pilih satu iklan kecil yang hurufnya lebih rapat. Perhatikan bagian mana yang paling sering berubah atau hilang. Jika nama Melati kacau tetapi kata sepeda terbaca, kita punya pintu masuk baru. Cari kata yang masih dikenali dan lihat iklan di sekitar hasil tersebut. Saat mencatat sebuah kutipan, kembali ke gambar halaman dan periksa teksnya di sana. Satu kesalahan huruf pada nama jalan bisa membawa pencarian kita ke bagian kota yang sama sekali berbeda.",
+          "queries": [
+            "newspaper print macro",
+            "old type letters",
+            "scanned text computer",
+            "library digitization"
+          ]
+        },
+        {
+          "id": "rosa-koran-4",
+          "title": "Masalah kecil bernama ejaan",
+          "script": "Sekarang kita menghadapi potongan yang terbaca jelas oleh mesin, tetapi istilahnya berbeda dari bahasa yang kita pakai hari ini. Orang yang memasang iklan mungkin memakai nama gedung, singkatan, atau sebutan setempat untuk pertunjukan film. Buka beberapa iklan dari masa dan daerah yang sama. Salin istilah yang benar-benar digunakan di halaman tersebut dan jadikan daftar kata pencarian tambahan. Untuk koleksi berbahasa Indonesia, kamu juga bisa menemukan ejaan lama pada nama orang atau tempat. Misalnya bunyi yang sekarang sering ditulis dengan huruf u bisa muncul sebagai pasangan huruf o dan e dalam dokumen tertentu. Nama usaha kadang mempertahankan ejaan khasnya bahkan setelah kebiasaan umum berubah. Periksa contoh yang tercetak sebelum mengganti semua huruf secara otomatis. Jika arsip menyediakan pencarian frasa persis, gunakan untuk pasangan kata yang sudah cukup kamu yakini. Bila tidak ada hasil, pisahkan kata tersebut. Iklan bergambar dapat menempatkan nama toko di dua baris berjauhan atau menyisipkan kata lain di antara nama dan jenis usahanya. Ada koleksi yang memungkinkan pencarian dua kata dalam jarak tertentu. Pilihan itu berguna ketika urutan katanya belum jelas. Pada catatan, pasangkan setiap ejaan yang kamu coba dengan halaman tempat kamu menemukannya. Dengan begitu, kita bisa menunjukkan alasan mencoba sebuah variasi dan menghindari daftar tebakan acak yang makin lama makin sulit diperiksa.",
+          "queries": [
+            "antique newspaper typography",
+            "vintage dictionary",
+            "typing search keyboard",
+            "historical documents"
+          ]
+        },
+        {
+          "id": "rosa-koran-5",
+          "title": "Jangan lepaskan iklan dari halamannya",
+          "script": "Akhirnya muncul iklan yang memuat toko sepeda dan nama gedung dalam satu bidang. Sebelum merayakan kemenangan, perkecil tampilan sampai seluruh halaman terlihat. Apakah tulisan dekat toko sepeda memang berada di dalam garis tepi iklan film? Atau jangan-jangan itu bagian dari iklan penjahit persis di bawahnya? Pada koran yang kolomnya rapat, hasil pencarian teks bisa menggabungkan beberapa bagian yang secara visual terpisah. Ikuti garis pembatas, periksa perubahan jenis huruf, dan lihat hubungan judul dengan kalimat paling bawah. Kemudian cari nama surat kabar, tanggal terbit, nomor halaman, serta penanda edisi bila ada. Simpan tautan yang membuka halaman itu langsung dan tulis lokasinya, misalnya kolom kedua bagian bawah. Sekarang baca keterangan waktu dalam iklan. Kata besok malam bergantung pada tanggal edisi yang dibaca. Kalau ada dua edisi berbeda yang memuat salinan iklan sama, periksa apakah tanggal acaranya ditulis lengkap atau ada kemungkinan iklan lama dicetak ulang. Untuk latihan, buat dua baris waktu. Baris pertama untuk kapan informasi diterbitkan. Baris kedua untuk kapan acara direncanakan berlangsung. Iklan itu membuktikan ada pengumuman pertunjukan pada halaman tersebut. Untuk mengetahui apakah acara benar-benar terjadi, kita perlu mencari catatan sesudahnya. Sebuah berita pembatalan kecil pada hari berikutnya bisa mengubah cerita yang baru saja kita susun.",
+          "queries": [
+            "newspaper layout columns",
+            "vintage movie advertisement",
+            "old newspaper date",
+            "cinema tickets vintage"
+          ]
+        },
+        {
+          "id": "rosa-koran-6",
+          "title": "Apakah dua koran berarti dua saksi",
+          "script": "Koran kedua juga memuat nama bioskop dan toko yang kita cari. Kedengarannya seperti dua bukti yang berdiri sendiri. Coba sejajarkan kedua iklan lalu periksa susunan kata, gambar, serta kesalahan cetaknya. Kalau bahkan satu huruf yang terbalik muncul di tempat persis sama, mungkin keduanya berasal dari bahan iklan yang sama. Kita punya bukti bahwa pengumuman itu tersebar di dua terbitan. Namun keduanya bisa saja mewarisi informasi alamat dari satu pemasang. Untuk menguji lokasi, cari jenis dokumen lain yang dibuat dengan tujuan berbeda. Sebuah daftar alamat usaha bisa mencatat nama toko dan nomor rumah. Berita tentang perbaikan jalan mungkin menyebut gedung yang terletak di dekat persimpangan. Peta kota yang dibuat pada masa berdekatan bisa membantu menunjukkan letak pasar terhadap jalan tersebut. Tuliskan tahun setiap dokumen karena toko bisa pindah dan nama gedung bisa dipakai kembali oleh usaha yang berbeda. Dalam kasus rekaan kita, anggap daftar alamat menyebut toko di sisi timur pasar, sementara iklan hanya mengatakan dekat pasar. Informasi baru mempersempit wilayah pencarian, meskipun belum menentukan pintu masuk bioskop secara tepat. Buat sketsa yang memperlihatkan bagian yang sudah cukup pasti menggunakan garis utuh. Pakai garis putus-putus untuk hubungan lokasi yang masih perlu diperiksa. Sekarang kita bisa kembali menemui kakek dengan pertanyaan yang lebih terarah.",
+          "queries": [
+            "newspapers side by side",
+            "historical city street",
+            "vintage storefront",
+            "archive research desk"
+          ]
+        },
+        {
+          "id": "rosa-koran-7",
+          "title": "Kembalikan cerita kepada pemilik ingatan",
+          "script": "Alih-alih langsung menunjukkan nama bioskop pilihan kita, coba minta kakek menceritakan perjalanan dari pasar ke tempat menonton. Apa yang dilewati setelah keluar dari pasar? Di sisi jalan mana orang membeli karcis? Adakah tempat yang biasa didatangi setelah pertunjukan? Beri kesempatan untuk menjawab dengan kata-katanya sendiri sebelum membuka potongan iklan baru. Kalau beliau ingat sebuah bengkel sepeda, tuliskan apakah ingatan itu muncul sebelum atau sesudah melihat gambar. Lalu tunjukkan dua atau tiga halaman yang kamu temukan dan tanyakan bagian mana yang terasa dikenal. Mungkin ada detail yang justru bertentangan dengan dugaan awal kita, seperti jalan yang dulu hanya bisa dilalui dengan berjalan kaki. Simpan perbedaan itu sebagai bahan pencarian berikutnya. Untuk merapikan hasil akhir, susun satu halaman berisi nama kandidat bioskop, kisaran tahun, petunjuk lokasi, dan tautan ke dokumen pendukung. Tambahkan bagian singkat berisi pertanyaan terbuka. Contohnya, apakah nama gedung berubah setelah direnovasi dan apakah pertunjukan yang diingat berlangsung pada edisi iklan yang kita temukan? Bahkan jika kedua hal itu belum terjawab, kini keluarga mempunyai jalan untuk melanjutkan pencarian. Potongan kecil yang mulanya hanya menyisakan nama toko sepeda sudah membawa kita ke halaman koran lengkap, lingkungan pasar, dan sebuah cerita perjalanan yang mungkin belum pernah diceritakan sebelumnya.",
+          "queries": [
+            "grandfather family conversation",
+            "old cinema building",
+            "family history notebook",
+            "vintage market street"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Mencari Bioskop yang Hilang lewat Iklan Koran Lama",
+          "thumb": "BIOSKOPNYA DI MANA?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
