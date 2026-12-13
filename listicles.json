@@ -2770,6 +2770,198 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-argo",
+      "title": "Sepuluh Hari Bersama Robot Laut yang Sengaja Dibiarkan Hanyut",
+      "music": "ocean",
+      "sources": [
+        "https://argo.ucsd.edu/how-do-floats-work/",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/06measure4.html"
+      ],
+      "intro": "Di peta samudra, sebuah titik menghilang selama berhari-hari. Ketika muncul lagi, posisinya sudah berpindah puluhan kilometer. Apakah alat penelitinya kehilangan arah? Dalam program pengamatan laut Argo, hanyut justru bagian dari pekerjaan. Kita akan mengikuti contoh perjalanan satu pelampung pengukur selama sepuluh hari. Sebagian besar waktunya dihabiskan dalam gelap, jauh dari tempat antenanya bisa mengirim kabar. Saat ia kembali, kita akan membaca kirimannya dan mencari tahu mengapa dua titik di peta bisa menyimpan informasi tentang air sampai kedalaman dua kilometer.",
+      "items": [
+        {
+          "id": "rosa-argo-1",
+          "title": "Satu pertanyaan yang sulit dijawab kapal",
+          "script": "Bayangkan kamu diminta mencatat suhu laut setiap sepuluh hari selama beberapa tahun. Kalau hanya ingin mengetahui suhu air di satu dermaga, kamu bisa kembali ke tempat yang sama. Sekarang bayangkan tugas itu diperluas ke tengah samudra dan mencakup air jauh di bawah permukaan. Kapal penelitian dapat menurunkan alat ukur dari geladak dan mengambil pengamatan yang sangat rinci. Begitu kapal melanjutkan perjalanan, untuk kembali ke titik tadi dibutuhkan waktu berlayar lagi. Bagaimana kalau sebagian alatnya kita tinggal di laut untuk bekerja sendiri? Itulah salah satu gagasan yang diwujudkan jaringan pelampung Argo. Setiap instrumen membawa sumber daya, sistem untuk mengubah kedalaman, sensor dan perangkat komunikasi. Sejumlah besar alat yang bekerja di lokasi berbeda memberi kesempatan mengamati banyak bagian samudra berulang kali. Ada harga yang harus dibayar untuk kebebasan bergerak itu. Pelampung dapat dibawa arus sehingga pasangan pengamatan berikutnya mungkin berasal dari tempat yang berbeda. Kalau pertanyaan kita khusus tentang apa yang terjadi tepat di depan satu pelabuhan setiap jam, alat yang dipasang menetap bisa lebih sesuai. Sementara untuk melihat perubahan struktur laut dalam kawasan luas, banyak pelampung bergerak bisa saling melengkapi. Sekarang pilih satu nomor identitas pada peta jaringan. Kita akan mengikuti satu alat itu saja supaya perpindahannya tidak tertukar dengan tetangganya yang sedang melintas.",
+          "queries": [
+            "ocean research vessel",
+            "oceanographic expedition",
+            "open ocean horizon",
+            "scientist ship deck"
+          ]
+        },
+        {
+          "id": "rosa-argo-2",
+          "title": "Bagaimana benda tertutup bisa tenggelam",
+          "script": "Saat pertama masuk ke air, pelampung Argo terlihat seperti tabung dengan beberapa bagian menonjol di ujungnya. Untuk bergerak turun dan naik, banyak rancangan memakai cara yang menarik. Alat mengubah volume luarnya sambil mempertahankan massa yang kira-kira sama. Pada salah satu mekanisme, cairan dipindahkan antara bagian dalam tabung dan kantong lentur di bagian luar. Ketika kantong luar mengembang, keseluruhan alat memindahkan lebih banyak air laut. Gaya apung yang diterimanya bertambah. Saat cairan ditarik kembali ke bagian dalam, volume luar mengecil dan gaya apung berkurang. Untuk membayangkan hubungan ini, gambar dua wadah tertutup dengan bobot yang sama di atas kertas. Satu ramping dan satu lebih besar. Ketika terendam penuh dalam air dengan kerapatan yang sama, wadah yang volumenya lebih besar mengambil tempat lebih banyak air. Perbedaan itulah yang sedang dimanfaatkan pelampung. Di laut, kerapatan air juga berubah bergantung pada suhu, kadar garam, dan tekanan. Maka untuk mencapai kedalaman yang diinginkan, alat perlu mengikuti kondisi yang diukur selama bergerak. Perubahan volume yang tampak kecil di permukaan perangkat bisa menentukan arah perjalanan berikutnya. Setelah meninggalkan cahaya di bagian atas laut, ia menuju sebuah kedalaman yang dalam penjelasan misi sering disebut kedalaman parkir. Kata parkir di sini ternyata punya arti yang cukup longgar.",
+          "queries": [
+            "ocean float deployment",
+            "underwater buoy",
+            "research equipment ocean",
+            "submerged instrument"
+          ]
+        },
+        {
+          "id": "rosa-argo-3",
+          "title": "Parkir sambil ikut arus",
+          "script": "Pada contoh misi standar, pelampung turun menuju kedalaman sekitar seribu meter dan menghabiskan kurang lebih sembilan hari mengikuti arus di sana. Kata parkir menggambarkan kedalaman yang sedang dipertahankan. Posisi mendatarnya tetap bisa berubah. Bayangkan kamu berdiri diam di atas jalur berjalan otomatis di bandara. Kamu tidak melangkah, tetapi papan petunjuk yang ada di dinding terus lewat. Di laut tidak ada papan yang bisa dipotret setiap beberapa meter. Peneliti menggunakan posisi yang diperoleh saat alat berada di permukaan untuk membantu memperkirakan perpindahan di antara dua kemunculan. Misalkan posisi kedua dalam contoh kita berada tiga puluh kilometer di sebelah timur posisi pertama setelah sepuluh hari. Perpindahan ke timur rata-ratanya tiga kilometer per hari untuk keseluruhan selang itu. Ada banyak perjalanan yang dapat menghasilkan angka tersebut. Alat mungkin sempat bergerak jauh ke utara lalu kembali ke selatan, atau melewati bagian arus yang berubah arah. Waktu turun dan naik pun ikut masuk dalam selang antara dua titik permukaan. Karena itu perhitungan sederhana tadi belum memberikan kecepatan arus yang persis pada kedalaman seribu meter. Kalau menjumpai peta dengan garis lurus panjang di antara titik, periksa kapan posisi dicatat. Semakin jarang penentuan posisi, semakin banyak bagian jalur yang perlu kita perlakukan sebagai perkiraan. Sekarang waktu parkir hampir habis.",
+          "queries": [
+            "deep ocean blue",
+            "underwater particle current",
+            "ocean circulation animation",
+            "oceanographic float"
+          ]
+        },
+        {
+          "id": "rosa-argo-4",
+          "title": "Mengapa harus turun lagi",
+          "script": "Pada akhir masa hanyut, kita mungkin mengira pelampung akan langsung naik untuk mengirim berita. Dalam siklus standar justru ada perjalanan tambahan ke bawah, menuju kedalaman sekitar dua ribu meter. Alasannya terkait bagian laut yang ingin dipotret lewat pengukuran. Kalau perjalanan mengukur dimulai dari kedalaman parkir seribu meter, seluruh lapisan antara seribu dan dua ribu meter akan terlewat pada perjalanan naik itu. Dengan memulai dari titik lebih dalam, satu lintasan naik bisa mencakup rentang yang lebih luas. Coba buat garis vertikal dari permukaan kertas ke bawah. Tandai permukaan laut, seribu meter, dan dua ribu meter pada jarak yang sebanding. Pakai garis putus-putus untuk bagian turun, lingkaran kecil tempat alat hanyut, dan garis utuh untuk perjalanan pengukuran ke atas. Diagram ini membantu menjelaskan mengapa kedalaman tempat pelampung menghabiskan sebagian besar waktunya berbeda dari batas terdalam data yang dikirim. Ada beragam misi dan jenis pelampung dalam jaringan Argo. Sebagian dirancang memeriksa lapisan yang lebih dalam lagi atau membawa sensor tambahan. Jadi sebelum membandingkan dua rekaman, buka keterangan alat dan periksa kedalaman maksimumnya. Jika satu grafik berhenti lebih awal, jangan isi bagian kosong dengan memperpanjang garis sesukamu. Kita perlu mengetahui apakah instrumen memang dirancang sampai sana atau ada bagian pengamatan yang gagal dikirim.",
+          "queries": [
+            "deep sea darkness",
+            "underwater ocean layers",
+            "ocean sensor equipment",
+            "ocean depth animation"
+          ]
+        },
+        {
+          "id": "rosa-argo-5",
+          "title": "Dari angka sensor menjadi profil",
+          "script": "Saat bergerak naik, perangkat mengukur suhu, tekanan, dan kemampuan air menghantarkan listrik yang disebut konduktivitas. Garam terlarut ikut memengaruhi konduktivitas. Dengan menggabungkan hasilnya bersama suhu dan tekanan, peneliti bisa menghitung salinitas air laut. Tekanan membantu menempatkan setiap pengukuran pada tingkat kedalaman yang sesuai. Kini kita menerima serangkaian titik yang dikenal sebagai profil. Pada grafik yang sering dipakai untuk menampilkannya, bagian atas mewakili laut dekat permukaan dan kedalaman bertambah ke bawah. Sumbu mendatar dapat menunjukkan suhu. Misalkan ada tiga titik contoh. Di dekat permukaan nilainya dua puluh delapan derajat Celsius, di bawahnya dua puluh tujuh, kemudian pada lapisan yang lebih dalam nilainya turun menjadi delapan belas. Untuk menilai lapisan mana yang mengalami perubahan paling cepat terhadap kedalaman, kita perlu tahu jarak vertikal antarukuran. Penurunan sembilan derajat dalam rentang sangat tebal bisa memiliki laju perubahan lebih kecil daripada penurunan beberapa derajat dalam lapisan tipis. Coba catat selisih suhu lalu bagi dengan ketebalan lapisan masing-masing. Bandingkan juga dengan grafik salinitas pada kedalaman yang sama. Dua lapisan dengan suhu mirip masih bisa berbeda kadar garamnya. Sekarang satu titik yang semula hanya kelihatan sebagai bulatan di peta sudah memberi kita cara untuk melihat susunan air di bawahnya, lengkap dengan batas seberapa rinci alat mengambil sampel. Pada cetakan grafik, garis bantu mendatar dari satu kedalaman ke kedua panel akan memudahkanmu memasangkan nilai suhu dan salinitas tanpa tertukar lapisan.",
+          "queries": [
+            "ocean temperature sensor",
+            "water conductivity meter",
+            "scientist ocean data",
+            "ocean depth chart"
+          ]
+        },
+        {
+          "id": "rosa-argo-6",
+          "title": "Kesempatan singkat mengirim kabar",
+          "script": "Begitu bagian antena berada di atas air, pelampung dapat berkomunikasi dengan satelit. Data yang dikumpulkan selama perjalanan naik dikirim bersama informasi yang membantu tim mengenali alat dan siklus pengukurannya. Sistem komunikasi pada banyak pelampung modern juga memungkinkan tim di darat mengirim perubahan pengaturan. Bandingkan waktu pengiriman dengan waktu pengambilan data. Sebuah berkas yang masuk ke pusat data hari ini bisa memuat pengukuran yang dilakukan sebelumnya, saat alat masih bergerak di bawah permukaan. Kalau kamu menyusun urutan pengamatan berdasarkan jam unduhan saja, kamu mungkin menukar urutan dua profil dari alat berbeda. Cari nomor pelampung, nomor siklus, serta waktu pengukuran atau penentuan posisi yang dijelaskan di catatan. Ada hal lain yang berguna ketika membaca data daring. Pengamatan yang baru tersedia bisa menjalani pemeriksaan otomatis terlebih dahulu dan kemudian diperiksa lebih teliti setelah ada data pembanding. Keterangan kualitas membantu pengguna memilih angka yang sesuai untuk analisisnya. Angka yang tampak sangat ganjil dapat menjadi petunjuk kondisi laut yang menarik, tetapi juga bisa muncul akibat persoalan sensor. Periksa tanda kualitasnya sebelum menjadikannya berita. Begitu pertukaran informasi selesai, alat kembali mengurangi daya apung dan memulai perjalanan berikut. Ia tidak perlu menunggu kapal datang menjemput setiap selesai mengukur satu kolom air di tengah samudra.",
+          "queries": [
+            "ocean buoy antenna",
+            "satellite earth orbit",
+            "ocean surface waves",
+            "satellite communication animation"
+          ]
+        },
+        {
+          "id": "rosa-argo-7",
+          "title": "Dua profil dan satu kesimpulan yang keliru",
+          "script": "Kita sudah menerima dua profil dari pelampung yang sama. Di kedalaman seratus meter, angka pada profil kedua lebih hangat dua derajat daripada profil pertama. Bisakah kita mengatakan air di tempat pertama menghangat dua derajat dalam sepuluh hari? Ingat tiga puluh kilometer perpindahan tadi. Ada dua hal yang berubah bersamaan, waktu dan tempat. Alat bisa memasuki kawasan air yang sejak awal memang lebih hangat. Untuk memeriksa kemungkinan itu, cari pengamatan lain di dekat posisi pertama pada tanggal kedua. Lalu cari pengamatan dekat posisi kedua pada tanggal pertama. Empat kombinasi lokasi dan waktu tadi memberi lebih banyak kesempatan memisahkan pengaruh gerak pelampung dari perubahan setempat. Data nyata mungkin tidak menyediakan semua pasangan yang kita inginkan. Di situlah kumpulan pengamatan dari banyak pelampung serta sumber lain membantu memberikan konteks. Untuk mencoba membaca sebuah profil sendiri, mulai dengan menyalin nomor alat dan tanggal ke catatan. Tandai satu kedalaman yang muncul di kedua grafik, periksa satuan, lalu buka peta lokasi sebelum membandingkan angkanya. Kembali ke titik yang menghilang dari layar pada awal perjalanan. Selama kita tidak mendengar kabar, ia bisa sedang hanyut di kedalaman, turun lebih jauh, atau sibuk mengumpulkan data saat naik. Sepuluh hari menunggu itu memberi kita sesuatu yang sulit didapat dengan hanya memandang permukaan laut dari atas kapal.",
+          "queries": [
+            "ocean current map",
+            "ocean research computer",
+            "sea temperature visualization",
+            "open sea aerial"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Sepuluh Hari Bersama Robot Laut yang Sengaja Dibiarkan Hanyut",
+          "thumb": "ROBOT INI SENGAJA HANYUT",
+          "shape": "plain"
+        }
+      ]
+    },
+    {
+      "id": "rosa-bird",
+      "title": "Burungnya Keburu Terbang? Tujuh Petunjuk untuk Mengenalinya",
+      "music": "nature",
+      "sources": [
+        "https://www.audubon.org/content/how-identify-birds",
+        "https://www.audubon.org/magazine/how-identify-birds-8-clues-kenn-kaufman"
+      ],
+      "intro": "Seekor burung hinggap di pagar, menoleh sebentar, lalu terbang tepat ketika kamera ponselmu akhirnya terbuka. Foto yang tersisa memperlihatkan pagar dengan kualitas luar biasa. Masih bisakah kita mengenali burung tadi? Kita akan membuat catatan lapangan yang bisa dipakai bahkan saat fotonya gagal. Untuk latihan, pilih satu rekaman burung dari taman dekat rumah atau gunakan video yang sudah kamu punya. Putar lima detik pertama tanpa melihat judulnya. Setelah itu tutup layar dan tulis semua yang kamu ingat. Simpan catatan pertama itu sampai akhir karena kita akan membandingkannya dengan hasil percobaan kedua.",
+      "items": [
+        {
+          "id": "rosa-bird-1",
+          "title": "Pilih pembanding yang satu bidang",
+          "script": "Kata kecil bisa berarti banyak hal. Bagi orang yang baru melihat seekor kuntul, merpati mungkin terasa kecil. Bagi orang yang terbiasa memperhatikan burung mungil di semak, merpati malah tampak seperti penghuni taman yang kebanyakan makan siang. Untuk memberi arti pada ukuran, pilih burung pembanding yang sudah sangat kamu kenal di lingkunganmu. Misalnya burung gereja dan merpati. Saat mengamati burung asing, tentukan apakah panjang tubuhnya mendekati salah satunya atau berada di antara keduanya. Lebih bagus lagi kalau ada dua burung berbeda hinggap berdekatan pada kawat yang sama. Perhatikan bagian mana yang membuat burung tampak panjang. Ekor yang menjulur jauh bisa membuat dua burung dengan badan hampir sama besar terlihat sangat berbeda jika dihitung dari ujung paruh sampai ujung ekor. Bila hanya ada satu burung di pagar, catat berapa jarak antarjeruji yang tertutup badan saat tubuhnya menghadap ke samping. Gunakan jeruji yang memang dekat dengan tempatnya bertengger. Jeruji di latar belakang yang jauh bisa memberi perbandingan keliru karena perspektif. Kalau tidak ada patokan yang cukup dekat, tulis perkiraan kasar dan beri tanda tanya pada bagian ukuran. Pada tahap ini kamu sudah mempersempit pilihan tanpa harus mengarang angka sentimeter dari sebuah perjumpaan yang berlangsung sangat singkat. Kini kita akan menghilangkan warna dari gambar untuk melihat ciri lain.",
+          "queries": [
+            "small bird on fence",
+            "pigeon on roof",
+            "sparrow garden",
+            "birds on wire"
+          ]
+        },
+        {
+          "id": "rosa-bird-2",
+          "title": "Gambar bayangan dalam empat goresan",
+          "script": "Putar video sampai burung terlihat dari samping dan hentikan sebentar. Bayangkan seluruh tubuhnya diisi warna hitam. Kamu cukup menggambar satu bentuk untuk badan, satu untuk kepala, satu garis tebal untuk ekor, dan satu segitiga untuk paruh. Tidak perlu menggambar setiap bulu. Bahkan kalau hasilnya terlihat seperti kentang yang punya cita-cita terbang, kita masih bisa memakai perbandingan antarbagian. Perhatikan seberapa besar kepala terhadap badan. Apakah lehernya terlihat panjang atau kepala seperti langsung menempel pada bahu? Selanjutnya bandingkan panjang ekor dengan bagian tubuh dari pangkal ekor sampai dada. Tulis juga apakah ujungnya tampak rata, membulat, atau bercabang ketika terbuka. Posisi tubuh bisa mengubah siluet secara drastis. Seekor burung yang sedang merendahkan leher mungkin tampak berbeda beberapa detik kemudian saat berdiri tegak. Karena itu ambil dua gambar sederhana dari posisi berbeda jika rekamannya memungkinkan. Sekarang letakkan kedua sketsa bersebelahan. Lingkari ciri yang tetap terbaca pada keduanya. Bentuk paruh mungkin tetap panjang meskipun posisi leher berubah. Ekor yang tadinya tampak pendek bisa ternyata mengarah menjauhi kamera. Bagian yang tetap mudah dikenali dari beberapa sudut menjadi petunjuk yang lebih menjanjikan saat kamu mulai membuka panduan jenis burung. Kita akan memperbesar satu bagian yang ukurannya kecil tetapi sangat informatif, yaitu paruh. Untuk melatih ketelitian, minta teman membuat sketsa dari bingkai yang sama selama sepuluh detik. Bandingkan bagian yang digambar paling besar oleh masing-masing orang. Perbedaan itu memberi petunjuk tentang bagian yang sebaiknya kamu ukur ulang.",
+          "queries": [
+            "bird silhouette branch",
+            "kingfisher silhouette",
+            "long tailed bird",
+            "bird sketch notebook"
+          ]
+        },
+        {
+          "id": "rosa-bird-3",
+          "title": "Baca bentuk paruh sebelum menebak menu",
+          "script": "Pada gambar pertama terlihat paruh pendek yang tebal di dekat wajah lalu meruncing ke depan. Di gambar kedua ada paruh tipis yang melengkung turun. Gambar ketiga menunjukkan paruh panjang dan lurus seperti ujung tombak. Ketiga bentuk itu memberi kita pertanyaan tentang cara masing-masing burung berinteraksi dengan makanannya. Paruh yang tebal pada sejumlah pemakan biji membantu memecah bahan keras. Paruh ramping yang panjang pada beberapa pengunjung bunga memudahkan mereka menjangkau bagian dalam bunga. Sementara pada burung air tertentu, paruh panjang bisa dipakai menangkap mangsa. Gunakan dugaan itu untuk memilih perilaku yang akan diperhatikan pada rekaman selanjutnya. Coba lihat apakah burung membawa biji menuju paruhnya, memasukkan paruh ke dalam bunga, atau berdiri menunggu sebelum bergerak cepat ke air. Satu kunjungan ke bunga juga bisa berkaitan dengan serangga di sekitarnya. Jika makanannya tidak terlihat, tulis gerak yang benar-benar bisa diamati. Untuk membandingkan ukuran paruh tanpa penggaris, gunakan panjang kepala dari pangkal paruh sampai belakang kepala sebagai patokan kasar. Perhatikan sudutnya. Paruh yang tepat menghadap kamera akan terlihat lebih pendek. Satu gambar samping sering menyelesaikan kebingungan itu. Sekarang tutup foto lagi dan coba sebut bentuk paruh dalam tiga kata. Pendek, tebal, lurus sudah jauh lebih berguna daripada cuma mengatakan paruhnya lucu.",
+          "queries": [
+            "bird beak close up",
+            "finch eating seeds",
+            "sunbird flower",
+            "heron fishing"
+          ]
+        },
+        {
+          "id": "rosa-bird-4",
+          "title": "Cari pola yang tahan perubahan cahaya",
+          "script": "Coba pilih dua bingkai ketika burung yang sama berada di bawah daun dan saat berpindah ke cabang yang lebih terang. Pada satu bingkai dadanya tampak cokelat tua, pada bingkai berikutnya mendadak seperti berwarna jingga. Kamera bisa menyesuaikan paparan dan keseimbangan putih secara otomatis. Mata kita juga membaca warna dengan mempertimbangkan lingkungan sekelilingnya. Untuk mengurangi kebingungan, cari letak pola yang bisa diikuti di kedua bingkai. Mulai dari mata. Apakah ada garis terang di atasnya, lingkaran pucat di sekelilingnya, atau garis gelap yang menerus sampai belakang kepala? Lalu turun ke dada dan sayap. Tuliskan apakah bercaknya tersebar, membentuk garis melintang, atau memanjang dari atas ke bawah. Jika sayap tertutup, catat bagian mana yang masih terlihat. Pada saat burung terbang, bidang warna yang tersembunyi bisa muncul sekejap. Simpan satu bingkai ketika sayap terbuka dan cocokkan dengan gambar saat bertengger. Ada pula perbedaan penampilan antarusia, antara jantan dan betina pada jenis tertentu, serta perubahan bulu pada musim berbeda. Kalau panduan menampilkan beberapa gambar untuk satu jenis, periksa semuanya sebelum mencoret kandidat hanya karena satu gambar memiliki warna lebih mencolok. Dua ciri yang posisinya bisa ditunjukkan dengan jelas akan memudahkan orang lain memeriksa kembali pilihanmu ketika fotonya kurang tajam.",
+          "queries": [
+            "bird wing markings",
+            "bird eye stripe",
+            "bird feather closeup",
+            "bird perched shade"
+          ]
+        },
+        {
+          "id": "rosa-bird-5",
+          "title": "Putar ulang cara bergeraknya",
+          "script": "Untuk putaran ini, jauhkan ponsel sedikit supaya detail warna sulit terlihat. Ikuti jalur gerak burung selama sepuluh detik. Di tanah, apakah kedua kakinya sering bergerak bersamaan saat meloncat atau terlihat melangkah bergantian? Pada batang pohon, apakah ia bergerak naik, menyamping, atau turun dengan kepala menghadap tanah? Jika mengejar sesuatu di udara, apakah ia kembali ke cabang yang sama setelah terbang sebentar? Pilih satu tindakan yang terjadi beberapa kali. Misalnya setiap beberapa detik ekornya bergerak naik dan turun saat burung berjalan di tepi air. Catat kapan gerakan itu terjadi. Ekor yang bergerak sekali ketika burung baru mendarat bisa berkaitan dengan upaya menjaga keseimbangan. Pola berulang dalam beberapa kesempatan memberi bahan pembanding yang lebih kaya. Pada bagian terbang, cari urutan kepakan dan luncuran. Ada burung yang mengepak beberapa kali lalu menutup sayap sebentar, ada yang meluncur dengan sayap terbentang lama. Kondisi angin juga bisa memengaruhi cara terbang, jadi hindari membuat keputusan dari satu belokan mendadak. Sekarang coba gambarkan jalur burung dengan garis di atas kertas. Sebuah anak panah yang keluar dari cabang lalu kembali ke cabang semula bisa menyimpan lebih banyak informasi daripada lima kalimat yang hanya menceritakan bahwa burung itu sangat aktif sejak pagi.",
+          "queries": [
+            "bird hopping ground",
+            "wagtail walking",
+            "woodpecker trunk",
+            "swallow flight"
+          ]
+        },
+        {
+          "id": "rosa-bird-6",
+          "title": "Alamat lengkap seekor burung",
+          "script": "Kalau seseorang memberi alamat hanya dengan nama kota, kurir bisa berputar seharian. Begitu juga ketika catatan burung hanya menyebut taman. Coba bagi taman menjadi beberapa tempat kecil. Ada rumput yang baru dipotong, semak rapat, tajuk pohon tinggi, pinggir kolam berlumpur, dan kabel di atas jalan. Dua burung dapat berada dalam taman yang sama sambil memanfaatkan ruang yang sangat berbeda. Tuliskan lokasi saat pertama terlihat dan tempat yang dituju setelah berpindah. Tambahkan tanggal, jam, dan wilayah umum pengamatan. Informasi ini membantu saat membuka daftar jenis yang pernah tercatat di daerah tersebut. Kalau burung terlihat jauh di atas taman hanya dalam perjalanan melintas, beri keterangan terbang lewat. Kita belum melihatnya memakai taman untuk mencari makan atau bertengger. Bila ada rekaman suara, dengarkan apakah suara yang kamu tandai benar-benar bertepatan dengan gerakan paruh burung yang sedang diamati. Di balik semak bisa ada penyanyi kedua yang tidak masuk kamera. Simpan potongan suara bersama catatan jika sumbernya masih belum pasti. Untuk menjaga ketenangan satwa, lakukan pengamatan dari jarak yang membuat perilaku alaminya tetap berlangsung. Kita bisa memakai perbesaran gambar setelah pulang dan membiarkan lokasi sarang yang sensitif tetap pribadi. Dengan alamat pengamatan yang lebih rinci, sekarang saatnya membuka buku panduan dan menguji hasilnya.",
+          "queries": [
+            "park pond birds",
+            "mangrove birds",
+            "birds in grass",
+            "birds tree canopy"
+          ]
+        },
+        {
+          "id": "rosa-bird-7",
+          "title": "Buktikan tebakanmu bisa salah",
+          "script": "Ambil kembali catatan lima detik dari awal. Mungkin dulu kamu hanya menulis burung cokelat kecil. Sekarang di sebelahnya ada sketsa, bentuk paruh, posisi garis mata, cara bergerak, dan bagian taman tempat burung terlihat. Buka panduan yang mencakup wilayah pengamatanmu. Pilih dua atau tiga kandidat yang sesuai dengan ukuran dan bentuk umum. Untuk setiap kandidat, cari satu ciri yang seharusnya terlihat jika dugaanmu benar. Misalnya salah satu punya garis sayap terang pada posisi yang jelas terlihat di rekaman. Periksa ulang bingkai terbaik dan cari apakah garis itu memang ada. Jika sayap tertutup daun, beri tanda belum bisa diperiksa. Kalau seluruh bidang terlihat terang dan jelas tetapi garis yang diharapkan hilang, kamu punya alasan untuk meninjau kandidat tersebut lebih kritis. Ada kalanya hasil terbaik hanya sampai pada kelompok burung tertentu. Catatan yang menyebut dua kandidat beserta ciri pembeda yang masih dicari memberi tujuan jelas untuk perjumpaan berikutnya. Coba ulangi latihan dengan video kedua. Kali ini biarkan tayangan berjalan lima detik dan prioritaskan bentuk, gerakan, serta satu pola yang menonjol. Ketika kameramu kembali terlambat menangkap burung di pagar, kamu sudah tahu apa yang perlu segera ditulis. Bonusnya, foto pagar tadi akhirnya berguna juga sebagai gambar tempat pengamatan dan pembanding ukuran.",
+          "queries": [
+            "birdwatcher field guide",
+            "binoculars park",
+            "bird identification notebook",
+            "birdwatching garden"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Burungnya Keburu Terbang? Tujuh Petunjuk untuk Mengenalinya",
+          "thumb": "BURUNG APA TADI?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
