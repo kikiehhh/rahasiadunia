@@ -2284,6 +2284,102 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-whale",
+      "title": "Satu Paus atau Tiga? Membaca Identitas dari Foto Ekor",
+      "music": "ocean",
+      "sources": [
+        "https://www.fisheries.noaa.gov/species/humpback-whale",
+        "https://www.nps.gov/common/uploads/teachers/lessonplans/02_Fluke%20ID%20Chart.pdf"
+      ],
+      "intro": "Tiga foto ekor paus masuk ke meja peneliti. Satu diambil pagi hari, satu lagi menjelang siang, dan foto terakhir datang dari kapal lain. Berapa ekor paus yang terlihat hari itu? Jawabannya bisa satu, dua, atau tiga. Bahkan mungkin ada paus lain yang sama sekali tidak terpotret. Hari ini kita akan bermain menjadi pencocok foto paus bungkuk. Pakai gambar dari katalog pendidikan Taman Nasional Glacier Bay untuk latihan. Kita akan mencari ciri yang bisa diperiksa orang lain dan menemukan kapan jawaban paling teliti justru berbunyi, masih belum tahu.",
+      "items": [
+        {
+          "id": "rosa-whale-1",
+          "title": "Cari sisi yang benar",
+          "script": "Saat paus bungkuk melengkungkan punggung lalu menyelam, kadang ekornya terangkat tinggi sebelum hilang ke bawah air. Pada momen itu bagian bawah lembar ekor bisa menghadap kamera. Di sanalah pola gelap dan terang yang kita cari sering terlihat jelas. Coba bayangkan dua sayap lebar dengan lekukan di tengah. Dari jarak jauh kita bisa mengenali bentuk keseluruhan, tetapi untuk membandingkan individu kita perlu melihat detail pada kedua sisi lekukan. Mulailah dengan memilih gambar yang memperlihatkan bidang bawah ekor seluas mungkin. Foto percikan air mungkin lebih dramatis untuk dijadikan sampul. Sayangnya air yang menutup separuh ekor bisa menyembunyikan petunjuk paling berharga. Ada juga foto yang memperlihatkan sisi atas ketika ekor baru mulai muncul. Simpan foto seperti itu sebagai bagian urutan kejadian dan cari bingkai berikutnya yang lebih jelas. Untuk percobaan ini kita bisa menggunakan foto yang sudah tersedia dari peneliti. Tidak perlu mengejar hewan atau mengubah jalur kapal untuk memperoleh sudut tertentu. Kalau kamu punya rekaman lama, putar perlahan dari saat punggung muncul sampai ekor menghilang. Tandai satu bingkai ketika lekukan tengah dan kedua ujung ekor terlihat serentak. Simpan pula beberapa bingkai sebelum dan sesudahnya. Sebentar lagi kita akan menggunakan perbedaan antarbingkai untuk mengecek apakah sebuah bercak memang menempel pada ekor.",
+          "queries": [
+            "humpback whale diving",
+            "whale fluke underside",
+            "humpback whale surface",
+            "whale tail ocean"
+          ]
+        },
+        {
+          "id": "rosa-whale-2",
+          "title": "Kelompokkan berdasarkan pola besar",
+          "script": "Bayangkan harus mencari satu gambar di antara ratusan cetakan yang berserakan di meja. Memeriksa setiap titik kecil sejak awal bisa membuat mata lelah sebelum makan siang. Mari buat langkah penyaringan yang lebih sederhana. Lihat bagian bawah ekor secara keseluruhan dan perkirakan seberapa banyak bidang putih yang tampak. Dalam bahan latihan Glacier Bay ada kelompok foto yang bagian bawah ekornya didominasi warna putih. Coba letakkan semua contoh dari kelompok itu bersebelahan. Dari kejauhan kesannya seragam. Begitu dilihat lebih dekat, sebagian punya tepian gelap lebar, sebagian lagi memiliki pulau gelap terpisah di tengah bidang putih. Untuk latihan pribadi, kamu bisa menambahkan kelompok campuran dan kelompok dominan gelap. Sediakan pula tempat untuk gambar yang pencahayaannya terlalu buruk. Kalau sebuah ekor berada di batas antara dua kelompok, cari di keduanya. Tujuan tahap ini memperpendek daftar pemeriksaan tanpa kehilangan pasangan yang masuk akal. Ingat bahwa kamera yang menghadap cahaya bisa membuat permukaan terang tampak gelap. Perhatikan bagian lain dalam bingkai, seperti buih putih di sekitar ekor. Jika buih pun terlihat abu-abu pekat, kurangi keyakinan pada penilaian warna. Sekarang pilih dua gambar dengan luas putih hampir sama. Kita akan melihat bagaimana dua ekor dengan jumlah warna yang mirip bisa memiliki peta bercak yang sama sekali berbeda.",
+          "queries": [
+            "humpback flukes",
+            "white whale tail",
+            "black whale fluke",
+            "whale tail close up"
+          ]
+        },
+        {
+          "id": "rosa-whale-3",
+          "title": "Gambar peta bercak",
+          "script": "Buat garis tipis pada salinan gambar dari lekukan tengah menuju pangkal ekor. Garis itu membagi gambar menjadi kiri dan kanan menurut pandangan kita. Bagi masing-masing sisi lagi menjadi bagian dekat tengah dan bagian dekat ujung. Sekarang cari satu bercak yang bentuknya mudah disebut. Misalnya ada bidang hitam mirip setetes tinta di dekat lekukan dan garis terang memanjang di dekat ujung kanan gambar. Alih-alih menulis ekor bercak hitam, tulis posisi dan bentuknya. Kalau memakai catatan digital, tambahkan panah kecil pada salinan gambar. Simpan berkas asli agar orang berikutnya bisa memeriksa detail tanpa terhalang panah. Selanjutnya tutup gambar pertama dan cobalah menemukan pasangannya hanya dari catatan tadi. Kalau lima foto masih cocok, tambahkan satu petunjuk tentang hubungan antarbercak. Apakah garis terang menyentuh tepi? Apakah dua bintik kecil terpisah oleh jalur gelap yang sambung sampai ke pangkal? Pertanyaan seperti ini lebih mudah diuji daripada kesan umum bahwa kedua ekor terasa mirip. Ada satu jebakan saat berpindah dari foto ke video media sosial. Sebuah gambar bisa dibalik secara mendatar dalam proses penyuntingan. Kalau semua ciri tampak bertukar sisi, cari informasi mengenai orientasi gambar asli. Catat setiap pembalikan yang kamu lakukan supaya pencocok berikutnya tahu mengapa posisi kanan dan kiri berubah.",
+          "queries": [
+            "whale tail markings",
+            "whale photography",
+            "marine research photos",
+            "humpback tail pattern"
+          ]
+        },
+        {
+          "id": "rosa-whale-4",
+          "title": "Periksa garis tepi",
+          "script": "Pindah ke bagian ekor yang terakhir terlihat saat paus menghilang. Ikuti garis tepi dari ujung kiri menuju lekukan tengah, kemudian lanjutkan ke ujung kanan. Ada bagian yang terlihat halus, ada bagian yang berombak, dan kadang ada takik yang mudah dibedakan. Pada salinan foto, tandai takik paling jelas. Daripada mengukur jaraknya dalam sentimeter di layar, nyatakan letaknya sebagai bagian dari panjang sisi tersebut. Contohnya, kira-kira sepertiga perjalanan dari lekukan tengah menuju ujung. Dengan cara ini foto kecil dan besar masih bisa dibandingkan meski ukuran cetakannya berbeda. Berikutnya, lihat bentuk tepi di sekitar takik. Apakah ada dua cekungan berdekatan atau hanya satu? Cari juga bercak yang posisinya tepat di bawah bagian tersebut. Kesesuaian beberapa petunjuk memberi alasan lebih kuat untuk mempertahankan sebuah kandidat. Namun tepi ekor mudah terganggu oleh percikan air dan latar ombak. Sebuah celah putih pada satu bingkai bisa berasal dari aliran air yang jatuh di depan ekor. Di sinilah beberapa bingkai tambahan yang kita simpan tadi berguna. Jika bentuknya berubah setiap kali air bergerak sementara ekornya tetap terlihat, tandai detail itu sebagai meragukan. Tahan dulu keinginan memberi nama. Kita masih harus menguji bagaimana sudut pengambilan dapat mengubah bentuk yang tadi terlihat begitu meyakinkan.",
+          "queries": [
+            "whale fluke edge",
+            "whale tail silhouette",
+            "diving humpback whale",
+            "ocean spray whale"
+          ]
+        },
+        {
+          "id": "rosa-whale-5",
+          "title": "Mengapa satu ekor bisa tampak berbeda",
+          "script": "Ambil kertas bekas dan gambar dua bagian ekor sederhana yang lebarnya sama. Tambahkan lingkaran kecil di dekat ujung masing-masing. Pegang kertas menghadap kamera dan ambil gambar pertama. Sekarang putar sedikit sehingga salah satu ujung lebih jauh dari lensa. Dalam gambar kedua, satu sisi bisa terlihat lebih sempit, dan lingkaran yang tadinya bulat ikut tampak lonjong. Bentuk asli di kertas tetap sama. Pada paus sungguhan, situasinya lebih rumit karena ekor juga bisa melengkung ketika bergerak. Itu sebabnya membandingkan lebar mutlak dari dua potret yang sangat berbeda sudut perlu dilakukan dengan hati-hati. Coba pilih bagian yang terlihat cukup datar di kedua gambar. Lihat urutan bercak dari lekukan tengah ke ujung dan periksa hubungan bercak itu dengan garis tepi. Kalau seluruh bagian kanan tertutup ombak, tulis bagian kanan tidak terlihat. Mengosongkan keterangan kadang dibaca orang lain sebagai tidak ada bercak. Kedua pernyataan itu punya arti sangat berbeda. Sebagai latihan, tutup separuh gambar kertas dengan buku, lalu minta teman menggambarkan ulang bagian yang terlihat. Perhatikan apakah dia otomatis melengkapi sisi yang tersembunyi secara simetris. Otak kita memang suka menyelesaikan gambar. Dalam catatan pengamatan, bagian yang belum terlihat sebaiknya dibiarkan menjadi pertanyaan sampai ada sudut lain yang memperlihatkannya.",
+          "queries": [
+            "whale tail side view",
+            "whale diving slow motion",
+            "camera angle demonstration",
+            "paper model hands"
+          ]
+        },
+        {
+          "id": "rosa-whale-6",
+          "title": "Uji pasangan tanpa bocoran",
+          "script": "Kini kita bisa mengadakan tes kecil dengan dua orang. Orang pertama memilih satu foto dari katalog lalu menutup nomor pengenalnya pada salinan. Orang kedua menerima gambar itu bersama beberapa kandidat yang urutannya sudah diacak. Sisipkan beberapa kandidat dengan pola besar serupa supaya permainannya cukup menantang. Gunakan kertas dengan tiga kolom. Kolom pertama untuk ciri yang cocok, kolom kedua untuk ciri yang jelas berbeda, dan kolom ketiga untuk bagian yang sulit dinilai. Pada akhir pemeriksaan, tuliskan pilihan beserta dua alasan yang paling mudah diperiksa ulang. Kemudian buka nomor foto asli dan lihat hasilnya. Di putaran kedua, orang pertama boleh sengaja menyimpan pasangan yang benar di luar kumpulan kandidat. Apakah pemeriksa tetap memaksakan satu jawaban? Situasi seperti ini penting karena katalog bisa saja belum memuat individu yang sedang diamati. Satu gambar yang paling mirip di antara pilihan terbatas masih bisa berasal dari paus lain. Untuk menguji cara kerja kita, catat berapa kali pasangan yang tersedia berhasil ditemukan dan berapa kali kita keliru memasangkan foto saat jawabannya memang tidak tersedia. Dua jenis kesalahan itu bisa bergerak ke arah berbeda. Memilih setiap kandidat yang agak mirip mungkin membuat kita jarang melewatkan pasangan, tetapi juga menambah jumlah kecocokan yang keliru. Mari bawa hasil tes ini kembali ke tiga foto awal. Sebelum membuka nomor terakhir, tukar peran. Pemeriksa yang sekarang memilih gambar sering kali menemukan betapa mudahnya memberi petunjuk tanpa sengaja, misalnya selalu menaruh jawaban di tengah.",
+          "queries": [
+            "marine biologist laptop",
+            "whale research boat",
+            "photograph comparison",
+            "scientist taking notes"
+          ]
+        },
+        {
+          "id": "rosa-whale-7",
+          "title": "Dari foto menjadi catatan perjalanan",
+          "script": "Anggap foto pagi dan siang memperlihatkan pola yang sama di kedua sisi, termasuk satu takik dan dua bercak yang letaknya cocok. Foto dari kapal kedua hanya berisi bagian kecil ekor di balik buih. Laporan yang jujur bisa menyebut dua foto pertama sebagai dugaan kuat individu yang sama, sementara gambar ketiga belum dapat dicocokkan. Sekarang tambahkan waktu, lokasi, dan nama pengamat untuk setiap berkas. Jika identitas dikonfirmasi oleh pemeriksa katalog, perjumpaan pada waktu berbeda dapat dihubungkan menjadi riwayat pengamatan seekor paus. Dua lokasi memberi tahu kita di mana paus itu pernah terlihat. Garis lurus yang kita tarik di peta hanya penghubung antartitik. Pausnya bisa berbelok, berhenti mencari makan, atau mengikuti jalur lain selama tidak teramati. Hal serupa berlaku ketika sebuah lokasi tampak dipenuhi titik. Bisa jadi banyak paus datang ke sana, bisa pula lebih banyak kapal penelitian menghabiskan waktu di kawasan tersebut. Cari catatan tentang seberapa sering lokasi dikunjungi sebelum menafsirkan kepadatan titik. Dari tiga foto sederhana, pertanyaan kita akhirnya menjadi lebih tajam. Berapa individu yang bisa dibedakan dengan bukti yang tersedia, dan informasi apa yang masih kurang? Kalau suatu hari kamu melihat potret ekor paus di museum, mulailah dari lekukan tengah. Coba temukan satu ciri yang bisa kamu jelaskan cukup jelas sehingga orang lain dapat menunjukkannya kembali.",
+          "queries": [
+            "humpback whale ocean aerial",
+            "whale migration map",
+            "research vessel sea",
+            "humpback whale surfacing"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Satu Paus atau Tiga? Membaca Identitas dari Foto Ekor",
+          "thumb": "PAUS YANG SAMA?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
