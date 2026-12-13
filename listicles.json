@@ -2090,6 +2090,103 @@
         "https://www.energy.gov/eere/wind/how-do-wind-turbines-work",
         "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php"
       ]
+    },
+    {
+      "id": "rosa-file",
+      "title": "Foto Keluarga Sudah Dipindai, Kok Masih Susah Dicari?",
+      "music": "sains",
+      "sources": [
+        "https://www.archives.gov/preservation/family-archives/digitizing",
+        "https://www.archives.gov/preservation/family-archives/storing",
+        "https://www.archives.gov/preservation/family-archives/handling"
+      ],
+      "intro": "Kamu punya empat ribu foto di ponsel. Sekarang coba cari satu foto nenek di depan rumah lama dalam tiga puluh detik. Kalau yang muncul justru empat puluh tangkapan layar menu makan siang, kita punya pekerjaan kecil. Hari ini kita akan membangun arsip keluarga dari satu halaman album. Di akhir percobaan, orang lain harus bisa menemukan gambar yang kita maksud, membaca catatan di baliknya, dan membuka salinannya walaupun ponsel kita sedang mati. Mari mulai dengan satu halaman yang kelihatannya gampang.",
+      "items": [
+        {
+          "id": "rosa-file-1",
+          "title": "Satu halaman sebagai peta",
+          "script": "Di halaman ini ada tiga foto. Gambar pertama menunjukkan rumah, gambar kedua memperlihatkan orang membawa kursi, lalu ada potret keluarga besar di bawah pohon. Kalau tiap gambar langsung dipotret sendiri, kita memperoleh tiga berkas bagus. Tapi bagaimana besok kita tahu bahwa ketiganya pernah ditempatkan berdampingan? Ambil dulu satu gambar yang memperlihatkan seluruh halaman, termasuk tulisan di tepi dan ruang yang kosong. Beri halaman itu sebuah kode pendek. Misalnya album biru, halaman delapan. Selanjutnya beri posisi pada tiap gambar berdasarkan urutan baca yang kamu pilih. Kiri atas menjadi satu, kanan atas menjadi dua, dan gambar paling bawah menjadi tiga. Simpan aturan urutan ini dalam satu kalimat di catatan album. Kalau susunannya rumit, pakai keterangan posisi seperti tengah kiri. Kode cukup ditulis di catatan digital. Biarkan permukaan foto asli bersih dari tanda tambahan. Kini coba buka hanya gambar rumah. Lewat kode halaman, kamu bisa kembali melihat dua gambar di dekatnya. Kedekatan itu memberi bahan untuk bertanya kepada keluarga, meskipun belum membuktikan bahwa semua kejadian berlangsung pada hari yang sama. Ada alasan lain memulai dari halaman lengkap. Kalau kamu berhenti karena baterai habis, gambar pertama tadi membantu mengecek posisi mana yang sudah selesai dan mana yang terlewat saat kamu kembali.",
+          "queries": [
+            "family photo album",
+            "turning album pages",
+            "old photo collection",
+            "family scrapbook"
+          ]
+        },
+        {
+          "id": "rosa-file-2",
+          "title": "Pilih kamera atau pemindai",
+          "script": "Gambar rumah tadi ternyata menempel kuat di album. Di sebelahnya ada foto lepas yang diselipkan di antara halaman. Dua benda ini boleh diperlakukan berbeda. Untuk cetakan lepas yang rata dan kondisinya baik, cek dulu apakah seluruh tepinya muat di kaca pemindai. Kalau ada bagian menggantung keluar, tutup alat bisa menekan dan merusaknya. Pilih cara lain yang memberi cukup ruang. Untuk album berjilid, kita bisa memotret dari atas sambil menopang kedua sisi buku pada sudut bukaan yang nyaman bagi jilidnya. Biarkan foto yang melekat tetap di tempat. Di meja, singkirkan gelas minuman dan siapkan permukaan kerja yang bersih. Atur perangkat sebelum mengeluarkan koleksi supaya waktu memegang benda asli sesingkat mungkin. Ada mesin yang bisa menelan satu tumpuk kertas secara otomatis. Godaannya besar kalau kamu melihat dua kotak penuh kenangan menunggu giliran. Namun dokumen yang rapuh, terlipat atau berharga bisa tersangkut saat melewati mekanisme penarik. Kerjakan satu benda dulu dan lihat hasilnya. Jika album susah dibuka atau permukaan cetakan mulai terkelupas, hentikan penanganan dan minta bantuan petugas konservasi. Untuk halaman kita, kamera sudah cukup. Sekarang tantangannya membuat gambar persegi panjang itu tetap terlihat persegi panjang di layar, termasuk kedua sudut yang paling jauh dari tanganmu. Untuk menilai pilihan alat, catat juga waktu yang dibutuhkan sejak benda diletakkan hingga gambar berhasil dibuka. Cara yang paling cepat menyalin satu lembar bisa memakan waktu lebih lama kalau separuh hasilnya harus diulang. Hitung hanya gambar yang benar-benar lolos pemeriksaan ketika membandingkan dua alat.",
+          "queries": [
+            "flatbed scanner",
+            "photographing album",
+            "camera overhead",
+            "book cradle"
+          ]
+        },
+        {
+          "id": "rosa-file-3",
+          "title": "Tes tepi dan pantulan",
+          "script": "Perhatikan empat sisi halaman di layar kamera. Kalau sisi atas tampak jauh lebih pendek daripada sisi bawah, kemungkinan ponsel sedang miring terhadap halaman. Geser posisi kamera sehingga bidangnya sejajar dengan bagian yang ingin disalin. Aktifkan garis kisi jika tersedia. Pakai tepi cetakan sebagai acuan dan sisakan sedikit ruang di luar setiap sudut. Ruang tambahan bisa dipotong pada salinan kerja nanti. Selanjutnya cari pantulan. Pada foto mengilap, sebuah jendela terang kadang muncul tepat di wajah seseorang seperti stiker putih yang sangat percaya diri. Ubah posisi sumber cahaya atau pindahkan tempat kerja ke area dengan cahaya lebih merata. Coba dua hasil dengan posisi kamera yang sama. Bandingkan area yang paling gelap dan tulisan yang paling kecil. Apakah keduanya masih bisa dibaca? Perbesar sudut kiri dan kanan secara bergantian. Fokus yang tajam di tengah bisa membuat kita melewatkan sisi halaman yang sedikit terangkat. Kalau album melengkung mengikuti jilid, ambil gambar tambahan khusus untuk detail yang sulit terbaca dari atas. Jangan paksa jilidnya rata demi satu gambar. Untuk pemeriksaan terakhir, buka hasil foto melalui galeri. Tampilan pratinjau kecil bisa menyembunyikan goyangan tangan yang baru terlihat setelah gambar diperbesar. Setelah satu halaman lolos pemeriksaan, barulah kita memakai pengaturan itu untuk halaman berikutnya.",
+          "queries": [
+            "smartphone photography",
+            "photo glare",
+            "camera tripod",
+            "photograph closeup"
+          ]
+        },
+        {
+          "id": "rosa-file-4",
+          "title": "Pasangkan bagian depan dan belakang",
+          "script": "Foto lepas yang tadi terselip ternyata punya pesan di belakangnya. Ada nama panggilan, sebuah alamat lama, dan tulisan kecil yang sudah mulai samar. Begitu foto dibalik, kamera akan memberi nomor baru pada gambar berikutnya. Kalau urutan otomatis terganggu satu foto tambahan, pasangan depan dan belakang bisa tertukar. Coba pakai satu nama dasar untuk benda yang sama, kemudian tambahkan kata depan dan belakang pada akhir nama masing-masing berkas. Sebut saja album biru halaman delapan sisipan satu. Nama panjang ini cukup ditulis sekali lalu disalin. Sebelum menyimpan foto lepas kembali, buka kedua gambar berdampingan dan pastikan kode dasarnya sama. Bagaimana jika di belakang ada catatan yang memuat alamat pribadi? Simpan versi lengkap di arsip keluarga dengan akses terbatas. Untuk dibagikan lebih luas, siapkan salinan terpisah yang hanya menampilkan bagian yang disetujui keluarga. Ada juga detail yang mudah terlewat ketika mengetik ulang tulisan tangan. Misalnya huruf awal nama yang bisa terbaca sebagai dua huruf berbeda. Simpan gambar tulisan aslinya bersama hasil ketikan dan beri tanda pada bagian yang masih meragukan. Nanti saudara yang mengenal tulisan itu bisa membantu membaca tanpa harus membongkar kotak lagi. Kini satu benda memiliki lebih dari satu berkas. Saatnya memberi setiap berkas tempat yang mudah dipahami orang lain.",
+          "queries": [
+            "handwritten postcard",
+            "old family pictures",
+            "photo back handwriting",
+            "digital file folders"
+          ]
+        },
+        {
+          "id": "rosa-file-5",
+          "title": "Uji nama dengan pencarian",
+          "script": "Bayangkan kamu menerima sebuah folder bernama foto lama final paling final revisi dua. Mungkin pembuatnya tahu persis arti nama itu pada hari Selasa kemarin. Tahun depan situasinya bisa berbeda. Kita bisa mulai dengan satu folder untuk album biru, lalu satu folder untuk setiap halaman. Pakai angka dengan jumlah digit yang seragam. Jika ada seratus halaman, nomor delapan bisa ditulis nol nol delapan. Dengan begitu, saat nama diurutkan sebagai teks, halaman sembilan tetap berada sebelum halaman sepuluh. Di dalamnya, pertahankan kode posisi yang kita buat tadi. Untuk informasi yang lebih panjang, buat sebuah daftar sederhana dengan kolom kode, isi gambar, orang yang terlihat, dan keterangan tambahan. Masukkan istilah yang mungkin dipakai keluargamu ketika mencari. Rumah lama mungkin disebut rumah kebun oleh sepupumu. Dua istilah itu dapat tinggal di kolom keterangan yang sama. Sekarang tutup semua folder dan ketik rumah kebun di pencarian daftar. Hasilnya seharusnya mengarahkanmu ke kode foto yang tepat. Lakukan juga percobaan sebaliknya. Pilih satu berkas secara acak lalu cari kodenya di daftar. Kalau muncul dua baris untuk dua benda berbeda, perbaiki kodenya sebelum menambah halaman lain. Saat kedua arah pencarian bekerja, kita sudah punya cara menemukan gambar meskipun nama panggilan tempat berubah dari satu generasi ke generasi berikutnya.",
+          "queries": [
+            "laptop folders",
+            "computer file search",
+            "typing keyboard",
+            "family photos laptop"
+          ]
+        },
+        {
+          "id": "rosa-file-6",
+          "title": "Pisahkan master dari hasil edit",
+          "script": "Ada garis putih di pinggir foto rumah. Saat memperbesar gambar, kelihatan garis itu berasal dari lipatan pada cetakan. Kamu mungkin ingin langsung memotong pinggirnya, memperbaiki warna, dan menutup bagian yang rusak. Sebelum melakukannya, simpan hasil pemindaian atau pemotretan yang utuh sebagai master. Buat salinan kerja untuk setiap perubahan yang ingin dicoba. Misalnya satu versi untuk dicetak dan satu lagi untuk dibagikan lewat grup keluarga. Masukkan kata cetak atau bagikan pada namanya agar tujuan tiap salinan mudah dikenali. Apa gunanya menyimpan garis yang jelek tadi? Ternyata di sudut dekat lipatan ada ujung papan nama toko. Saat keluarga mencoba mengenali jalan pada gambar, potongan kecil itu bisa berguna. Jika versi yang sudah dipotong menjadi satu-satunya berkas, kamu perlu kembali mencari cetakan asli. Perubahan warna juga membawa keputusan pribadi. Foto yang menurutmu terlalu kuning mungkin tampak pas bagi orang yang ingat suasana ruangan saat itu. Catat penyesuaian besar yang dilakukan, terutama jika memakai alat yang mengisi bagian gambar yang hilang secara otomatis. Orang yang melihat hasil edit perlu tahu bagian mana yang berasal dari perkiraan perangkat lunak. Setelah semua versi beres, buka folder master dan cek lagi. Foto lengkap, termasuk sudut papan nama, harus masih ada di sana.",
+          "queries": [
+            "photo editing screen",
+            "image cropping",
+            "vintage photo restoration",
+            "digital photo comparison"
+          ]
+        },
+        {
+          "id": "rosa-file-7",
+          "title": "Simulasi ponsel hilang",
+          "script": "Sekarang masuk ke ujian terakhir. Anggap ponsel yang dipakai memotret tadi sedang dipinjam dan kamu tidak bisa membukanya. Dari perangkat lain yang memang punya izin, bisakah kamu mengambil satu gambar lengkap beserta catatan dan pasangan belakangnya? Arsip Nasional Amerika Serikat menyarankan pola tiga, dua, satu untuk salinan digital. Sediakan tiga salinan di dua jenis media, dengan satu salinan berada di lokasi lain. Sebagai contoh, satu koleksi ada di komputer, satu di penyimpanan eksternal, dan satu lagi di penyimpanan daring keluarga yang aksesnya dibatasi. Pastikan daftar keterangan ikut tersalin. Tiga salinan gambar tanpa daftar bisa membuat kita kembali ke permainan mencari jarum dalam tumpukan foto. Untuk menguji pemulihan, ambil satu folder dari cadangan ke lokasi kosong. Buka berkasnya, periksa apakah tulisan kecil tetap terbaca, lalu cocokkan jumlah gambar dengan daftar. Biarkan arsip utama tetap di tempatnya selama percobaan. Terakhir, beri seorang anggota keluarga yang berwenang satu tugas. Cari foto nenek di depan rumah lama. Amati kata yang dia pilih pertama kali dan bagian yang membuatnya berhenti. Kalau ternyata dia mengetik nama kampung, tambahkan nama kampung ke daftar. Itulah ukuran keberhasilan halaman pertama kita. Seseorang yang tidak ikut menyusun arsip bisa menemukan kenangan yang tepat tanpa harus menelepon pembuatnya.",
+          "queries": [
+            "external hard drive",
+            "file backup laptop",
+            "cloud storage computer",
+            "family looking photographs"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Foto Keluarga Sudah Dipindai, Kok Masih Susah Dicari?",
+          "thumb": "FOTO KELUARGA HILANG?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
