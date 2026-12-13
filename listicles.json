@@ -2478,6 +2478,201 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-geothermal",
+      "title": "Mengapa Pembangkit Panas Bumi Memompa Air Kembali ke Tanah?",
+      "music": "sains",
+      "sources": [
+        "https://www.energy.gov/eere/geothermal/geothermal-basics",
+        "https://www.energy.gov/eere/geothermal/geothermal-electricity-generation",
+        "https://www.energy.gov/eere/geothermal/geothermal-faqs"
+      ],
+      "intro": "Air panas sudah berhasil dibawa dari jauh di bawah tanah. Kenapa setelah bersusah payah mengangkatnya, pengelola pembangkit malah mengirim air itu kembali ke bawah? Dari luar, jaringan pipa di lapangan panas bumi memang tampak seperti labirin. Ada jalur yang membawa uap, ada yang mengalirkan air, dan pada beberapa pembangkit ada cairan kedua yang sama sekali terpisah. Mari baca jaringan itu seperti peta perjalanan. Pilih satu pipa, lihat apa yang masuk ke dalamnya, dan cari tahu apa yang benar-benar diambil saat fluida melewati setiap bagian mesin.",
+      "items": [
+        {
+          "id": "rosa-geothermal-1",
+          "title": "Tiga petunjuk di bawah kaki",
+          "script": "Pemandangan pertama yang sering muncul saat orang mendengar panas bumi adalah sumber air mengepul di pegunungan. Namun untuk membayangkan sebuah lapangan pembangkit, kita perlu melihat tiga hal dalam gambar potongan tanah. Yang pertama adalah batuan dengan suhu yang memadai untuk tujuan kita. Yang kedua adalah fluida yang dapat membawa energi panas, misalnya air. Yang ketiga adalah jalur yang memungkinkan fluida bergerak melewati batuan. Pada sistem hidrotermal alami, rekahan dan ruang yang saling terhubung dapat menyediakan jalur tersebut. Bayangkan dua balok batu yang sama panasnya. Balok pertama memiliki celah dari satu sisi sampai ke sisi lain. Balok kedua punya banyak kantong kecil yang tertutup sendiri. Meskipun gambar keduanya sama-sama memperlihatkan ruang kosong, kemampuan mengalirkan air bisa sangat berbeda. Dalam penjelasan geologi, kemampuan bahan meloloskan fluida disebut permeabilitas. Sekarang lihat gambar yang memperlihatkan kantong besar berwarna merah di bawah bukit. Warna itu sering dipakai untuk menyederhanakan daerah bersuhu tinggi. Membayangkannya sebagai kolam air mendidih di dalam gua raksasa bisa membuat kita keliru tentang cara alirannya. Air dapat berada dalam banyak rekahan sempit yang tersebar di batuan. Peneliti perlu mengetahui sifat batuan dan kondisi fluida di kedalaman sebelum memperkirakan kegunaan sebuah lokasi. Bahkan dua sumur di kawasan yang sama dapat bertemu jalur aliran berbeda. Saat membaca laporan survei, cari kedalaman tempat suhu diukur dan apakah ada hasil uji aliran. Kedua data itu membantu menilai arti angka suhu yang ditonjolkan pada judul berita.",
+          "queries": [
+            "geothermal landscape",
+            "volcanic mountain aerial",
+            "hot spring steam",
+            "geological rock fracture"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-2",
+          "title": "Kenali sumur dari arah panah",
+          "script": "Pada diagram lapangan panas bumi, cari dua garis panjang yang menembus permukaan. Ikuti arah anak panah pada masing-masing garis. Jika panahnya mengarah naik membawa fluida panas menuju fasilitas di permukaan, kamu menemukan sumur produksi. Jika panahnya mengarah turun mengembalikan fluida ke batuan bawah tanah, itu jalur injeksi. Warna pipa dalam gambar bisa berbeda tergantung ilustrator, jadi arah alirannya sering menjadi petunjuk lebih andal. Mengapa jalur kembali diperlukan? Setelah sebagian energi panas diambil di permukaan, air yang tersisa masih memiliki massa dan membawa bahan terlarut. Mengembalikan fluida ke bawah tanah dapat membantu menjaga jumlah fluida serta tekanan dalam sistem dan mengurangi kebutuhan membuang air ke permukaan. Lokasi sumur kembali juga berpengaruh. Bayangkan air yang lebih dingin menemukan jalan yang sangat cepat menuju sumur produksi. Waktu untuk menyerap panas dari batuan menjadi lebih pendek. Pengelolaan lapangan perlu mempertimbangkan hubungan antarrekahan, suhu, dan laju aliran yang terukur. Gambar dengan dua sumur dan satu panah melengkung merupakan cara mudah menunjukkan prinsipnya. Di bawah tanah sebenarnya ada banyak kemungkinan lintasan. Kalau kamu melihat pipa berbelok mengitari lereng di foto, kamu juga belum tahu jalur mana yang membawa air kembali. Untuk itu kita perlu menemukan komponen yang berada sebelum dan sesudah pipa pada diagram proses.",
+          "queries": [
+            "geothermal pipelines",
+            "geothermal wellhead",
+            "power plant aerial",
+            "industrial pipe network"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-3",
+          "title": "Ketika uap datang langsung",
+          "script": "Mari mulai dengan rancangan yang jalurnya paling mudah diikuti. Di beberapa tempat, fluida dari sumber bawah tanah sudah tersedia terutama dalam bentuk uap. Pada pembangkit uap kering, uap dari sumber dimanfaatkan untuk menggerakkan turbin. Bayangkan deretan sudu yang menempel pada bagian mesin yang dapat berputar. Saat uap melewati susunan sudu dan mengembang, sebagian energinya berpindah menjadi kerja mekanis yang memutar poros. Poros itu terhubung dengan generator yang menghasilkan energi listrik. Supaya gambarnya mudah dibaca, tutup dulu separuh diagram di sisi setelah turbin. Ikuti saja jalur dari sumur ke pintu masuk turbin. Di mana uap yang menggerakkan mesin terbentuk? Pada rancangan ini jawabannya ada di sumber bawah tanah. Sekarang buka bagian gambar yang tadi tertutup. Kamu bisa menemukan peralatan yang membantu mengubah uap bekas menjadi air cair lagi melalui pelepasan panas. Air hasil pengembunan dapat dialirkan ke bagian berikutnya dalam sistem pengelolaan air. Kalau kamu pernah melihat awan putih mengepul dari area pembangkit, jangan langsung menyamakannya dengan seluruh uap yang keluar dari turbin. Foto dari luar bisa memperlihatkan bagian sistem pendinginan. Untuk menentukan jalur sebenarnya, kita perlu melihat sambungan di diagram. Pertanyaan berikutnya muncul ketika sumur justru membawa air yang sangat panas dalam keadaan cair. Bagaimana turbin mendapatkan uapnya?",
+          "queries": [
+            "geothermal steam field",
+            "steam turbines",
+            "power station generator",
+            "steam pipes"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-4",
+          "title": "Air panas berubah saat tekanan turun",
+          "script": "Bayangkan mengikuti satu bagian air pada perjalanan naik dari kedalaman. Di bawah tanah tekanannya bisa cukup tinggi untuk mempertahankan air sebagai cairan pada suhu yang di permukaan biasa sudah membuatnya mendidih. Hubungan antara titik didih dan tekanan inilah yang dimanfaatkan pada pembangkit jenis flash. Ketika air panas memasuki bagian bertekanan lebih rendah, sebagian air berubah cepat menjadi uap. Energi untuk perubahan itu berasal dari energi yang sudah dibawa air panas. Dalam satu bejana pemisah, kita sekarang memiliki dua jalur keluar. Jalur pertama membawa uap untuk memutar turbin. Jalur kedua membawa cairan yang masih tersisa. Pada beberapa rancangan, cairan tersebut dapat melewati tahap dengan tekanan yang lebih rendah lagi untuk menghasilkan tambahan uap. Di gambar teknik, cari apakah ada dua bejana yang tersusun berurutan dan bagaimana keluaran masing-masing terhubung. Jalur cairan yang diteruskan ke bejana kedua sering membantu menjelaskan mengapa satu sumur dapat memasok lebih dari satu tahap pemisahan. Cara mudah mengingat desain ini adalah menempelkan satu pertanyaan di atas gambar pemisah. Apa yang berubah di sini hingga sebagian air menjadi uap? Jawabannya adalah kondisi tekanan. Kita bisa mempelajari peristiwa itu cukup dari diagram dan data operasi yang tersedia. Pada rancangan berikutnya, fluida dari bawah tanah bahkan bisa menyelesaikan perjalanannya di permukaan tanpa pernah masuk ke turbin.",
+          "queries": [
+            "geothermal separator",
+            "steam industrial plant",
+            "geothermal power station",
+            "industrial process tanks"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-5",
+          "title": "Dua cairan yang bertukar panas",
+          "script": "Ambil dua pensil warna dan gambar dua lintasan terpisah. Garis pertama berangkat dari sumur produksi, melewati sebuah kotak, lalu kembali ke sumur injeksi. Garis kedua membentuk putaran yang melewati kotak yang sama, turbin, bagian pendinginan, dan pompa sebelum kembali ke kotak tadi. Kotak itu mewakili penukar panas. Di dalamnya, panas berpindah melalui dinding pemisah sementara aliran pada kedua sisi dijaga terpisah. Pada pembangkit siklus biner, fluida kedua dipilih agar bisa menguap pada kondisi yang sesuai dengan panas yang tersedia dari sumber. Uap fluida kedua itulah yang menggerakkan turbin. Setelah melewati turbin, fluida kerja didinginkan hingga kembali menjadi cairan dan dapat diedarkan lagi. Coba telusuri diagram dengan ujung pensil pertama. Jika kamu sampai ke turbin lewat jalur air dari sumur, cek apakah tadi kamu tanpa sengaja menyeberang di kotak penukar panas. Kesalahan kecil itu mudah terjadi karena dua garis pada gambar sering diletakkan sangat berdekatan. Keuntungan rancangan ini adalah kemampuan memanfaatkan sebagian sumber yang suhunya lebih rendah daripada yang biasa dibutuhkan pada sistem uap tertentu. Sekarang kita punya tiga jawaban berbeda untuk pertanyaan tentang asal uap. Ia bisa datang dari bawah tanah, muncul saat tekanan air turun, atau terbentuk dari fluida kedua yang menerima panas lewat dinding.",
+          "queries": [
+            "heat exchanger plant",
+            "geothermal binary plant",
+            "industrial pipes closeup",
+            "turbine generator"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-6",
+          "title": "Saat pengguna hanya perlu hangat",
+          "script": "Di sebuah rumah kaca, tujuan pengelola mungkin sesederhana menjaga tanaman tetap berada dalam rentang suhu yang sesuai ketika udara di luar dingin. Jika ada sumber panas yang cocok di dekat lokasi, energi itu bisa dimanfaatkan secara langsung untuk pemanasan. Pada salah satu rancangan, air panas dari sumber mengalir ke penukar panas. Air pada jalur terpisah kemudian membawa panas ke pipa yang tersebar di dalam rumah kaca. Bandingkan dengan dua garis yang kita gambar untuk pembangkit biner. Keduanya bisa memiliki penukar panas, tetapi tujuan jalur kedua berbeda. Di rumah kaca ini jalur kedua berakhir pada sistem yang menghangatkan ruang. Pertanyaan yang menentukan adalah bentuk energi apa yang dibutuhkan pengguna pada akhirnya. Pada skala lebih luas, jaringan pemanas kawasan bisa membawa panas ke sejumlah gedung melalui pipa. Jarak antargedung, kebutuhan pada musim berbeda dan kehilangan panas sepanjang perjalanan perlu dipertimbangkan dalam rancangan tersebut. Ada pula pompa kalor yang memanfaatkan suhu tanah dangkal yang relatif stabil untuk membantu menghangatkan atau mendinginkan bangunan. Perangkat itu menggunakan energi untuk memindahkan panas. Jadi saat melihat kata geotermal dalam deskripsi sebuah rumah, cari tahu apakah pemiliknya memakai jaringan air panas, pompa kalor, atau listrik dari sebuah pembangkit. Ketiganya berhubungan dengan panas Bumi melalui jalur yang berbeda.",
+          "queries": [
+            "geothermal greenhouse",
+            "greenhouse heating pipes",
+            "district heating pipeline",
+            "heated greenhouse winter"
+          ]
+        },
+        {
+          "id": "rosa-geothermal-7",
+          "title": "Cara membaca berita proyek baru",
+          "script": "Misalkan sebuah berita menyebut sumber panas baru ditemukan di dekat kota. Dalam gambar ada air mengepul, deretan pipa, dan seorang insinyur memegang peta. Sebelum membayangkan semua lampu kota langsung menyala, periksa tiga keterangan dalam berita itu. Pertama, proyeknya sudah mencapai tahap apa? Pengukuran awal di permukaan, hasil pengujian sumur, dan produksi listrik yang sudah dicatat memberi tingkat informasi berbeda. Kedua, cari tujuan pemanfaatannya. Bila artikel membahas jaringan pemanas gedung, angka kapasitas panas perlu dibaca sesuai fungsinya. Jika yang dibahas pembangkit listrik, lihat apakah angka yang diumumkan merupakan perkiraan potensi atau keluaran yang sudah diukur. Ketiga, cari bagaimana air dikelola setelah panasnya digunakan. Diagram yang memperlihatkan sumur injeksi memberi kesempatan untuk mengikuti perjalanan fluida lebih lengkap. Sekarang kembali ke pertanyaan kita tentang air yang dipompa turun. Dalam satu putaran perjalanan, yang ingin diambil adalah sebagian energi panas yang dibawanya. Air yang sudah melewati mesin masih bisa berperan dalam menjaga kondisi sumber di bawah tanah. Jika kamu hanya sempat melihat satu potongan diagram, cari tempat turbin berada dan telusuri jalur masuknya ke belakang. Begitu menemukan asal uapnya, kamu sudah bisa membedakan beberapa rancangan yang dari foto udara terlihat hampir sama. Pipa yang tadi tampak seperti labirin sekarang punya arah dan fungsi yang bisa diikuti.",
+          "queries": [
+            "geothermal power plant aerial",
+            "technical drawings engineer",
+            "energy grid mountains",
+            "geothermal landscape sunset"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Mengapa Pembangkit Panas Bumi Memompa Air Kembali ke Tanah?",
+          "thumb": "AIRNYA KEMBALI KE MANA?",
+          "shape": "plain"
+        }
+      ]
+    },
+    {
+      "id": "rosa-infrared",
+      "title": "Kalau Inframerah Tak Terlihat, Dari Mana Warna Foto Webb?",
+      "music": "space",
+      "sources": [
+        "https://science.nasa.gov/ems/07_infraredwaves/",
+        "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-are-webbs-full-color-images-made/",
+        "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-stay-cold/",
+        "https://science.nasa.gov/mission/webb/faqs-full/"
+      ],
+      "intro": "Teleskop James Webb menangkap cahaya yang sebagian besar tidak bisa dilihat mata kita. Lalu kenapa gambarnya punya warna merah, biru, bahkan keemasan yang begitu jelas? Kalau dua tim mengolah data yang sama, mungkinkah hasilnya berbeda warna dan tetap berguna secara ilmiah? Kita akan menyusun satu foto ruang angkasa imajiner dari tiga lembar gambar abu-abu. Di sepanjang jalan, kita juga akan mencari alasan sebuah teleskop membutuhkan pelindung sebesar lapangan tenis dan mengapa bintang terang dalam fotonya punya ujung runcing seperti hiasan pesta.",
+      "items": [
+        {
+          "id": "rosa-infrared-1",
+          "title": "Apa yang terjadi sesudah merah",
+          "script": "Kalau seberkas cahaya putih dilewatkan melalui prisma dalam kondisi yang sesuai, kita bisa melihat rentang warna dari ungu sampai merah. Bayangkan deretan itu diteruskan melewati ujung merah. Di sana ada radiasi elektromagnetik dengan panjang gelombang lebih besar yang disebut inframerah. Mata manusia tidak memberikan pengalaman warna untuk sebagian besar wilayah ini, tetapi detektor yang sesuai bisa meresponsnya. Salah satu cara memahami keterbatasan mata adalah membayangkan sebuah radio. Ketika penerima hanya bisa disetel pada rentang tertentu, sebuah siaran di luar rentang itu tetap dapat membawa informasi walaupun kita tidak mendengarnya. Perbandingan ini sekadar membantu membayangkan rentang penerimaan. Teleskop mengukur cahaya yang tiba dari arah tertentu di langit. Alat di dalamnya dirancang untuk bekerja pada bagian spektrum yang dipilih sesuai pertanyaan penelitian. Pada sebuah artikel tentang Webb, kamu mungkin melihat angka panjang gelombang dalam mikrometer. Satu mikrometer sama dengan sepersejuta meter. Saat membandingkan dua angka dalam satuan yang sama, nilai yang lebih besar menunjukkan panjang gelombang yang lebih panjang. Ingat hubungan itu karena kita akan memakainya saat memilih warna layar. Sekarang kita sudah punya penggaris yang panjangnya melampaui pelangi. Pertanyaan berikutnya adalah apa yang bisa ditemukan di sana sampai para ilmuwan bersedia mengirim teleskop besar jauh dari Bumi.",
+          "queries": [
+            "visible light spectrum",
+            "glass prism rainbow",
+            "infrared astronomy",
+            "space telescope mirror"
+          ]
+        },
+        {
+          "id": "rosa-infrared-2",
+          "title": "Apa yang tersembunyi di balik debu",
+          "script": "Bayangkan melihat sebuah daerah pembentukan bintang di dua foto. Di gambar pertama terlihat pita hitam lebar di antara bagian yang bercahaya. Pada gambar kedua muncul banyak titik terang tepat di lokasi pita itu. Apakah bintang-bintang baru lahir di antara dua pemotretan? Ada kemungkinan lain yang perlu diperiksa lebih dulu. Butiran debu di ruang angkasa dapat menyerap dan menghamburkan cahaya. Besarnya pengaruh bergantung pada sifat butiran dan panjang gelombang cahaya yang melaluinya. Dalam kondisi tertentu, cahaya inframerah dapat melewati sebagian daerah berdebu dengan lebih mudah dibanding cahaya tampak. Karena itu benda di balik debu bisa muncul lebih jelas dalam pengamatan inframerah. Sebagian debu juga memancarkan radiasi inframerah sendiri sehingga struktur debunya dapat dipelajari pada rentang yang sesuai. Kini dua hal bisa muncul dalam satu kawasan, yaitu sumber cahaya yang semula tersembunyi dan bahan yang menghalanginya. Untuk membandingkan dua foto, cari pola beberapa bintang yang terlihat di keduanya. Periksa apakah orientasi dan perbesarannya sama sebelum menunjuk lokasi yang berubah. Kalau gambar kedua memperlihatkan wilayah yang jauh lebih kecil, sebuah bintang yang tampak baru mungkin berada di luar potongan pertama. Setelah kedua bingkai cocok, baca jenis instrumen serta rentang cahaya yang digunakan. Informasi tersebut membantu membedakan perubahan pada objek dari perubahan cara kita melihatnya.",
+          "queries": [
+            "space dust nebula",
+            "star formation cloud",
+            "infrared nebula",
+            "young stars"
+          ]
+        },
+        {
+          "id": "rosa-infrared-3",
+          "title": "Mengapa teleskop perlu berteduh",
+          "script": "Ada masalah ketika membuat alat untuk menerima radiasi inframerah yang lemah. Benda yang hangat di dekat detektor juga memancarkan radiasi. Ini termasuk bagian teleskop sendiri. Bayangkan mencoba mendengar orang berbisik di ujung ruangan sambil berdiri di samping kipas yang berisik. Kita bisa meminta orang itu bicara lebih keras, tetapi galaksi jauh tentu tidak menerima permintaan semacam itu. Pilihan yang tersisa adalah mengurangi gangguan di sekitar penerima. Pada Webb, pelindung besar berlapis membantu menjaga bagian optik dan instrumen tetap dingin dengan membatasi panas dari arah Matahari, Bumi, dan Bulan. Dalam ilustrasi, perhatikan sisi yang memuat panel surya dan sisi yang memuat cermin utama. Kedua sisi tersebut punya kebutuhan suhu berbeda. Pelindung memiliki lima lapisan tipis yang dipisahkan ruang. Rancangannya membantu panas keluar ke ruang angkasa sebelum mencapai sisi terdingin. Untuk instrumen inframerah menengah bernama MIRI, ada pula pendingin khusus agar alat dapat beroperasi pada suhu yang lebih rendah lagi. Jika melihat animasi Webb bergerak, perhatikan posisi pelindung terhadap sumber panas. Cara mengarahkan seluruh wahana ikut memengaruhi bagian langit yang bisa diamati pada waktu tertentu. Setelah gangguan panas ditekan, apa sebenarnya yang dicatat detektor ketika teleskop diarahkan ke suatu nebula? Kita akan mulai dengan satu gambar yang hanya punya tingkat terang dan gelap.",
+          "queries": [
+            "James Webb sunshield",
+            "space telescope animation",
+            "satellite thermal shield",
+            "telescope instrument"
+          ]
+        },
+        {
+          "id": "rosa-infrared-4",
+          "title": "Satu filter satu peta terang",
+          "script": "Siapkan tiga lembar kertas berkotak dengan jumlah baris dan kolom yang sama. Anggap masing-masing kotak menunjuk satu bagian kecil langit. Pada lembar pertama, arsir sebuah lingkaran besar di tengah. Di lembar kedua, arsir hanya bagian tepi lingkaran. Di lembar ketiga, beri beberapa titik kuat di sisi kirinya. Untuk latihan ini, semakin tebal arsiran berarti semakin tinggi sinyal yang kita catat. Tiga lembar itu mewakili pengamatan pada tiga rentang panjang gelombang. Sebuah filter membantu memilih bagian cahaya yang mencapai detektor. Setiap hasil pengukuran bisa ditampilkan sebagai tingkat kecerahan, sehingga kita dapat melihat lokasi sinyal kuat dan lemah tanpa memberi warna pada gambar. Dalam data teleskop sungguhan ada langkah pengolahan untuk memperhitungkan respons alat, gangguan dan posisi gambar. Pada latihan kertas, kita meniru satu bagian pentingnya dengan memastikan kotak yang sama pada setiap lembar mengacu pada lokasi langit yang sama. Geser satu lembar sejauh dua kotak. Tepi lingkaran kini meleset dari pusatnya. Jika langsung diberi warna, geseran itu akan terlihat seperti lapisan berwarna yang sebenarnya berasal dari kesalahan penyelarasan. Kembalikan garis kisi ke posisi semula. Sekarang pilih satu kotak di tepi lingkaran yang mendapat arsiran dari dua lembar. Di layar berwarna, kotak itu akan memberikan hasil yang berbeda dari kotak yang hanya berisi satu sinyal.",
+          "queries": [
+            "telescope camera filter",
+            "monochrome stars",
+            "astronomy data computer",
+            "space image processing"
+          ]
+        },
+        {
+          "id": "rosa-infrared-5",
+          "title": "Meracik warna tanpa mengubah letak bintang",
+          "script": "Pada layar, cahaya merah, hijau, dan biru dapat digabungkan dengan intensitas berbeda untuk menghasilkan banyak warna yang kita lihat. Misalkan lembar pertama tadi mewakili panjang gelombang terpendek di antara ketiganya. Kita tampilkan lembar pertama sebagai biru, lembar kedua sebagai hijau, dan lembar ketiga yang panjang gelombangnya terbesar sebagai merah. Lihat bagian yang mendapat sinyal kuat dari lembar pertama dan kedua, tetapi hampir kosong di lembar ketiga. Gabungan cahaya biru dan hijau akan tampak mendekati sian. Jika ketiga saluran sama kuat dan cukup terang, hasilnya bisa mendekati putih. Ini pencampuran cahaya pada layar. Kalau kamu mencoba mencampur tiga cat di atas kertas, perilakunya akan berbeda. Sekarang bayangkan kita menukar penugasan merah dan biru pada layar. Titik yang sebelumnya merah berubah menjadi biru meskipun lokasinya tetap sama. Keterangan pemetaan warna menjadi sangat penting agar pembaca dapat menelusuri sinyal asalnya. Dalam banyak gambar Webb, urutan panjang gelombang dipertahankan dengan memberi warna relatif lebih merah pada gelombang yang lebih panjang. Ada juga gambar gabungan yang memakai lebih dari tiga filter. Beberapa rentang dapat diberi warna antara atau digabung dalam penyajian akhir. Sebelum menyimpulkan bahwa satu awan lebih panas hanya karena warnanya merah, cari tahu dahulu rentang apa yang sebenarnya ditampilkan dengan merah pada gambar tersebut. Simpan legenda warna bersama gambar ketika membuat presentasi. Tanpa legenda itu, temanmu hanya akan melihat hasil akhirnya dan kehilangan hubungan dengan masing-masing pengamatan.",
+          "queries": [
+            "rgb color mixing",
+            "digital image layers",
+            "colorful nebula",
+            "computer photo editing"
+          ]
+        },
+        {
+          "id": "rosa-infrared-6",
+          "title": "Bintang dengan delapan ujung",
+          "script": "Perbesar sebuah bintang yang terang dalam gambar Webb. Ada garis panjang yang memancar dari pusatnya, sering disertai sepasang garis lebih pendek. Kalau setiap garis itu adalah semburan dari bintang, mengapa banyak bintang dalam satu foto memiliki garis yang arahnya begitu seragam? Petunjuknya justru muncul saat kita melihat foto teleskop. Cahaya yang memasuki alat mengalami difraksi, yaitu perilaku gelombang yang berkaitan dengan bentuk bukaan dan penghalang pada jalurnya. Susunan cermin utama Webb yang tersusun dari segmen heksagonal serta penyangga cermin sekunder ikut membentuk pola khas pada sumber terang yang tampak seperti titik. Dalam banyak gambar, kamu bisa mengenali enam garis kuat dan dua garis tambahan yang lebih pendek. Pilih beberapa bintang berjauhan di seluruh bingkai. Bandingkan arah garis masing-masing dengan menggunakan ujung kertas sebagai penggaris di depan layar. Lalu cari galaksi yang tampak sebagai bercak melebar. Cahaya dari area yang luas dapat menghasilkan penampilan berbeda dari cahaya sumber titik yang sangat terang. Jangan memakai jumlah garis saja sebagai penentu jenis setiap benda. Kecerahan sumber dan cara gambar ditampilkan turut memengaruhi bagian pola yang terlihat. Namun ketika garis serupa muncul berkali-kali dengan arah yang sama, kita mendapat alasan kuat untuk melihat karakteristik alat terlebih dahulu sebelum menafsirkan garis tersebut sebagai struktur asli di sekitar bintang.",
+          "queries": [
+            "Webb diffraction spikes",
+            "bright star telescope",
+            "hexagonal mirror telescope",
+            "star field night"
+          ]
+        },
+        {
+          "id": "rosa-infrared-7",
+          "title": "Cara membaca foto baru dari Webb",
+          "script": "Misalkan sebuah gambar baru muncul di beranda dengan tulisan bahwa Webb menemukan cincin biru misterius. Sebelum meneruskan kabar itu, cari halaman gambar dari lembaga yang merilisnya. Mulai dengan mencocokkan nama objek dan bagian langit yang dipotret. Kadang sebuah unggahan hanya menampilkan potongan kecil dari mozaik yang jauh lebih luas. Cari keterangan tentang filter dan warna. Jika halaman tersebut menyediakan gambar untuk masing-masing filter, pilih dua yang paling berjauhan panjang gelombangnya lalu cari posisi cincin pada keduanya. Apakah cincin terlihat jelas di satu gambar dan hampir hilang di gambar lain? Catat perbedaan itu sebagai hasil pengamatan. Untuk mencari penyebabnya, lanjutkan ke uraian tim peneliti. Mereka mungkin menggunakan pengamatan tambahan yang memisahkan cahaya dalam rentang panjang gelombang lebih rinci untuk mempelajari bahan penyusunnya. Perhatikan juga apakah gambar dilabeli sebagai ilustrasi seniman, hasil simulasi, atau pengamatan teleskop. Ketiganya bisa tampil sangat meyakinkan di layar kecil. Kembali ke tiga lembar kertas kita. Setiap lembar menyimpan letak dan kekuatan sinyal. Warna memberi cara melihat hubungan ketiganya dalam sekali pandang. Dua gambar dengan pilihan warna berbeda bisa berguna untuk menonjolkan dua struktur berbeda selama kita tahu bagaimana membacanya. Sekarang ketika melihat warna keemasan yang indah, kamu punya pertanyaan yang jauh lebih menarik. Cahaya dari rentang mana yang membuat bagian itu menonjol?",
+          "queries": [
+            "space observatory computer",
+            "deep field galaxies",
+            "nebula zoom",
+            "astronomy research"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Kalau Inframerah Tak Terlihat, Dari Mana Warna Foto Webb?",
+          "thumb": "SIAPA MEWARNAI ANGKASA?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
