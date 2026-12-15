@@ -2966,6 +2966,62 @@
       "sources": [
         "https://science.nasa.gov/mercury/facts/"
       ]
+    },
+    {
+      "id": "rosa-compass",
+      "hook": "Dua panah utara di satu peta, mana yang diikuti jarum kompas?",
+      "script": "Coba lihat legenda peta yang mencantumkan utara sejati dan utara magnetik. Utara sejati mengarah ke Kutub Utara geografis. Jarum kompas yang bebas bergerak mengikuti arah medan magnet setempat. [[Sudut antara kedua arah itu disebut deklinasi magnetik.]] Kalau tertulis lima derajat timur, bayangkan panah magnetik sedikit ke kanan dari panah utara sejati saat peta menghadap utara di bagian atas. Angka ini bisa berubah menurut lokasi dan waktu. Jadi saat membandingkan dua peta lama, cek dulu tahun dan wilayah yang tercetak di dekat diagramnya.",
+      "queries": [
+        "map compass",
+        "magnetic compass needle",
+        "map north arrow",
+        "magnetic declination diagram"
+      ],
+      "segments": [
+        [
+          "map compass"
+        ],
+        [
+          "magnetic compass needle"
+        ],
+        [
+          "map north arrow"
+        ],
+        [
+          "magnetic declination diagram"
+        ]
+      ],
+      "sources": [
+        "https://www.ncei.noaa.gov/products/magnetic-declination"
+      ]
+    },
+    {
+      "id": "rosa-pixels",
+      "hook": "Foto selebar seribu dua ratus piksel bisa dicetak dua kali lebih lebar. Detailnya ikut bertambah?",
+      "script": "Bayangkan kamu mencetak foto itu selebar empat inci. Setiap inci mendapat tiga ratus piksel. Sekarang lebarkan cetakannya menjadi delapan inci tanpa menambah jumlah piksel. Setiap inci tinggal mendapat seratus lima puluh piksel. [[Foto yang sama harus mengisi ruang dua kali lebih lebar.]] Dari dekat, tepi huruf kecil bisa terlihat kurang halus. Sebelum mencetak poster, buka informasi gambar dan cari ukuran lebarnya dalam piksel. Bagi dengan lebar cetak dalam inci. Begitulah cara memperkirakan kerapatan piksel pada ukuran yang kamu pilih.",
+      "queries": [
+        "photo print ruler",
+        "photo pixels macro",
+        "printed photo detail",
+        "photo print dimensions"
+      ],
+      "segments": [
+        [
+          "photo print ruler"
+        ],
+        [
+          "photo pixels macro"
+        ],
+        [
+          "printed photo detail"
+        ],
+        [
+          "photo print dimensions"
+        ]
+      ],
+      "sources": [
+        "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html"
+      ]
     }
   ]
 }
