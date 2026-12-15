@@ -2246,6 +2246,12 @@ def main(argv: list[str] | None = None) -> int:
             print(f"REEL_URL={existing_any.get('reel_url') or ''}", flush=True)
             print(f"POSTED_AT={existing_any.get('timestamp') or ''}", flush=True)
             _print_platform_results(existing_any)
+            if not successful_facebook_post(existing_any):
+                # Jangan terlihat hijau: slot ini Facebook-nya gagal (mis. token
+                # mati). Catch-up berikutnya tetap tidak posting dobel, tapi
+                # run harus merah supaya watchdog/email menangkapnya.
+                print("PLATFORM_PARTIAL=1", flush=True)
+                return 1
             return 0
         theme = pick_theme(args.theme)
         log("INFO", f"Starting post_one; already posted={len(posted_ids(records))} theme={theme} slot={slot}")

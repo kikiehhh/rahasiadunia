@@ -233,6 +233,17 @@ def _ffprobe_duration_sec(video: Path) -> float | None:
         return None
 
 
+CHUNK_SIZE = 10 * 1024 * 1024  # TikTok: chunk 5-64MB; single chunk only for small files
+
+
+def chunk_plan(size: int) -> tuple[int, int]:
+    """(chunk_size, total_chunk_count) valid for TikTok FILE_UPLOAD init."""
+    if size <= CHUNK_SIZE:
+        return size, 1
+    count = -(-size // CHUNK_SIZE)
+    return CHUNK_SIZE, count
+
+
 def init_direct_post(
     access: str,
     work: Path,
@@ -259,8 +270,8 @@ def init_direct_post(
         "source_info": {
             "source": "FILE_UPLOAD",
             "video_size": size,
-            "chunk_size": size,
-            "total_chunk_count": 1,
+            "chunk_size": chunk_plan(size)[0],
+            "total_chunk_count": chunk_plan(size)[1],
         },
     }
     init_file = work / "init.json"
@@ -282,18 +293,30 @@ def init_direct_post(
 
 
 def upload_file(upload_url: str, video: Path) -> subprocess.CompletedProcess:
+    """PUT the file in the same chunks declared at init (Content-Range each)."""
     size = video.stat().st_size
-    last = max(size - 1, 0)
-    return subprocess.run(
-        [
-            "curl", "-sS", "-A", UA, "-X", "PUT", upload_url,
-            "-H", "Content-Type: video/mp4",
-            "-H", f"Content-Length: {size}",
-            "-H", f"Content-Range: bytes 0-{last}/{size}",
-            "--data-binary", f"@{video}",
-        ],
-        capture_output=True, text=True, timeout=600,
-    )
+    chunk_size, count = chunk_plan(size)
+    result = None
+    with video.open("rb") as fh:
+        for index in range(count):
+            data = fh.read(chunk_size)
+            if not data:
+                break
+            start = index * chunk_size
+            end = start + len(data) - 1
+            result = subprocess.run(
+                [
+                    "curl", "-sS", "-A", UA, "-X", "PUT", upload_url,
+                    "-H", "Content-Type: video/mp4",
+                    "-H", f"Content-Length: {len(data)}",
+                    "-H", f"Content-Range: bytes {start}-{end}/{size}",
+                    "--data-binary", "@-",
+                ],
+                input=data, capture_output=True, timeout=600,
+            )
+            if result.returncode != 0:
+                return result
+    return result
 
 
 def fetch_status(access: str, work: Path, publish_id: str) -> dict:
