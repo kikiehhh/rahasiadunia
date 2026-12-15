@@ -3157,6 +3157,107 @@
           "shape": "plain"
         }
       ]
+    },
+    {
+      "id": "rosa-barcode",
+      "title": "Kalau Kode Batangnya Sama, Kenapa Harga Kopi Berbeda?",
+      "music": "sains",
+      "sources": [
+        "https://support.gs1.org/support/solutions/articles/43000734158-are-the-description-and-price-of-the-item-included-in-the-barcode-",
+        "https://support.gs1.org/support/solutions/articles/43000734095-how-do-gs1-gtins-and-barcodes-work-",
+        "https://support.gs1.org/support/solutions/articles/43000734137-what-is-the-gs1-barcode-commonly-used-for-trade-item-identification-",
+        "https://support.gs1.org/support/solutions/articles/43000734188",
+        "https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes-",
+        "https://www.gs1.org/1/docs/GS1_GTIN_Allocation_Rules_Print_Version.pdf#page=16",
+        "https://support.gs1.org/support/solutions/articles/43000734396-what-is-a-variable-measure-trade-item-"
+      ],
+      "intro": "Dua bungkus kopi yang sama, dua toko berbeda. Angka di bawah garis hitamnya persis sama, tetapi harga di struk selisih empat ribu rupiah. Kalau harga memang tertulis di garis itu, bagaimana mungkin kedua kasir sama-sama benar? Ambil satu kemasan yang masih ada di dapur. Kalau kebetulan struk belanjanya masih terselip di tas, keluarkan juga. Kita akan mengikuti perjalanan satu bungkus kopi dari rak sampai ke layar kasir. Di ujung perjalanan ini, kamu bisa membedakan kapan perlu memeriksa kemasan, kapan harus membaca syarat promo, dan kapan sebaiknya meminta petugas mengecek data toko.",
+      "items": [
+        {
+          "id": "rosa-barcode-1",
+          "title": "Garis yang bisa dibaca mesin",
+          "script": "Balik bungkus kopi tadi. Cari deretan garis tegak yang tebalnya berbeda-beda dengan sederet angka di bawahnya. Untuk contoh kita, pilih kemasan dengan tiga belas angka. Kalau kamu melihat satu angka agak menjorok ke kiri dan dua kelompok berisi enam angka, hitung semuanya. Angka yang berdiri sendirian itu ikut masuk hitungan. Bentuk yang sering kita jumpai di rak seperti ini disebut EAN tiga belas. Coba perhatikan bagian putih yang menyela garis hitam. Lebarnya juga bervariasi. Mesin membaca pola bagian terang dan gelap beserta lebarnya. Jadi menghitung jumlah garis hitam saja tidak akan membantu kita menebak angkanya. Sekarang tutupi deretan angka di bawah dengan jari tanpa menutup garisnya. Kamu masih bisa melihat pola yang dibaca mesin. Geser jari ke atas sampai garisnya tertutup. Sekarang tinggal bagian yang bisa kita baca dengan mata. Dua cara tersebut menyampaikan nomor yang sama. Itu sebabnya ketika pemindai kesulitan membaca kemasan, kamu mungkin melihat petugas mengetik angka satu per satu. Ada baiknya menyimpan bagian kemasan ini tetap utuh kalau kamu hendak melaporkan masalah barang ke toko. Foto yang hanya memperlihatkan separuh garis dengan bagian bawah terpotong membuat petugas kehilangan cara mudah untuk membaca nomornya.",
+          "queries": [
+            "coffee bag barcode",
+            "linear barcode closeup",
+            "barcode numbers macro",
+            "supermarket scanner"
+          ]
+        },
+        {
+          "id": "rosa-barcode-2",
+          "title": "Nomor yang sama pada banyak bungkus",
+          "script": "Bayangkan kamu mengambil dua bungkus kopi dari barisan paling depan. Merek, rasa, ukuran, dan jenis kemasannya sama. Bandingkan angka di bawah kode batang dari kiri sampai kanan. Kalau keduanya sama, apakah salah satu kemasan hasil salinan ilegal? Justru kesamaan itu wajar. Nomor produk yang kita lihat dalam contoh ini disebut GTIN. Fungsinya mengenali jenis barang yang diperdagangkan. Di rak bisa ada tiga puluh bungkus dengan nomor yang sama. Kita bisa membayangkannya seperti nama menu di warung. Lima orang boleh memesan nasi goreng telur yang sama. Dapur tetap perlu tahu piring mana yang tadi diminta tanpa cabai. Pada kemasan kopi, informasi tambahan yang menarik sering tercetak di dekat sambungan atas atau bawah. Cari kode produksi dan tanggal yang tercetak dengan tinta kecil. Dua bungkus dengan nomor produk yang sama bisa berasal dari kelompok produksi berbeda. Kalau pernah muncul pemberitahuan penarikan produk yang menyebut kelompok produksi tertentu, kamu perlu mencocokkan rincian yang disebut dalam pemberitahuan itu. Nama merek saja terlalu luas. Begitu pula ketika kamu menghubungi layanan pelanggan tentang kemasan yang bocor. Foto nomor produk membantu mereka mengenali barangnya. Foto kode produksi memberi petunjuk tambahan untuk menelusuri kelompok barang yang sedang dibahas.",
+          "queries": [
+            "identical coffee packages",
+            "coffee shelf supermarket",
+            "coffee package label",
+            "coffee production batch"
+          ]
+        },
+        {
+          "id": "rosa-barcode-3",
+          "title": "Harga muncul setelah nomor ditemukan",
+          "script": "Sekarang kopi kita sampai di meja kasir. Bayangkan sebuah tabel sederhana dengan tiga kolom berisi nomor produk, nama barang, dan harga jual. Begitu nomor terbaca, sistem toko mencari baris yang cocok. Dari situ muncul nama kopi dan harga di layar. Coba buat dua tabel kecil di kertas. Di tabel pertama tulis kopi bubuk seharga tiga puluh dua ribu rupiah. Di tabel kedua tulis kopi yang sama seharga dua puluh delapan ribu rupiah. Pakai nomor dari kemasan yang sama untuk kedua baris tadi. Kalau kamu menyerahkan kertas pertama kepada kasir toko sebelah, lalu kertas kedua kepada kasir langganan, misteri selisih empat ribu rupiah tadi selesai. Masing-masing punya daftar harga sendiri. Bahkan satu toko bisa mengubah harga besok pagi sementara stok kemarin masih berjajar rapi di rak. Tidak perlu mencetak ulang seluruh bungkus kopi. Sekarang bayangkan nomor terbaca dengan baik tetapi belum ada baris yang cocok di tabel. Mengetik ulang nomor yang sama dengan benar tetap akan membawa petugas ke jalan buntu. Di sinilah perbedaan antara mesin yang kesulitan membaca garis dan sistem yang belum mengenali barang. Pertanyaan yang bisa kamu ajukan cukup sederhana. Tadi angkanya sudah terbaca atau barangnya belum ada di daftar? Ada pengecualian menarik di bagian buah. Apel yang ditimbang di toko bisa mendapat label khusus dari timbangan. Sistem tertentu dapat menyertakan informasi berat atau harga dalam kode untuk barang yang dijual berdasarkan ukuran. Jadi contoh kopi tadi berlaku untuk kemasan dengan isi tetap yang memakai nomor produk biasa.",
+          "queries": [
+            "checkout scanner coffee",
+            "cash register display",
+            "retail product database",
+            "supermarket receipt"
+          ]
+        },
+        {
+          "id": "rosa-barcode-4",
+          "title": "Kemasan mirip dan isi berbeda",
+          "script": "Di sebelah kopi langgananmu ada kemasan baru. Warna dan gambar cangkirnya nyaris sama. Harga yang tercetak di rak malah lebih rendah. Sebelum memasukkannya ke keranjang, cari tulisan berat bersih. Bungkus lama berisi dua ratus gram, sedangkan yang baru seratus enam puluh gram. Dalam aturan penomoran GS1, perubahan jumlah isi bersih yang dinyatakan pada kemasan memerlukan nomor produk baru. Ini membantu toko membedakan kedua ukuran ketika stok lama dan baru masih dijual bersamaan. Sekarang coba hitung mana yang lebih murah. Anggap dua ratus gram harganya tiga puluh ribu rupiah. Bagi harga itu dengan dua untuk mendapatkan harga seratus gram. Hasilnya lima belas ribu rupiah. Kemasan kecil dijual dua puluh lima ribu enam ratus rupiah. Bagi dengan seratus enam puluh lalu kalikan seratus. Hasilnya enam belas ribu rupiah untuk jumlah kopi yang sama. Selisih seribu rupiah per seratus gram mudah luput kalau kita hanya membandingkan uang yang keluar hari ini. Tentu kemasan kecil tetap masuk akal kalau anggaranmu terbatas atau kamu baru mencoba rasanya. Yang penting kamu tahu apa yang dibayar. Kalau label rak mencantumkan nomor produk, cocokkan juga dengan bungkus di tangan. Bisa saja pelanggan sebelumnya mengembalikan kopi ke barisan yang keliru. Kalau sering membandingkan ukuran di ponsel, kamu bisa menyimpan rumus sederhana di catatan belanja. Tulis harga dibagi berat dalam gram, lalu kalikan seratus. Untuk barang cair yang dijual dalam mililiter, lakukan perbandingan terpisah dengan satuan seratus mililiter supaya hasilnya mudah dibaca.",
+          "queries": [
+            "coffee net weight label",
+            "coffee bags sizes",
+            "supermarket unit price",
+            "coffee shelf labels"
+          ]
+        },
+        {
+          "id": "rosa-barcode-5",
+          "title": "Tiga angka yang sering disalahartikan",
+          "script": "Seseorang mengirim daftar awalan kode batang ke grup keluarga. Katanya, cukup lihat tiga angka pertama untuk mengetahui di negara mana kopi itu dibuat. Coba bayangkan sebuah perusahaan yang berkantor di satu negara, membeli biji kopi dari negara kedua, lalu memakai jasa pemanggangan di negara ketiga. Negara mana yang sebenarnya ingin kamu ketahui? Awalan GS1 memberi petunjuk tentang organisasi anggota GS1 yang mengalokasikan nomor terkait. Perusahaan yang memperoleh nomor itu bisa mengatur produksi di berbagai negara. Karena itu kita perlu membaca bagian lain pada bungkus kopi. Kalau penasaran dengan tempat bijinya tumbuh, cari keterangan asal biji atau daerah perkebunan. Kalau ingin mengetahui siapa yang mengolahnya, perhatikan tulisan diproduksi oleh atau disangrai oleh. Ada juga nama perusahaan yang tercetak sesudah kata didistribusikan oleh. Alamat distributor menjelaskan siapa yang menyalurkan produknya. Bayangkan betapa kagetnya penghuni gedung perkantoran kalau alamat kantor mereka tiba-tiba dianggap kebun kopi. Kalau kemasan hanya mencantumkan alamat distributor, kita belum punya jawaban tentang kebunnya. Kamu bisa mengirim pertanyaan yang lebih spesifik kepada produsen dengan menyertakan nama varian dan kode produksi. Dengan begitu jawaban yang kamu cari jelas, apakah tentang asal bahan baku, lokasi pengolahan, atau tempat pengemasan.",
+          "queries": [
+            "barcode prefix closeup",
+            "coffee origin label",
+            "coffee importer label",
+            "coffee roastery packaging"
+          ]
+        },
+        {
+          "id": "rosa-barcode-6",
+          "title": "Mengapa bungkus kusut susah dipindai",
+          "script": "Perhatikan ruang kosong di kiri dan kanan garis pada kemasan tadi. Sekilas bagian itu terasa cocok untuk menempelkan stiker diskon kecil. Padahal pemindai membutuhkan daerah kosong untuk membedakan batas simbol dari tulisan dan gambar di sekelilingnya. Ruang ini sering disebut zona tenang. Coba foto kode batang dengan menyisakan ruang di kedua sisi. Kemudian lihat salinan foto yang dipotong rapat sampai garis terluar menempel pada tepi gambar. Pada foto pertama, kamu bisa melihat dengan jelas di mana pola dimulai dan berakhir. Pada versi kedua, sulit memastikan apakah masih ada garis yang terpotong. Sekarang perhatikan kemasan yang terbuat dari bahan mengilap. Miringkan perlahan di dekat jendela. Pantulan terang bisa bergerak melintasi beberapa garis sekaligus sampai bagian gelapnya sulit dibedakan. Lipatan dalam juga bisa menyembunyikan sebagian pola. Kalau kamu diminta mengirim foto kode batang ke layanan pelanggan, pilih sisi kemasan yang rata, geser sudut kamera sampai pantulan menjauh, lalu periksa hasilnya dengan memperbesar foto. Pastikan angka kecil di bawah masih terbaca. Kalau stiker toko terlanjur menutupi sebagian kode, biarkan petugas menanganinya. Mengelupas sendiri bisa ikut mengangkat lapisan cetak dan malah membuat nomor yang tadinya masih jelas jadi hilang.",
+          "queries": [
+            "wrinkled barcode packaging",
+            "barcode white margin",
+            "glossy coffee pouch",
+            "checkout barcode reader"
+          ]
+        },
+        {
+          "id": "rosa-barcode-7",
+          "title": "Menelusuri selisih pada struk",
+          "script": "Kembali ke kasus di meja kasir. Kamu melihat papan bertuliskan dua puluh delapan ribu rupiah, tetapi layar menunjukkan tiga puluh dua ribu. Kali ini keduanya ada di toko yang sama. Mulailah dengan mencocokkan nama varian dan berat bersih pada bungkus dengan keterangan di papan. Kemudian baca tulisan kecil di bawah harga promo. Misalnya harga khusus berlaku untuk pembelian dua bungkus. Sepasang kopi seharusnya berjumlah lima puluh enam ribu rupiah. Di struk, kamu mungkin melihat dua baris masing-masing tiga puluh dua ribu, disusul satu baris potongan delapan ribu rupiah. Kalau hanya melihat baris pertama, rasanya kamu membayar terlalu mahal. Setelah potongannya ikut dihitung, jumlahnya sudah sesuai. Bagaimana kalau syarat terpenuhi tetapi potongannya tidak ada? Tunjukkan barang, label harga, serta baris yang dimaksud kepada petugas. Kamu bisa bilang, saya ambil dua bungkus ukuran ini dan promonya masih berlaku hari ini. Boleh dibantu cek apakah diskonnya sudah masuk? Pertanyaan itu memberi petugas titik awal yang jelas. Simpan struk sampai urusannya selesai. Saat membagikan foto untuk meminta bantuan, tutupi nomor anggota atau rincian pembayaran pribadi. Dari satu bungkus kopi, sekarang kamu tahu persis bagian mana yang menjawab setiap pertanyaan. Garisnya mengenali produk, kemasannya menjelaskan isi, dan struk menunjukkan berapa yang akhirnya kamu bayar.",
+          "queries": [
+            "coffee receipt closeup",
+            "supermarket promotion sign",
+            "cashier receipt discount",
+            "coffee bag checkout"
+          ]
+        }
+      ],
+      "title_variants": [
+        {
+          "title": "Kalau Kode Batangnya Sama, Kenapa Harga Kopi Berbeda?",
+          "thumb": "HARGANYA DI MANA?",
+          "shape": "plain"
+        }
+      ]
     }
   ]
 }
