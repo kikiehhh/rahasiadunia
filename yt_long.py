@@ -2,7 +2,7 @@
 """Daily long-form Rahasia Dunia YouTube video (16:9, under 15 minutes).
 
 Separate from the Facebook / Shorts / TikTok / Instagram job. A failure here
-must not affect those workflows. One successful video per WITA day.
+must not affect those workflows. One successful video every two WITA calendar days.
 """
 from __future__ import annotations
 
@@ -1695,6 +1695,27 @@ def main(argv: list[str] | None = None) -> int:
         print(f"YT_ID={existing.get('video_id') or ''}", flush=True)
         print(f"DURATION={existing.get('duration_sec') or ''}", flush=True)
         return 0
+
+    # Rosa long-form: at least two calendar days between successful uploads (WITA).
+    # Applies to scheduled runs, retries, and repository_dispatch; manual --force
+    # remains an explicit operator override. Shorts are unaffected.
+    if not (args.dry_run or args.force or args.cta_sample):
+        from datetime import date, timedelta
+        published_days = []
+        for rec in data.get("videos") or []:
+            if not isinstance(rec, dict) or not (rec.get("url") or rec.get("video_id")):
+                continue
+            try:
+                published_days.append(date.fromisoformat(rec["date_wita"]))
+            except (KeyError, TypeError, ValueError):
+                continue
+        if published_days:
+            next_day = max(published_days) + timedelta(days=2)
+            if now_wita().date() < next_day:
+                log("INFO", f"Rosa long-form setiap 2 hari; berikutnya {next_day.isoformat()} WITA")
+                print("SLOT_SKIP=1", flush=True)
+                print(f"NEXT_DATE_WITA={next_day.isoformat()}", flush=True)
+                return 0
 
     work = Path(tempfile.mkdtemp(prefix="ytlong_"))
     try:
