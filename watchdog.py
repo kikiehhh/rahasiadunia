@@ -16,7 +16,8 @@ import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 WITA = timezone(timedelta(hours=8))
 REPO = os.environ.get("GITHUB_REPOSITORY", "kikiehhh/rahasiadunia")
@@ -89,12 +90,42 @@ def issue(body: str, problem: bool) -> None:
             gh("issue", "close", str(i["number"]), "-R", REPO, "--comment", body)
 
 
+def rosa_long_due(today: date) -> bool | None:
+    """Match the publisher's 2-day WITA guard; unknown ledger => no extra dispatch."""
+    try:
+        data = json.loads(Path(__file__).with_name("yt_long_posted.json").read_text(encoding="utf-8"))
+        records = data["videos"]
+        if not isinstance(records, list):
+            return None
+        days = []
+        for rec in records:
+            if not isinstance(rec, dict) or not (rec.get("url") or rec.get("video_id")):
+                continue
+            try:
+                days.append(date.fromisoformat(rec["date_wita"]))
+            except (KeyError, TypeError, ValueError):
+                continue
+        return not days or today >= max(days) + timedelta(days=2)
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def main() -> int:
     now = datetime.now(timezone.utc)
     since = now - timedelta(hours=24)
     lines = [f"Cek penjaga {now.astimezone(WITA):%Y-%m-%d %H:%M} WITA (24 jam terakhir)", ""]
     problem = False
     for name, cid, need, wfs in CHANNELS:
+        has_long = any(wf == "yt_long.yml" for wf, _ in wfs)
+        long_due = rosa_long_due(now.astimezone(WITA).date()) if has_long else False
+        if has_long:
+            if long_due is None:
+                lines.append("- Rosa panjang: ledger tidak terbaca; cek manual, jangan dispatch ekstra.")
+                problem = True
+            elif not long_due:
+                lines.append("- Rosa panjang: belum waktunya (interval 2 hari WITA).")
+            else:
+                lines.append("- Rosa panjang: sudah waktunya dan belum tercatat tayang.")
         n, titles = rss_count(cid, since)
         if n is None:
             lines.append(f"- {name}: RSS YouTube tidak bisa dibaca, dilewati.")
@@ -102,9 +133,13 @@ def main() -> int:
         status = "OK" if n >= need else "KURANG"
         lines.append(f"- {name}: {n} video tayang (target min {need}) -> {status}")
         lines += [f"    - {t}" for t in titles[:6]]
-        if n < need:
+        if n < need or long_due is True:
             problem = True
             for wf, inputs in wfs:
+                if wf == "yt_long.yml" and long_due is not True:
+                    continue
+                if wf != "yt_long.yml" and n >= need:
+                    continue
                 if running(wf):
                     lines.append(f"    - {wf} sedang jalan, tidak dijalankan ulang.")
                     continue
