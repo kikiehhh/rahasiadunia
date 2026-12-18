@@ -2,12 +2,12 @@
 
 Dipindah dari `kikiehhh/fb-auto-poster` branch `main` (9 Des 2026, t859u), riwayat git ikut.
 Konten: Rosa Shorts (FB Reels + Story, YouTube Shorts, TikTok/IG bila aktif) 2x sehari, video panjang ~15 menit
-1x sehari, statistik channel untuk Loki, penjaga harian, laporan email.
+1x setiap dua hari kalender WITA sejak unggahan panjang terakhir berhasil, statistik channel untuk Loki, penjaga harian, laporan email.
 
 | Workflow | Jadwal (WITA) | Isi |
 |---|---|---|
 | `post.yml` | 06:43, 19:43 (+ catch-up 09:13, 22:13) | 1 Plan → 2-4 Naskah & Suara → Render → Publikasi → Salin ke Drive review |
-| `yt_long.yml` | harian | sama, video panjang |
+| `yt_long.yml` | cek harian, tayang setiap 2 hari WITA | produksi dilewati pada hari jeda |
 | `yt_stats.yml` | 14:00 | statistik semua channel → branch `loki-stats` (dibaca Loki) |
 | `watchdog.yml` | 12:30, 23:45 | upload Rosa terlewat → dijalankan ulang + Issue |
 | `daily_report.yml`, `yt_manage.yml`, `guard_selftest.yml` | | laporan, kelola video (manual), tes guard |
@@ -17,7 +17,7 @@ slot Facebook (tidak ada backfill FB), `posted.json` dan `yt_guard` (branch `gua
 dobel posting. Salinan Drive review (`Loki Review / Rahasia Dunia`) jalan di job terpisah dan tidak pernah
 memblokir upload.
 
-Saklar: variabel repo `REPO_ACTIVE=1` menyalakan semua jadwal di repo ini (cutover dari fb-auto-poster).
+Saklar: variabel repo `REPO_ACTIVE=1` menyalakan semua jadwal di repo ini (cutover dari fb-auto-poster). Sebelum cutover, sinkronkan ledger publikasi/guard terbaru dan hentikan jadwal publikasi repo lama agar tidak terjadi upload ganda.
 Kunci Gemini utama: `GEMINI_API_KEY`, `GEMINI_API_KEY_9` (+ `_12`, `_1` bila ditambah); kunci lain = cadangan.
 
 Secrets sudah disalin dari fb-auto-poster (24). Belum ada: `LOKI_GDRIVE_CLIENT_ID`, `LOKI_GDRIVE_CLIENT_SECRET`,
