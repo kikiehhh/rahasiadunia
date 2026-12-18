@@ -24,7 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: watchdog.py
+          sparse-checkout: |
+            watchdog.py
+            yt_long_posted.json
           sparse-checkout-cone-mode: false
       - name: Cek upload & jalankan ulang yang terlewat
         env:
